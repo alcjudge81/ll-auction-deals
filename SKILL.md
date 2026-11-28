@@ -101,8 +101,10 @@ then 5-9. Usually that takes a few minutes.
 ## Scheduling (only for auctions Alex names)
 
 When Alex asks to schedule an auction, create two scheduled tasks with create_trigger:
-the evening before (about 6:40pm ET) and the morning of (about 7:40am ET; Leland Little
-auctions open at 10am ET). Each prompt is: "Run the leland-little-deals skill for <url>
+11:50pm ET the night before (the heavy run) and 5:00am ET the morning of (the light
+bid-refresh run; Leland Little auctions open at 10am ET). Overnight times keep the runs
+out of Alex's daytime session limit, and they run in the cloud, so his computer can be
+off (`requires_local_device` false). Each prompt is: "Run the leland-little-deals skill for <url>
 with max $<cap> per 750ml, update the dashboard, and post the top deals." Confirm the
 times and the cap with him first.
 
