@@ -30,7 +30,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No active or priced retail listing found; Benchmark's Bertani vertical (1964-2013) is entirely out of stock with no 1993 row, and no active 1990-1996 proxy was found.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1995|amarone della valpolicella classico bertani|750": {
   "key": "1995|amarone della valpolicella classico bertani|750",
@@ -72,7 +72,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "The K&L listing (SKU 1754122) is the best lead but could not be read. Benchmark is out of stock, and Cask Cartel listings were not used because the merchant is unconfirmed.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1996|amarone della valpolicella classico bertani|750": {
   "key": "1996|amarone della valpolicella classico bertani|750",
@@ -128,7 +128,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "Only one sold-out retail price was found ($275 at Wine Watch), and no active exact listing or proxy within 3 years was confirmed.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1977|amarone della valpolicella classico tommasi|750": {
   "key": "1977|amarone della valpolicella classico tommasi|750",
@@ -152,7 +152,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "The only US retail lead is the K&L SKU, which could not be read. The iDealwine lot was ignored because it is not eligible.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2010|anderson s conn valley vineyards magnum eloge red napa valley|1500": {
   "key": "2010|anderson s conn valley vineyards magnum eloge red napa valley|1500",
@@ -216,7 +216,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No 2010 Eloge magnum was found, so this is the 750ml in-stock price at Benchmark ($85) doubled. Sold-out 750ml prices elsewhere were $50-65.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2009|anderson s conn valley vineyards eloge red napa valley|750": {
   "key": "2009|anderson s conn valley vineyards eloge red napa valley|750",
@@ -280,7 +280,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No 2009 is available, so this is the +1-year proxy (2010 Eloge at Benchmark, $85) with no sold-out 2009 price to back it. The 2010 sold out elsewhere at $50-65.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2010|anderson s conn valley vineyards right bank red napa valley|750": {
   "key": "2010|anderson s conn valley vineyards right bank red napa valley|750",
@@ -344,7 +344,7 @@
   "sanity_range": "",
   "confidence": "medium",
   "notes": "Wine Library shows $59.97 (list $84.99), but the page shows no add-to-cart or sold-out text and no bottle size, so check that it is actually orderable. The 2008 at Benchmark ($45, in stock) is the confirmed active fallback.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1985|barolo riserva vigna big podere rocche dei manzoni|750": {
   "key": "1985|barolo riserva vigna big podere rocche dei manzoni|750",
@@ -358,7 +358,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Not researched: the shared web-search limit ran out before this wine, and the guessed Saratoga producer page could not be fetched. Needs a re-run.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2019|bond melbury|750": {
   "key": "2019|bond melbury|750",
@@ -419,7 +419,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows 3 in stock at $620 (secondary-market stock, shipping/tax extra); Zachys $850 in stock. 2019 Melbury carries a 100-pt CellarTracker community score.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2020|bond melbury|750": {
   "key": "2020|bond melbury|750",
@@ -472,7 +472,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows only 1 bottle at $325 (much lower than other Bond vintages, likely reflecting the 2020 Napa smoke-vintage discount); if it sells, next active price seen is well above $500.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2021|bond melbury|750": {
   "key": "2021|bond melbury|750",
@@ -516,7 +516,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows only 1 bottle at $490; next active price seen is $595 at a broker.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2022|bond melbury|750": {
   "key": "2022|bond melbury|750",
@@ -551,7 +551,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows only 1 bottle at $475; no other active retail listing for 2022 Melbury found.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2019|bond pluribus|750": {
   "key": "2019|bond pluribus|750",
@@ -604,7 +604,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows 6 in stock at $598; K&L's sold-out listing at $599.99 agrees. 2019 Pluribus carries a 100-pt Jeb Dunnuck score.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2020|bond pluribus|750": {
   "key": "2020|bond pluribus|750",
@@ -666,7 +666,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows 4 in stock at $325, far below other listings ($549+); 2020 is the Napa smoke vintage, which explains the lower secondary price.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2021|bond pluribus|750": {
   "key": "2021|bond pluribus|750",
@@ -718,7 +718,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows 4 in stock at $425, below K&L's sold-out $549.99 shelf price.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2022|bond pluribus|750": {
   "key": "2022|bond pluribus|750",
@@ -753,7 +753,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows only 1 bottle at $450; no other active retail listing for 2022 Pluribus found.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2019|bond quella|750": {
   "key": "2019|bond quella|750",
@@ -805,7 +805,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows 1 bottle in stock (secondary-market stock); other retail asks run $850-900, so $375 is the floor.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2020|bond quella|750": {
   "key": "2020|bond quella|750",
@@ -849,7 +849,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark has 2 bottles in stock; 2020 is a smoke-affected Napa vintage, which helps explain the low secondary price.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2021|bond quella|750": {
   "key": "2021|bond quella|750",
@@ -884,7 +884,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Only 1 bottle in stock at Benchmark; no other active US retail listing for single 2021 Quella was found.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2022|bond quella|750": {
   "key": "2022|bond quella|750",
@@ -923,7 +923,7 @@
   "sanity_range": "Benchmark's 2022 St. Eden (sister cuvee) is $550 in stock",
   "confidence": "low",
   "notes": "No active retail listing for 2022 Quella found; best is the 2021 Quella as a 1-year proxy. The winery release figure is the July 2024 2022 Terroir Portfolio offer ($675/btl) reported by winerelease.com and not confirmed at the winery.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2019|bond st eden|750": {
   "key": "2019|bond st eden|750",
@@ -976,7 +976,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark has 4 bottles in stock; its 2019 St. Eden magnum is $1,171 if you want a large-format comparison.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2020|bond st eden|750": {
   "key": "2020|bond st eden|750",
@@ -1011,7 +1011,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark has 4 bottles in stock; 2020 is a smoke-affected Napa vintage, which keeps secondary prices low.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2021|bond st eden|750": {
   "key": "2021|bond st eden|750",
@@ -1055,7 +1055,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Only 1 bottle in stock at Benchmark; recent sold-out retail prices were about $550.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2022|bond st eden|750": {
   "key": "2022|bond st eden|750",
@@ -1090,7 +1090,7 @@
   "sanity_range": "2022 Terroir Portfolio mailing-list offer reported at ~$675/btl (winerelease.com, not used as benchmark)",
   "confidence": "high",
   "notes": "Only 1 bottle in stock at Benchmark, priced below the reported winery release.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2019|bond vecina|750": {
   "key": "2019|bond vecina|750",
@@ -1143,7 +1143,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows two in-stock 2019 lots (5 and 7 btls) at $667; K&L's last price was $599.99, now sold out.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2020|bond vecina|750": {
   "key": "2020|bond vecina|750",
@@ -1210,7 +1210,7 @@
   "sanity_range": "",
   "confidence": "medium",
   "notes": "No active 2020 750ml found (Benchmark 2020 out of stock); best is the 2021 at Benchmark as a +1 yr proxy. K&L last sold the 2020 at $499.99.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2021|bond vecina|750": {
   "key": "2021|bond vecina|750",
@@ -1272,7 +1272,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark has 2 btls at $535; K&L's last price was $549.99 (sold out).",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2022|bond vecina|750": {
   "key": "2022|bond vecina|750",
@@ -1297,7 +1297,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Only 1 btl in stock at Benchmark; no other US retail listing for the 2022 found.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1975|brunello di montalcino la chiesa di s restituta|750": {
   "key": "1975|brunello di montalcino la chiesa di s restituta|750",
@@ -1311,7 +1311,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listing found for any 1970s vintage. Only non-US auction lots turned up (iDealwine 1972/1976), and those can't be used. Don't confuse it with Gaja's Pieve Santa Restituta.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1987|carruades de lafite rothschild pauillac|750": {
   "key": "1987|carruades de lafite rothschild pauillac|750",
@@ -1325,7 +1325,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Not priced: the shared web-search budget ran out before this wine could be searched. Saratoga's Lafite producer page (first page only) showed no Carruades. Needs a re-run.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1990|chablis premier cru montmains domaine jean collet and fils|750": {
   "key": "1990|chablis premier cru montmains domaine jean collet and fils|750",
@@ -1339,7 +1339,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Not priced: the shared web-search budget ran out before this wine could be searched, and the Saratoga producer page fetch failed. Needs a re-run.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1998|chambertin clos de beze domaine pierre damoy|750": {
   "key": "1998|chambertin clos de beze domaine pierre damoy|750",
@@ -1353,7 +1353,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Not priced: the shared web-search budget ran out before this wine could be searched. Saratoga's Damoy page lists only 2008+ vintages (long-term pre-arrival). Needs a re-run.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1989|chambertin clos de beze grand cru louis jadot|750": {
   "key": "1989|chambertin clos de beze grand cru louis jadot|750",
@@ -1395,7 +1395,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No active US retail found; Benchmark lists 1989 but sold out with no price, and neighbouring vintages 1988-1993 are also sold out. Web search budget ran out mid-task, so coverage is limited; K&L leads need a browser check.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2002|chambertin grand cru jean and jean louis trapet|750": {
   "key": "2002|chambertin grand cru jean and jean louis trapet|750",
@@ -1446,7 +1446,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Not Rossignol-Trapet (different domaine). No active 1999-2005 listing found; nearest active is Benchmark 2006 6-pack pre-arrival at ~$731/btl (4 yrs off, outside proxy window). Search budget ran out mid-task.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1990|chambertin grand cru joseph drouhin|750": {
   "key": "1990|chambertin grand cru joseph drouhin|750",
@@ -1470,7 +1470,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Plain Chambertin from Maison Joseph Drouhin, not Griotte/Clos de Beze or Drouhin-Laroze. No active US retail for 1987-1993 found. Search budget ran out mid-task.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1982|chateau ausone st emilion|750": {
   "key": "1982|chateau ausone st emilion|750",
@@ -1521,7 +1521,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No confirmed active price; wine.com is the best lead to check by hand. Search budget ran out mid-task.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1989|chateau bouscaut pessac leognan|750": {
   "key": "1989|chateau bouscaut pessac leognan|750",
@@ -1545,7 +1545,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Assumed rouge (catalog does not say blanc). Saratoga, Millesima USA and HDH have no 1986-1992 Bouscaut. Search budget ran out mid-task.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1982|chateau calon segur st estephe|750": {
   "key": "1982|chateau calon segur st estephe|750",
@@ -1596,7 +1596,7 @@
   "sanity_range": "Saratoga long-term pre-arrival $393 (not used as benchmark)",
   "confidence": "none",
   "notes": "Only priced listing is Saratoga speculative pre-arrival at $393; the wine.com and K&L leads note fill/condition issues, so check condition. Search budget ran out mid-task.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1982|chateau certan de may pomerol|750": {
   "key": "1982|chateau certan de may pomerol|750",
@@ -1647,7 +1647,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Not Vieux Ch\u00e2teau Certan. No confirmed active price; Wally's and wine.com are leads to check by hand. Search budget ran out mid-task.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1982|chateau cheval blanc st emilion|750": {
   "key": "1982|chateau cheval blanc st emilion|750",
@@ -1711,7 +1711,7 @@
   "sanity_range": "",
   "confidence": "medium",
   "notes": "Benchmark's only bottle is pre-arrival (1 btl, ships 6-8 weeks after purchase, import costs included); no condition notes shown. Not cross-checked lower because search budget ran out.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1989|chateau de fieuzal pessac leognan|750": {
   "key": "1989|chateau de fieuzal pessac leognan|750",
@@ -1762,7 +1762,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No active or priced US listing found for the exact vintage or a 1986-1992 proxy. Saratoga has no red Fieuzal older than 2009. Search budget ran out before more could be checked; the K&L and Sokolin listings are worth checking by hand.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1982|chateau grand puy lacoste pauillac|750": {
   "key": "1982|chateau grand puy lacoste pauillac|750",
@@ -1818,7 +1818,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No active 1979-1985 bottle found. The only retail price point is K&L's sold-out $399.99 (single source). Saratoga's $640.95 is a speculative case-only broker listing.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1982|chateau haut brion graves|750": {
   "key": "1982|chateau haut brion graves|750",
@@ -1885,7 +1885,7 @@
   "sanity_range": "",
   "confidence": "medium",
   "notes": "Best is a 1983 proxy ($699). The 1982 is a much stronger vintage and sells for far more (Zachys' sold-out price was $1,999.99; K&L's $949.99 is likely stale), so the proxy understates 1982 value.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1985|chateau la croix pomerol|750": {
   "key": "1985|chateau la croix pomerol|750",
@@ -1899,7 +1899,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listing found for this vintage or for 1982-1988. Only EU auction and marketplace listings turned up, and wine.com's 2015 is too far off to use. Search budget ran out before more checks.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2019|chateau lafleur pomerol|3000": {
   "key": "2019|chateau lafleur pomerol|3000",
@@ -1961,7 +1961,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "Double proxy: HDH 2018 750ml at $1,569 x4. No active 2019 in any size found (HDH, Zachys and Flatiron have none). 2018 was used because Saratoga prices it in line with 2019; 2020 is cheaper ($1,399/750ml).",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1982|chateau leoville las cases st julien|750": {
   "key": "1982|chateau leoville las cases st julien|750",
@@ -1985,7 +1985,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No 1982 or 1979-1985 listing found. Search and fetch budgets ran out before Benchmark, K&L and Saratoga could be checked; re-run recommended.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1982|chateau margaux margaux|750": {
   "key": "1982|chateau margaux margaux|750",
@@ -2032,7 +2032,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "Only retail price for 1982 is Zachys' sold-out $4,099.99 (single source). 1985 at $999.99 is pre-arrival and a much cheaper vintage. Budget ran out before Benchmark, K&L and HDH could be checked.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1982|chateau pichon longueville lalande pauillac|750": {
   "key": "1982|chateau pichon longueville lalande pauillac|750",
@@ -2070,7 +2070,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "Only retail price for 1982 is Zachys' sold-out $1,689 (single source). The 1982 is a legendary vintage for Pichon Lalande and trades far above the 1985. Budget ran out before Benchmark and K&L could be checked.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1986|chateau pichon longueville lalande pauillac|750": {
   "key": "1986|chateau pichon longueville lalande pauillac|750",
@@ -2132,7 +2132,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No active 1986 found (Benchmark, Saratoga, Millesima USA all out of stock; Wally's page shows no price). Best is a 1-year proxy: 1987 is a much weaker vintage, and this single Benchmark bottle looks high for it, so treat it as a rough reference only.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1988|chateau raymond lafon sauternes|750": {
   "key": "1988|chateau raymond lafon sauternes|750",
@@ -2180,7 +2180,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Flatiron SF shows 'In stock and ready to ship', 4 left. A sold-out $95 listing at MacArthur suggests $160 is at the high end of retail.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1998|chateau smith haut lafitte blanc pessac leognan|750": {
   "key": "1998|chateau smith haut lafitte blanc pessac leognan|750",
@@ -2231,7 +2231,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Saratoga 1998 Blanc is out of stock with no price, and Benchmark has no priced Blanc from 1995-2001; HDH carries only 2022+. Wine.com and K&L have 1998 Blanc pages that need checking by hand. Don't mix this up with the red (Rouge) 1998.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2003|clos de la roche cuvee vieilles vignes domaine ponsot|1500": {
   "key": "2003|clos de la roche cuvee vieilles vignes domaine ponsot|1500",
@@ -2283,7 +2283,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark has 1 magnum in stock. A second in-stock magnum at Grand Cru Liquid Assets for $795 backs up the price.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1988|corton charlemagne domaine louis latour|750": {
   "key": "1988|corton charlemagne domaine louis latour|750",
@@ -2297,7 +2297,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retailer listing found. Only non-US sources turned up (Vintage Grapes GmbH, Germany; iDealwine), and Saratoga's Louis Latour list has no vintages before 1996. The web-search budget ran out before more US retailers could be checked.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1963|dow s vintage port|750": {
   "key": "1963|dow s vintage port|750",
@@ -2352,7 +2352,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No active US listing found. Rue Pinard ($399, 'backordered') is a Netherlands-based marketplace and not eligible. Saratoga has no Dow's older than 1994, and no 1960-1966 proxy was found.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1993|echezeaux domaine de la romanee conti|750": {
   "key": "1993|echezeaux domaine de la romanee conti|750",
@@ -2385,7 +2385,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "The web-search budget ran out before this wine was searched. Only Saratoga's DRC list was checked: it has no 1993 Echezeaux, and its 1984-2001 Echezeaux are all speculative pre-arrival listings.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2006|echezeaux grand cru domaine andre gagey louis jadot|750": {
   "key": "2006|echezeaux grand cru domaine andre gagey louis jadot|750",
@@ -2399,7 +2399,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "The web-search budget ran out before this wine was searched. Saratoga's Maison Louis Jadot list shows no Echezeaux in its appellation filter. Not yet researched.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2002|echezeaux grand cru domaine des perdrix|750": {
   "key": "2002|echezeaux grand cru domaine des perdrix|750",
@@ -2443,7 +2443,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Flatiron listing is a private-cellar ('pvt') resale bottle, in stock and ready to ship; Benchmark sold out.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1977|fonseca s vintage port|750": {
   "key": "1977|fonseca s vintage port|750",
@@ -2504,7 +2504,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "K&L shows 1 bottle in San Francisco (size not printed but standard 750ml); Benchmark 1977 750ml out of stock; a lower Flatiron SF price ($179.99) is sold out.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1995|grace family vineyards cabernet sauvignon napa valley bottle number 3 of 4|3000": {
   "key": "1995|grace family vineyards cabernet sauvignon napa valley bottle number 3 of 4|3000",
@@ -2568,7 +2568,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No 1995 3L found at retail; price is the 1995 750ml ($313, Benchmark, in stock) scaled x4. Numbered 3L is far rarer than 750s, so real value could differ either way.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1963|graham vintage port|750": {
   "key": "1963|graham vintage port|750",
@@ -2629,7 +2629,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "One bottle at Meritage, no case discount. Not the same wine as Graham's 1963 Single Harvest Tawny. Several K&L 1963 SKUs (English bottlings, soiled labels) could not be read.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1996|grands echezeaux grand cru louis jadot|750": {
   "key": "1996|grands echezeaux grand cru louis jadot|750",
@@ -2666,7 +2666,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No active 1996 or 1993-1999 retail listing found; only K&L's old sold-out price ($229.99), which may be dated. Web search budget ran out before more retailers could be checked.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2006|grands echezeaux grand cru joseph drouhin|750": {
   "key": "2006|grands echezeaux grand cru joseph drouhin|750",
@@ -2699,7 +2699,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No priced 2006 (or 2003-2009) retail listing found. Benchmark is sold out, Saratoga and Flatiron have none, and K&L was unreachable. Web search budget ran out, so check K&L/wine.com by hand.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2022|horsepower fiddleneck vineyard grenache walla walla valley|750": {
   "key": "2022|horsepower fiddleneck vineyard grenache walla walla valley|750",
@@ -2743,7 +2743,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Bottle Barn has 1 left (more on the way); store discounts don't apply (Fine & Rare category).",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2022|horsepower high contrast vineyard syrah walla walla valley|750": {
   "key": "2022|horsepower high contrast vineyard syrah walla walla valley|750",
@@ -2804,7 +2804,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "JJ Buckley has 4 bottles in stock and ships now; the price range across retailers is tight ($150-175).",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2022|horsepower the tribe vineyard syrah walla walla valley|750": {
   "key": "2022|horsepower the tribe vineyard syrah walla walla valley|750",
@@ -2848,7 +2848,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Bottle Barn shows low stock (4 left), Fine & Rare category so no case discounts; bottle size not printed on page but standard listing.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1992|meursault hospices de beaune premier cru genevrieres cuvee baudot louis jadot|750": {
   "key": "1992|meursault hospices de beaune premier cru genevrieres cuvee baudot louis jadot|750",
@@ -2862,7 +2862,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listing for 1992 or any vintage within +/-3 years found; only Saratoga 2011 1.5L long-term pre-arrival ($412.95/mag), unusable. Search budget ran out before a fine-and-rare domain search.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2002|opus one red napa valley|750": {
   "key": "2002|opus one red napa valley|750",
@@ -2918,7 +2918,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No active 2002 (or 1999-2005) listing found at an eligible retailer; sold-out retail points span $425 (soiled label, hidden price) to $660. Cask Cartel $849.99 'add to cart' is a marketplace/drop-ship listing, not used.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1982|petrus pomerol|750": {
   "key": "1982|petrus pomerol|750",
@@ -2983,7 +2983,7 @@
   "sanity_range": "",
   "confidence": "medium",
   "notes": "No active 1982 or 1979-1985 750ml anywhere checked (Benchmark, Saratoga, Flatiron all out). Sold-out retail $4.0k-4.8k for flawed/standard bottles, $6.8k/btl for OWC; buyer should weigh provenance and fill.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1986|petrus pomerol|750": {
   "key": "1986|petrus pomerol|750",
@@ -3047,7 +3047,7 @@
   "sanity_range": "",
   "confidence": "medium",
   "notes": "Flatiron page is titled 'Chateau Petrus, Pomerol, 1986', in stock and priced like Petrus, but its URL slug and vendor field say La Fleur-Petrus; confirm with the store before relying on it.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1999|petrus pomerol|750": {
   "key": "1999|petrus pomerol|750",
@@ -3112,7 +3112,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No active 1999 750ml at any eligible retailer; credible sold-out retail ~$2.9k-3.6k; only orderable options are back-vintage pre-arrival packs (~$4.0k-4.6k/btl).",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1991|puligny montrachet premier cru les demoiselles michel colin deleger|750": {
   "key": "1991|puligny montrachet premier cru les demoiselles michel colin deleger|750",
@@ -3126,7 +3126,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Tiny-production white from a domaine that has since been divided; no US retail listing for 1991 or 1988-1994 found. Search budget ran out before a fine-and-rare domain search.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "2007|quintessa red rutherford napa valley|750": {
   "key": "2007|quintessa red rutherford napa valley|750",
@@ -3155,7 +3155,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No active 2004-2010 listing found; Saratoga lists only 2018+ (2022 at $229.66, distant). Single weak sold-out data point.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1963|taylors vintage port|750": {
   "key": "1963|taylors vintage port|750",
@@ -3224,7 +3224,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "K&L $279.99 bottle (5 at NYC store) is condition-impaired: 'Signs of Seepage, Detached/Stained Label'; clean K&L bottle was $336.07 (sold out). Don't confuse with wine.com's 1963 Very Old Single Harvest (tawny).",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1986|vieux chateau certan pomerol|750": {
   "key": "1986|vieux chateau certan pomerol|750",
@@ -3275,7 +3275,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No priced active or sold-out 1986 listing confirmed; check the Wally's and K&L 1986 pages by hand. HDH has nothing older than 2012. Search budget ran out before Zachys/Acker/Hi-Time could be checked.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  },
  "1988|volnay santenots robert ampeau et fils|750": {
   "key": "1988|volnay santenots robert ampeau et fils|750",
@@ -3326,6 +3326,461 @@
   "sanity_range": "Non-US RP Fine Wines (France) listed the exact 1988 at EUR 72 incl. tax, out of stock (not used as benchmark)",
   "confidence": "none",
   "notes": "No US retailer listing for 1988 found, active or sold out; the only \u00b13yr proxy price is the 1990 at $195 (sold out). Benchmark's Ampeau pages list no 1988 Santenots.",
-  "checked_at": "2026-11-27T19:32:02.549425+00:00"
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+ },
+ "2023|la dame de montrose st estephe|750": {
+  "key": "2023|la dame de montrose st estephe|750",
+  "identified_as": "La Dame de Montrose (second wine of Chateau Montrose), St-Estephe, 2023, 750ml",
+  "best": {
+   "retailer": "K&L Wine Merchants",
+   "price": 34.99,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://shop.klwines.com/products/details/1743596",
+   "vintage": "2023",
+   "size_ml": 750,
+   "in_stock": false,
+   "evidence": "page",
+   "flags": [
+    "pre_arrival"
+   ]
+  },
+  "exact_vintage": true,
+  "sold_out_exact": null,
+  "winery_release": null,
+  "size_proxy": false,
+  "others": [
+   {
+    "retailer": "Zachys",
+    "price": 49.99,
+    "vintage": "2023",
+    "size_ml": 750,
+    "in_stock": true,
+    "url": "https://www.zachys.com/products/558190"
+   },
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": 40.81,
+    "vintage": "2023",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.saratogawine.com/producer/la-dame-de-montrose/",
+    "note": "case of 12 only; no Rapid Ship label (supplier transfer 4-6 business days)"
+   },
+   {
+    "retailer": "Millesima USA",
+    "price": 49.0,
+    "vintage": "2023",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.millesima-usa.com/la-dame-de-montrose-2023.html",
+    "note": "6-pack $294; pre-arrival 2-4 months; tariffs extra"
+   },
+   {
+    "retailer": "Total Wine",
+    "price": null,
+    "vintage": "unknown",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.totalwine.com/wine/red-wine/bordeaux-blend/la-dame-de-montrose-st-estephe/p/1000621750",
+    "note": "verify in browser; search result had no price extract"
+   }
+  ],
+  "sanity_range": "",
+  "confidence": "medium",
+  "notes": "K&L pre-arrival ($34.99, 17 available, ETA 9/15/2026 already passed; bottle size not printed, assumed 750ml); cheapest confirmed in-stock is Zachys $49.99.",
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+ },
+ "2023|chateau langoa barton st julien|750": {
+  "key": "2023|chateau langoa barton st julien|750",
+  "identified_as": "Chateau Langoa Barton, St-Julien 3eme Cru Classe, 2023, 750ml",
+  "best": {
+   "retailer": "K&L Wine Merchants",
+   "price": 47.5,
+   "discount_price": null,
+   "discount_note": "6-pack only ($285.00)",
+   "url": "https://shop.klwines.com/products/details/1749583",
+   "vintage": "2023",
+   "size_ml": 750,
+   "in_stock": false,
+   "evidence": "page",
+   "flags": [
+    "case_only",
+    "pre_arrival"
+   ]
+  },
+  "exact_vintage": true,
+  "sold_out_exact": {
+   "retailer": "K&L Wine Merchants",
+   "price": 54.99,
+   "url": "https://shop.klwines.com/products/details/1743603",
+   "note": "single-bottle pre-arrival listing now out of stock"
+  },
+  "winery_release": null,
+  "size_proxy": false,
+  "others": [
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": 48.7,
+    "vintage": "2023",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.saratogawine.com/producer/chateau-langoa-barton/",
+    "note": "case of 12 only; no Rapid Ship or pre-arrival label"
+   },
+   {
+    "retailer": "Total Wine Concierge",
+    "price": 59.97,
+    "vintage": "2023",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://concierge.totalwine.com/product/2023-langoa-barton-st",
+    "note": "No Longer Available; regular $64.99"
+   },
+   {
+    "retailer": "K&L Wine Merchants",
+    "price": 54.99,
+    "vintage": "2023",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://shop.klwines.com/products/details/1743603"
+   },
+   {
+    "retailer": "wine.com",
+    "price": null,
+    "vintage": "2023",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.wine.com/product/chateau-langoa-barton-futures-pre-sale-2023/1932118",
+    "note": "verify in browser; futures pre-sale listing, no price in search extract"
+   }
+  ],
+  "sanity_range": "",
+  "confidence": "medium",
+  "notes": "No single-bottle in-stock listing found; K&L 6-pack (1 left, pre-arrival, $47.50/btl) and Saratoga 12-case ($48.70) agree, single bottles ran $55-60.",
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+ },
+ "2015|flaccianello della pieve fontodi|750": {
+  "key": "2015|flaccianello della pieve fontodi|750",
+  "identified_as": "Fontodi Flaccianello della Pieve, Colli della Toscana Centrale IGT, 2015, 750ml",
+  "best": {
+   "retailer": "Benchmark Wine Group",
+   "price": 160.0,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://www.benchmarkwine.com/winery/673-fontodi",
+   "vintage": "2015",
+   "size_ml": 750,
+   "in_stock": true,
+   "evidence": "page",
+   "flags": []
+  },
+  "exact_vintage": true,
+  "sold_out_exact": null,
+  "winery_release": null,
+  "size_proxy": false,
+  "others": [
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": 182.92,
+    "vintage": "2015",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.saratogawine.com/product/fontodi-flaccianello-2015-750ml/",
+    "note": "case of 6 only; long-term pre-arrival 4-8 months (speculative broker listing)"
+   },
+   {
+    "retailer": "K&L Wine Merchants",
+    "price": null,
+    "vintage": "2015",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.klwines.com/p/i?i=1385177",
+    "note": "verify in browser; fetch failed"
+   },
+   {
+    "retailer": "wine.com",
+    "price": null,
+    "vintage": "2015",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.wine.com/product/fontodi-flaccianello-della-pieve-2015/509005",
+    "note": "verify in browser; no price in search extract"
+   },
+   {
+    "retailer": "Wally's",
+    "price": null,
+    "vintage": "2015",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.wallywine.com/products/2015-fontodi-flaccianello-750ml",
+    "note": "page fetched but showed no price or stock"
+   }
+  ],
+  "sanity_range": "",
+  "confidence": "high",
+  "notes": "Benchmark shows 9 bottles of 2015 750ml in stock at $160; 2016 is $279 there, so 2015 at $160 looks right.",
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+ },
+ "2020|langhe cavallotto|750": {
+  "key": "2020|langhe cavallotto|750",
+  "identified_as": "Cavallotto Langhe Nebbiolo, 2020, 750ml (assumed; catalog says only 'Langhe')",
+  "best": null,
+  "exact_vintage": false,
+  "sold_out_exact": null,
+  "winery_release": null,
+  "size_proxy": false,
+  "others": [
+   {
+    "retailer": "wine.com",
+    "price": null,
+    "vintage": "2020",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.wine.com/product/cavallotto-langhe-nebbiolo-2020/1223875",
+    "note": "verify in browser; no price in search extract"
+   },
+   {
+    "retailer": "wine.com",
+    "price": null,
+    "vintage": "2021",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.wine.com/product/cavallotto-langhe-nebbiolo-2021/1504878",
+    "note": "verify in browser; possible proxy vintage"
+   }
+  ],
+  "sanity_range": "",
+  "confidence": "none",
+  "notes": "No fetchable US retailer price found. Catalog 'Langhe' could also be Cavallotto's Langhe Freisa/Pinot Nero/Chardonnay, so the cuvee is uncertain. Saratoga's only Langhe Nebbiolo is a 2017 case-only pre-arrival at $128.35 (inflated, ignored).",
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+ },
+ "2019|vineyard 29 cru napa valley cabernet sauvignon|750": {
+  "key": "2019|vineyard 29 cru napa valley cabernet sauvignon|750",
+  "identified_as": "Vineyard 29 Cru Cabernet Sauvignon, Napa Valley, 2019, 750ml",
+  "best": {
+   "retailer": "Wine Library",
+   "price": 56.94,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://winelibrary.com/wines/cabernet-sauvignon/2019-vineyard-29-cru-cabernet-sauvignon-135159",
+   "vintage": "2019",
+   "size_ml": 750,
+   "in_stock": null,
+   "evidence": "page",
+   "flags": [
+    "stock_unconfirmed"
+   ]
+  },
+  "exact_vintage": true,
+  "sold_out_exact": {
+   "retailer": "The Wine House",
+   "price": 64.99,
+   "url": "https://www.winehouse.com/product/2019-vineyard-29-cru-cabernet-sauvignon-napa-valley-1bbcimn1ri28c",
+   "note": "out of stock; listing still up"
+  },
+  "winery_release": null,
+  "size_proxy": false,
+  "others": [
+   {
+    "retailer": "Chapel Hill Wine Company (NC)",
+    "price": 56.99,
+    "vintage": "2019",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.chapelhillwinecompany.com/wines/Vineyard-29-Cabernet-Sauvignon-Cru-Napa-Valley-2019-w0945440qn",
+    "note": "sale price (list $74.99); stock not shown"
+   },
+   {
+    "retailer": "The Wine House",
+    "price": 64.99,
+    "vintage": "2019",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.winehouse.com/product/2019-vineyard-29-cru-cabernet-sauvignon-napa-valley-1bbcimn1ri28c"
+   },
+   {
+    "retailer": "JJ Buckley",
+    "price": 167.94,
+    "vintage": "2019",
+    "size_ml": 1500,
+    "in_stock": false,
+    "url": "https://www.jjbuckley.com/wine/2019-vineyard-29-cru-cabernet-sauvignon/2019-10855-1500/",
+    "note": "magnum, out of stock"
+   },
+   {
+    "retailer": "Total Wine",
+    "price": null,
+    "vintage": "unknown",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.totalwine.com/wine/red-wine/cabernet-sauvignon/vineyard-29-cabernet-cru/p/101050750",
+    "note": "verify in browser; also wine.com 2019 page https://www.wine.com/product/vineyard-29-cru-cabernet-sauvignon-2019/1164070"
+   },
+   {
+    "retailer": "wine.com",
+    "price": 66.99,
+    "vintage": "2019",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.wine.com/product/vineyard-29-cru-cabernet-sauvignon-2019/1164070",
+    "evidence": "search_extract",
+    "flags": [
+     "orchestrator_cross_check"
+    ]
+   }
+  ],
+  "sanity_range": "",
+  "confidence": "medium",
+  "notes": "Cru is Vineyard 29's entry-level Cabernet (not the Estate). Two retailers show ~$57 sale price (list $75-76), but neither shows stock.",
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+ },
+ "2020|promontory penultimate harlan estate red napa valley|750": {
+  "key": "2020|promontory penultimate harlan estate red napa valley|750",
+  "identified_as": "Promontory Penultimate (Harlan family), Napa Valley Red, 2020, 750ml",
+  "best": {
+   "retailer": "Grand Cru Liquid Assets (Carlsbad, CA)",
+   "price": 349.0,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://grandcruliquidassets.com/products/2020-promontory-penultimate-napa-valley-bottle-750ml",
+   "vintage": "2020",
+   "size_ml": 750,
+   "in_stock": true,
+   "evidence": "page",
+   "flags": []
+  },
+  "exact_vintage": true,
+  "sold_out_exact": null,
+  "winery_release": {
+   "price": 375.0,
+   "vintage": "2020",
+   "url": "https://www.wineberserkers.com/t/2020-promontory-penultimate-offering/325532",
+   "note": "US offering price per Aug 2024 forum post (overseas $475); secondhand source"
+  },
+  "size_proxy": false,
+  "others": [
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": 549.94,
+    "vintage": "2018",
+    "size_ml": 750,
+    "in_stock": true,
+    "url": "https://www.saratogawine.com/?p=437480",
+    "note": "different vintage; Rapid Ship, 4 bottles"
+   },
+   {
+    "retailer": "wine.com",
+    "price": null,
+    "vintage": "unknown",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.wine.com/list/wine/promontory/7155-105496",
+    "note": "verify in browser; no 2020 Penultimate product in search results"
+   }
+  ],
+  "sanity_range": "",
+  "confidence": "medium",
+  "notes": "Only listing found is a smaller CA wine broker/retailer (36 in stock, $349, below the ~$375 US release); no major retailer listing for 2020 found.",
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+ },
+ "2016|nickel and nickel branding iron cabernet sauvignon napa valley|750": {
+  "key": "2016|nickel and nickel branding iron cabernet sauvignon napa valley|750",
+  "identified_as": "Nickel & Nickel Branding Iron Vineyard Cabernet Sauvignon, Oakville, Napa Valley, 2016, 750ml",
+  "best": {
+   "retailer": "Saratoga Wine Exchange",
+   "price": 116.86,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://www.saratogawine.com/producer/nickel-nickel/",
+   "vintage": "2023",
+   "size_ml": 750,
+   "in_stock": null,
+   "evidence": "page",
+   "flags": [
+    "stock_unconfirmed"
+   ]
+  },
+  "exact_vintage": false,
+  "sold_out_exact": null,
+  "winery_release": null,
+  "size_proxy": false,
+  "others": [
+   {
+    "retailer": "Spec's",
+    "price": 119.99,
+    "vintage": "unknown",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://specsonline.com/?p=33398",
+    "note": "current shelf vintage not stated; price varies by store"
+   },
+   {
+    "retailer": "wine.com",
+    "price": null,
+    "vintage": "2016",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.wine.com/product/nickel-and-nickel-branding-iron-cabernet-sauvignon-2016/515280",
+    "note": "verify in browser; no price in search extract"
+   },
+   {
+    "retailer": "Total Wine",
+    "price": null,
+    "vintage": "unknown",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.totalwine.com/wine/red-wine/cabernet-sauvignon/nickel-nickel-cabernet-sauvignon-branding-iron-vineyard/p/13790750",
+    "note": "verify in browser"
+   }
+  ],
+  "sanity_range": "",
+  "confidence": "low",
+  "notes": "No active 2016 listing found (Wine Chateau's 2016 page is gone). Best is a distant proxy: the current 2023 release at Saratoga, stock not labeled.",
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+ },
+ "2020|beaune theurons premier cru rouge domaine gagey louis jadot|750": {
+  "key": "2020|beaune theurons premier cru rouge domaine gagey louis jadot|750",
+  "identified_as": "Louis Jadot (Domaine Gagey) Beaune 1er Cru Les Theurons Rouge, 2020, 750ml",
+  "best": {
+   "retailer": "JJ Buckley",
+   "price": 59.94,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://www.jjbuckley.com/wine/2020-domaine-gagey-(louis-jadot)-gagey-louis-jadot-1er-cru-beaune-theurons/2020-215165-750/",
+   "vintage": "2020",
+   "size_ml": 750,
+   "in_stock": true,
+   "evidence": "page",
+   "flags": []
+  },
+  "exact_vintage": true,
+  "sold_out_exact": null,
+  "winery_release": null,
+  "size_proxy": false,
+  "others": [
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": 67.95,
+    "vintage": "2020",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.saratogawine.com/product/domaine-gagey-louis-jadot-beaune-1er-cru-theurons-2020-750ml/",
+    "note": "case of 6 only; long-term pre-arrival 4-8 months"
+   },
+   {
+    "retailer": "wine.com",
+    "price": null,
+    "vintage": "2020",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.wine.com/product/louis-jadot-beaune-theurons-premier-cru-domaine-gagey-2020/1169088",
+    "note": "verify in browser; no price in search extract"
+   }
+  ],
+  "sanity_range": "",
+  "confidence": "high",
+  "notes": "JJ Buckley has 7 bottles in stock. wine.com also lists a separate non-'Domaine Gagey' Jadot Beaune Theurons 2020 (likely the negociant bottling), so don't mix the two up.",
+  "checked_at": "2026-11-28T17:50:49.306540+00:00"
  }
 }

@@ -69,17 +69,26 @@ URL.
    Output: data/prices/bNN.json." Run **at most 5 at a time**, because they share the
    200-search budget. When all have finished, run `python run.py merge`. If an agent ran
    out of searches, its unpriced wines get picked up next run, since they aren't cached.
-5. **Score and export:** for each id, `python run.py score <id> --max-per-btl 80`, then
+5. **Cross-check wine.com and Total Wine yourself (shortlist only).** Agents' searches return
+   only titles and links, but yours include page text, which often shows the wine.com
+   price and "Sold Out" status and sometimes the Total Wine price. Run a first `score`
+   (step 6). Then, for the wines in the top ~10 Strong/Good lots, run one WebSearch each
+   with `allowed_domains: ["wine.com","totalwine.com"]` and query
+   `"<producer> <cuvée> <vintage>"`. For an exact wine, vintage and size match, record it:
+   `python run.py add-price "<key>" "wine.com" <price> --stock yes|no|unknown --url <url>`.
+   A lower in-stock price becomes the benchmark, and a sold-out one is kept as a reference.
+   These extracts are cached copies of unknown age, and Total Wine prices vary by store.
+6. **Score and export:** for each id, `python run.py score <id> --max-per-btl 80`, then
    `python run.py export "<id>=<Short name (date)>" ... --max-per-btl 80`. This writes
    `out/lots.json` and `out/lines.json`.
-6. **Update the dashboard** (Data artifact "Leland Little deal finder", slug
+7. **Update the dashboard** (Data artifact "Leland Little deal finder", slug
    `164d2a51-c631-4517-99c9-12cf83eb28e7`): upload_asset both files, then db_write `update`
    on `datasets/lots` and `datasets/lines` with the new `source.url` and
    `updated: {at, by}` (read each first for `ifVersion`). Then read
    `data/users/<id from db_whoami>/check` and `runs` and fix anything that failed.
-7. **Save caches:** commit `data/price_cache.json` and `data/triage_cache.json` (not the
+8. **Save caches:** commit `data/price_cache.json` and `data/triage_cache.json` (not the
    harvest files) and push.
-8. **Report in chat:** the top 5-10 lots by % below retail with Strong or Good verdicts:
+9. **Report in chat:** the top 5-10 lots by % below retail with Strong or Good verdicts:
    lot number and link, wine, all-in per 750ml, retail per 750ml, % below, max bid, and any
    condition or fallback-price caveat. End with the dashboard link card.
 
@@ -87,7 +96,7 @@ URL.
 
 Bids change much faster than retail prices. A rerun on auction morning or mid-auction is
 steps 1, 3 (only new candidates get priced, from the cache), 4 if there are any batches,
-then 5-8. Usually that takes a few minutes.
+then 5-9. Usually that takes a few minutes.
 
 ## Scheduling (only for auctions Alex names)
 
@@ -107,8 +116,10 @@ etc.) are cosmetic. Risk is flagged on the dashboard; it is not priced in.
 
 ## Known limits
 
-- wine.com, totalwine.com and K&L block automated access (robots rules, 403s or a CAPTCHA),
-  so their prices are used only when they show up in search results or K&L pages load.
+- wine.com, totalwine.com and K&L block automated access (robots rules, 403s or a CAPTCHA).
+  wine.com and Total Wine prices come only from search-result page text (step 5), which
+  shows a price for some wines but not all. K&L pages load intermittently. Google's own
+  results (with price and stock) can't be queried from here.
   Benchmark Wine Group, Saratoga, Flatiron, JJ Buckley, Total Wine Concierge, Wine Access
   and many shops load fine. Never try to get around a CAPTCHA.
 - Rough triage estimates are leads, not prices. The dashboard shows them separately.

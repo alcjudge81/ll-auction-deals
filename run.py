@@ -92,6 +92,33 @@ def cmd_triage_queue(a):
     print(f"{len(L)} wines need a triage estimate -> {len(list(tdir.glob('*.json')))} batches in {tdir}")
 
 
+def cmd_add_price(a):
+    """Record a wine.com / Total Wine (or any) observation the orchestrator found itself."""
+    cache = load_cache()
+    if a.key not in cache:
+        raise SystemExit(f"unknown key {a.key}; price it with an agent first")
+    r = cache[a.key]
+    obs = {"retailer": a.retailer, "price": a.price, "vintage": a.vintage or a.key.split("|")[0],
+           "size_ml": int(a.key.split("|")[2]), "in_stock": {"yes": True, "no": False}.get(a.stock),
+           "url": a.url, "evidence": "search_extract", "flags": ["orchestrator_cross_check"]}
+    r.setdefault("others", []).append(obs)
+    exact = obs["vintage"] == a.key.split("|")[0]
+    if exact and obs["in_stock"] is not False:
+        b = r.get("best") or {}
+        if not b or not r.get("exact_vintage") or (b.get("price") or 9e9) > a.price:
+            if obs["in_stock"] is None:
+                obs["flags"].append("stock_unconfirmed")
+            r["best"], r["exact_vintage"] = obs, True
+            if r.get("confidence") in (None, "none", "low"):
+                r["confidence"] = "medium"
+    elif exact and obs["in_stock"] is False:
+        so = r.get("sold_out_exact") or {}
+        if not so or (so.get("price") or 9e9) > a.price:
+            r["sold_out_exact"] = {"retailer": a.retailer, "price": a.price, "url": a.url, "note": "sold out (search extract)"}
+    CACHE.write_text(json.dumps(cache, indent=1))
+    print("updated", a.key, "->", (r.get("best") or {}).get("retailer"), (r.get("best") or {}).get("price"))
+
+
 def cmd_merge(a):
     cache = load_cache()
     now = datetime.now(timezone.utc).isoformat()
@@ -226,6 +253,9 @@ if __name__ == "__main__":
     x.add_argument("--batch", type=int, default=10); x.add_argument("--max-per-btl", type=float, default=None)
     x.add_argument("--factor", type=float, default=1.30)
     s.add_parser("merge")
+    x = s.add_parser("add-price"); x.add_argument("key"); x.add_argument("retailer"); x.add_argument("price", type=float)
+    x.add_argument("--stock", choices=["yes", "no", "unknown"], default="unknown"); x.add_argument("--url", default="")
+    x.add_argument("--vintage", default="")
     x = s.add_parser("harvest"); x.add_argument("urls", nargs="+")
     x = s.add_parser("triage-queue"); x.add_argument("auctions", nargs="+"); x.add_argument("--batch", type=int, default=125)
     x = s.add_parser("candidates"); x.add_argument("auctions", nargs="+"); x.add_argument("--threshold", type=float, default=0.20)
@@ -242,4 +272,4 @@ if __name__ == "__main__":
     a = p.parse_args()
     {"ingest": cmd_ingest, "queue": cmd_queue, "merge": cmd_merge, "score": cmd_score,
      "candidates": cmd_candidates, "export": cmd_export, "harvest": cmd_harvest,
-     "triage-queue": cmd_triage_queue}[a.cmd](a)
+     "triage-queue": cmd_triage_queue, "add-price": cmd_add_price}[a.cmd](a)

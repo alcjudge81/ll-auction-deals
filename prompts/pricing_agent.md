@@ -51,37 +51,18 @@ request", common at Saratoga and some others, and they are often inflated. Put t
   `https://www.benchmarkwine.com/search?q=<producer+wine>` (shows vintages, prices, stock),
   `https://www.saratogawine.com/producer/<producer-slug>/`,
   `https://concierge.totalwine.com/?s=<words>`, and producer or winery pages you already know.
-- **wine.com and Total Wine via search extracts.** Their pages can't be fetched, but
-  `WebSearch` results include a text extract of each page, which often shows the price
-  (e.g. "$749.97", or `"offers":{"price":989.99}`) and, on wine.com, stock words like
-  "Sold Out - was $989.99" or "Currently Unavailable". For every wine, run **one** search
-  restricted to them: `allowed_domains: ["wine.com","totalwine.com"]`, query
-  `"<producer> <cuvée> <vintage>"`. Read the extracts carefully:
-  - Make sure the extract is for the exact wine, vintage **and size** (wine.com lists
-    halves, magnums, 6L and 6-pack futures as separate products).
-  - "Sold Out", "Out of Stock" or "Currently Unavailable" means sold out: it can only be
-    `sold_out_exact`.
-  - A price with no stock words means stock unknown. Set `in_stock: null`,
-    `evidence: "search_extract"`, add the flag `stock_unconfirmed`, and confidence can be
-    at most `medium`.
-  - Extracts are cached copies of unknown age. If one looks stale (e.g. "Ships Thu, Mar 21",
-    a pre-sale date in the past), add the flag `stale_extract` and prefer a fetched page
-    from another retailer.
-  - Total Wine prices vary by store: add the flag `price_varies_by_store`. Record "Mix 6"
-    prices as `discount_price`.
-- **Fetchable:** saratogawine.com (product and `/producer/<name>/` pages show many
-  vintages at once), benchmarkwine.com `/winery/<id>` pages (whole verticals; out-of-stock
-  rows show no price), flatiron-wines.com, jjbuckley.com, acmefinewines.com,
-  concierge.totalwine.com, wineaccess.com, most Shopify-style shops. klwines.com works
-  sometimes.
-- **Not fetchable (don't try):** wine.com, www.totalwine.com, wine-searcher.com,
-  sokolin.com, garyswine.com, calvertwoodley.com. If one of these looks like the best
-  source, record its URL in `others` with `price: null` and `"note": "verify in browser"`
-  so it can be checked by hand.
+- **wine.com and Total Wine** can't be fetched. In some sessions `WebSearch` results include
+  a text extract of each page with the price and, on wine.com, "Sold Out - was $X" or
+  "Currently Unavailable". In others (often inside agents) they return only titles and
+  URLs. If you see extracts, use them: price with no stock words means `in_stock: null`,
+  `evidence: "search_extract"`, flag `stock_unconfirmed`, confidence at most `medium`; and
+  "Sold Out" means `sold_out_exact` only. If you only get URLs, don't spend more searches
+  on these two sites. Put the exact-match wine.com or Total Wine product URL in `others`
+  with `price: null` and `"note": "cross-check"`, and the orchestrator will check it.
 - To save budget, fetch one **producer or vertical page** that lists several vintages at
   once, and reuse it for every wine in your batch from that producer.
 
-## Method (budget: at most 2 searches (one of them the wine.com/Total Wine search) and about 4 fetches per wine)
+## Method (budget: at most 2 searches and about 4 fetches per wine)
 
 1. Work out the wine precisely: producer, cuvée, appellation, vintage, size. Watch
    for traps: second wines vs. the grand vin (e.g. Pavillon Rouge vs. Château Margaux),
@@ -93,8 +74,7 @@ request", common at Saratoga and some others, and they are often inflated. Put t
    `["wine.com","totalwine.com","klwines.com","astorwines.com","zachys.com","wallywine.com","hi-timewine.com","saratogawine.com","flatiron-wines.com","benchmarkwine.com","hdhwine.com","jjbuckley.com"]`.
    For wines more than 15 years old, add fine and rare specialists (benchmarkwine.com,
    hdhwine.com, klwines.com, zachys.com, wallywine.com, rarewineco.com).
-3. Read wine.com and Total Wine prices from that search's extracts (see Tool facts).
-   Use `WebFetch` on pages that allow it to confirm price and stock (`evidence: "page"`).
+3. Use `WebFetch` on pages that allow it to confirm price and stock (`evidence: "page"`).
    Don't retry blocked sites.
 4. Stop once you have an in-stock, exact-match price from an eligible retailer and one
    more check for something lower.
