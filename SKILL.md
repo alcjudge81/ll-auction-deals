@@ -1,0 +1,116 @@
+---
+name: leland-little-deals
+description: Find good-value lots in a Leland Little wine or spirits auction by checking current bids against verified US retail prices. Use when Alex shares a lelandlittle.com auction link or asks to run, rerun or schedule the deal finder.
+---
+
+# Leland Little deal finder
+
+Finds lots in a Leland Little (lelandlittle.com) auction that are well below the lowest
+trustworthy US retail price, at the current asking bid. Wine first; spirits are supported
+but less reliable. The output is the "Leland Little deal finder" dashboard and a short
+chat summary.
+
+## Inputs and defaults (Alex can override any of them per run)
+
+- **Auction URL(s)**, e.g. `https://www.lelandlittle.com/auction/fine-wine-auction/265929/`.
+- **Max cost per 750ml, all-in: $80** (`--max-per-btl`). Lots above this at the current
+  asking bid are skipped entirely. **Every price is normalised to per 750ml**: a magnum
+  counts as two bottles and a half bottle as half of one.
+- **All-in factor: 1.30 × asking bid.** That is the 20% buyer's premium on LelandLittle.com,
+  about 7.5% Orange County NC tax (all alcohol is picked up in Hillsborough), and a buffer.
+  Add 3.5% if he pays by card.
+- **Target discount for "max bid": 30%.**
+- **Verification budget: about 40-50 wines per run** (`--max-wines 45`). A run (one turn)
+  gets 200 WebSearch calls in total, shared by every agent, and WebFetch has a similar
+  ceiling. The cache carries prices forward, so each run only prices what's new.
+
+## Hard rules
+
+- Identify what is in a lot **only from the Lot Details text** (the API `description`
+  field), never from the lot title or images. The parser does this.
+- The retail benchmark is the **lowest price at a trustworthy, active US retailer** for the
+  exact wine, vintage and size. Wine-Searcher averages, Vivino, CellarTracker and auction
+  results are never the benchmark. Fallbacks (a neighbouring in-stock vintage, a sold-out
+  exact-vintage listing, a winery release price) are allowed but flagged.
+- Only create scheduled tasks for **auctions Alex names**. Never pick auctions on your own.
+- Never bid, register or sign in on Leland Little. This tool only reads.
+
+## Setup (every run starts in a fresh workspace)
+
+The code and caches live in the private repo `alcjudge81/ll-auction-deals`. Attach it with
+add_repo (`owner: alcjudge81`, `repo: ll-auction-deals`, `access: push`) and clone it. The
+domain `www.lelandlittle.com` must be on the claude.ai allowlist (it is). Python needs only
+`requests`.
+
+## Steps
+
+All commands run from the repo root. `<ids>` are the numeric auction ids at the end of each
+URL.
+
+1. **Harvest and parse** (about a minute per auction):
+   `python run.py harvest <url> [<url> ...]`
+   This pulls every lot's Lot Details, asking bid, high bid and bid count from Leland
+   Little's JSON API and parses each line (vintage, wine, quantity, size, fill/ullage,
+   cork and label codes, and condition risk). Fix any `UNPARSED` lines it prints before
+   going on.
+2. **Triage (cheap, no web):** `python run.py triage-queue <ids>`. For each batch file in
+   `data/triage_in/`, launch one background general-purpose agent: "Read
+   prompts/triage_agent.md and follow it exactly. Input: data/triage_in/tNN.json. Output:
+   data/triage_out/tNN.json." Wines already in `data/triage_cache.json` are skipped, so
+   repeat runs cost almost nothing here. Wait for every agent to finish.
+3. **Pick candidates:** `python run.py merge` (folds triage into the cache), then
+   `python run.py candidates <ids> --max-per-btl 80 --threshold 0.20 --max-wines 45`.
+   This keeps lots under the cap whose rough estimate says they could be 20% or more below
+   retail. It drops wines already priced in the last 14 days (or tried and not found in the last
+   2 days) and writes batches of 10 to `data/batches/`. Candidates are ranked by rough
+   estimated discount, so the most promising lots get verified first.
+4. **Verify retail prices:** launch one background general-purpose agent per batch:
+   "Read prompts/pricing_agent.md and follow it exactly. Input: data/batches/bNN.json.
+   Output: data/prices/bNN.json." Run **at most 5 at a time**, because they share the
+   200-search budget. When all have finished, run `python run.py merge`. If an agent ran
+   out of searches, its unpriced wines get picked up next run, since they aren't cached.
+5. **Score and export:** for each id, `python run.py score <id> --max-per-btl 80`, then
+   `python run.py export "<id>=<Short name (date)>" ... --max-per-btl 80`. This writes
+   `out/lots.json` and `out/lines.json`.
+6. **Update the dashboard** (Data artifact "Leland Little deal finder", slug
+   `164d2a51-c631-4517-99c9-12cf83eb28e7`): upload_asset both files, then db_write `update`
+   on `datasets/lots` and `datasets/lines` with the new `source.url` and
+   `updated: {at, by}` (read each first for `ifVersion`). Then read
+   `data/users/<id from db_whoami>/check` and `runs` and fix anything that failed.
+7. **Save caches:** commit `data/price_cache.json` and `data/triage_cache.json` (not the
+   harvest files) and push.
+8. **Report in chat:** the top 5-10 lots by % below retail with Strong or Good verdicts:
+   lot number and link, wine, all-in per 750ml, retail per 750ml, % below, max bid, and any
+   condition or fallback-price caveat. End with the dashboard link card.
+
+## Reruns during an auction
+
+Bids change much faster than retail prices. A rerun on auction morning or mid-auction is
+steps 1, 3 (only new candidates get priced, from the cache), 4 if there are any batches,
+then 5-8. Usually that takes a few minutes.
+
+## Scheduling (only for auctions Alex names)
+
+When Alex asks to schedule an auction, create two scheduled tasks with create_trigger:
+the evening before (about 6:40pm ET) and the morning of (about 7:40am ET; Leland Little
+auctions open at 10am ET). Each prompt is: "Run the leland-little-deals skill for <url>
+with max $<cap> per 750ml, update the dashboard, and post the top deals." Confirm the
+times and the cap with him first.
+
+## Interpreting condition codes
+
+These follow Leland Little's Alcohol Terms Index. Fill: into neck / bn / ts are fine;
+vhs is minor; hs is moderate when young (fine past ~25 years); htms or ms is high; ls is
+severe. Burgundy-style bottles use cm of ullage: 3cm or less is normal, over 7.5cm is risky.
+`sos` (seepage) and `pc` (protruding cork) suggest heat damage. Label codes (bsl, snl,
+etc.) are cosmetic. Risk is flagged on the dashboard; it is not priced in.
+
+## Known limits
+
+- wine.com, totalwine.com and K&L block automated access (robots rules, 403s or a CAPTCHA),
+  so their prices are used only when they show up in search results or K&L pages load.
+  Benchmark Wine Group, Saratoga, Flatiron, JJ Buckley, Total Wine Concierge, Wine Access
+  and many shops load fine. Never try to get around a CAPTCHA.
+- Rough triage estimates are leads, not prices. The dashboard shows them separately.
+- Mixed lots are priced line by line. If some lines can't be priced, the lot is "Partial"
+  and its % below is a floor.

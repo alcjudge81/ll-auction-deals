@@ -1,0 +1,112 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+  .ll { font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .ll h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+  .ll .lede { color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-md); max-width: 70ch; }
+  .ll .controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; margin: var(--cds-gap-md) 0; }
+  .ll .controls label { display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .ll .controls input[type=number] { width: 7em; padding: 6px 8px; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); color: var(--color-fg); font: inherit; }
+  .ll .controls .check { flex-direction: row; align-items: center; gap: 6px; padding-bottom: 8px; }
+  .ll h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-lg) 0 var(--cds-gap-xs); }
+  .ll .hint { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-sm); }
+  .ll .tw { overflow-x: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+  .ll table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-body); font-variant-numeric: tabular-nums; }
+  .ll th { text-align: left; font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); padding: 8px 10px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; cursor: pointer; background: var(--color-panel); position: sticky; top: 0; }
+  .ll td { padding: 7px 10px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+  .ll td.n, .ll th.n { text-align: right; white-space: nowrap; }
+  .ll tbody tr.row { cursor: pointer; }
+  .ll tbody tr.row:hover { background: var(--color-panel); }
+  .ll tbody tr.sel { background: var(--color-panel); }
+  .ll .wine { min-width: 16em; }
+  .ll .pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); white-space: nowrap; }
+  .ll .t-Strong { color: var(--color-ok); border-color: var(--color-ok); }
+  .ll .t-Good { color: var(--color-ok); }
+  .ll .t-Marginal, .ll .t-Partial { color: var(--color-warn); }
+  .ll .t-Risky { color: var(--color-bad); }
+  .ll .t-No { color: var(--color-fg-muted); }
+  .ll .risk-high, .ll .risk-severe { color: var(--color-bad); }
+  .ll .risk-moderate { color: var(--color-warn); }
+  .ll .muted { color: var(--color-fg-muted); }
+  .ll .detail { margin-top: var(--cds-gap-md); padding: var(--cds-pad-lg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+  .ll .detail h3 { margin: 0 0 var(--cds-gap-sm); font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); }
+  .ll .detail table { background: var(--color-bg); }
+  .ll .empty { padding: var(--cds-pad-lg); color: var(--color-fg-muted); }
+  .ll a { color: inherit; }
+  .ll details { margin-top: var(--cds-gap-xl); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .ll details li { margin: 4px 0; }
+</style>
+
+<div class="ll">
+  <h1 id="title">Leland Little deal finder</h1>
+  <p class="lede" id="takeaway">At today's asking bids, <b data-draw="n-good" data-source="summary" data-field="good" data-row="0" class="dash-skeleton"></b> verified lots are at least 25% below the lowest trustworthy retail price, out of <b data-draw="n-shown" data-source="summary" data-field="shown" data-row="0" class="dash-skeleton"></b> lots under the per-bottle cap.</p>
+
+  <div class="controls" id="filters">
+    <label>Auction
+      <select class="dash-select" data-draw="auction-select" aria-label="Auction" data-source="lots"></select>
+    </label>
+    <label>Max all-in $ per 750ml
+      <input type="number" id="f-max" min="0" step="5" placeholder="80">
+    </label>
+    <label>Min % below retail
+      <input type="number" id="f-min" min="0" max="100" step="5" placeholder="0">
+    </label>
+    <label class="check"><input type="checkbox" id="f-risk"> Hide high condition risk</label>
+    <label class="check"><input type="checkbox" id="f-proxy"> Exact-vintage prices only</label>
+  </div>
+
+  <h2 id="verified-heading">Verified against retail</h2>
+  <p class="hint">Sorted by % below retail. Click a row for every bottle, its condition and the retail source. "Max bid" is the highest hammer price that still keeps you 30% below retail and under your per-bottle cap, all-in.</p>
+  <div class="tw">
+    <table id="verified" data-source="lots" data-row-key="lot_id">
+      <thead><tr>
+        <th data-field="lot" data-sort="lot">Lot</th>
+        <th data-field="wine" data-sort="wine">Wine</th>
+        <th class="n" data-field="bottles" data-sort="bottles">750ml eq.</th>
+        <th class="n" data-field="ask" data-sort="ask">Asking</th>
+        <th class="n" data-field="all_in_per_btl" data-sort="all_in_per_btl">All-in /750ml</th>
+        <th class="n" data-field="retail_per_btl" data-sort="retail_per_btl">Retail /750ml</th>
+        <th class="n" data-field="discount" data-sort="discount">Below retail</th>
+        <th class="n" data-field="max_bid" data-sort="max_bid">Max bid</th>
+        <th data-field="tier" data-sort="tier">Verdict</th>
+        <th data-field="confidence" data-sort="confidence">Price confidence</th>
+        <th data-field="condition_risk" data-sort="condition_risk">Condition</th>
+      </tr></thead>
+      <tbody data-draw="verified-rows"></tbody>
+    </table>
+  </div>
+
+  <div class="detail" id="lot-detail" data-draw="detail" data-source="lines"></div>
+
+  <h2 id="rough-heading">Not yet verified (rough estimates only)</h2>
+  <p class="hint">These lots have only a knowledge-based retail range, not a checked retail price. Treat the estimate as a lead, and ask for a verification run on any that interest you.</p>
+  <div class="tw">
+    <table id="rough" data-source="lots" data-row-key="lot_id">
+      <thead><tr>
+        <th data-field="lot" data-sort="lot">Lot</th>
+        <th data-field="wine" data-sort="wine">Wine</th>
+        <th class="n" data-field="bottles" data-sort="bottles">750ml eq.</th>
+        <th class="n" data-field="ask" data-sort="ask">Asking</th>
+        <th class="n" data-field="all_in_per_btl" data-sort="all_in_per_btl">All-in /750ml</th>
+        <th class="n" data-field="est_low" data-sort="est_low">Est. retail (lot)</th>
+        <th class="n" data-field="est_discount" data-sort="est_discount">Rough % below</th>
+        <th data-field="condition_risk" data-sort="condition_risk">Condition</th>
+      </tr></thead>
+      <tbody data-draw="rough-rows"></tbody>
+    </table>
+  </div>
+
+  <details id="method">
+    <summary>How the numbers are worked out</summary>
+    <ul>
+      <li><b>All-in</b> = asking bid × 1.30: Leland Little's 20% buyer's premium, about 7.5% Orange County NC sales tax (all alcohol is picked up in Hillsborough), and a small buffer.</li>
+      <li><b>Every price is per 750ml.</b> A magnum counts as two 750ml bottles and a half bottle as half of one, for the per-bottle cap, the all-in cost and the retail comparison alike.</li>
+      <li><b>Retail</b> = the lowest price a US consumer can pay now at a trustworthy retailer for the exact wine, vintage and size. Wine-Searcher averages, Vivino and auction results are never used. When the exact vintage isn't in stock anywhere, the lowest of three fallbacks is used and flagged: an in-stock neighbouring vintage, a sold-out listing for the exact vintage, or the winery's release price.</li>
+      <li><b>Verdict</b>: Strong = 40%+ below retail with medium or high price confidence and minor condition risk at most. Good = 25%+. Marginal = 10-25%. Risky condition = 25%+ below retail, but with a fill, ullage or seepage flag that makes it a gamble. Partial = not every bottle in a mixed lot could be priced, so the % below counts only the priced bottles and is a floor.</li>
+      <li><b>Condition</b> comes from the Lot Details codes, using Leland Little's Alcohol Terms Index: fill levels, ullage in cm, seepage and protruding or depressed corks.</li>
+      <li>Only the Lot Details text is used to identify what is in a lot, never the lot title or photos.</li>
+    </ul>
+  </details>
+</div>
+
+<script src="app.js"></script>

@@ -1,0 +1,5168 @@
+{
+"2019|y ygrec d yquem|750": {
+"key": "2019|y ygrec d yquem|750",
+"low": 160,
+"high": 240,
+"familiarity": 2,
+"basis": "Yquem dry white, recent vintage"
+},
+"2017|alban vineyards lorraine alban estate syrah edna valley|750": {
+"key": "2017|alban vineyards lorraine alban estate syrah edna valley|750",
+"low": 90,
+"high": 140,
+"familiarity": 2,
+"basis": "Alban top syrah, mailing-list cult"
+},
+"2020|alban vineyards patrina alban estate syrah edna valley|750": {
+"key": "2020|alban vineyards patrina alban estate syrah edna valley|750",
+"low": 50,
+"high": 75,
+"familiarity": 2,
+"basis": "Alban entry estate syrah"
+},
+"2017|alban vineyards reva alban estate syrah edna valley|750": {
+"key": "2017|alban vineyards reva alban estate syrah edna valley|750",
+"low": 70,
+"high": 110,
+"familiarity": 2,
+"basis": "Alban mid-tier syrah"
+},
+"2018|alban vineyards reva alban estate syrah edna valley|750": {
+"key": "2018|alban vineyards reva alban estate syrah edna valley|750",
+"low": 70,
+"high": 110,
+"familiarity": 2,
+"basis": "Alban mid-tier syrah"
+},
+"2015|alexana revana vineyard 10th anniversary vintage pinot noir dundee hills|750": {
+"key": "2015|alexana revana vineyard 10th anniversary vintage pinot noir dundee hills|750",
+"low": 50,
+"high": 90,
+"familiarity": 1,
+"basis": "Oregon estate pinot, special bottling"
+},
+"1994|alexander valley vineyards wetzel family estate merlot alexander valley|750": {
+"key": "1994|alexander valley vineyards wetzel family estate merlot alexander valley|750",
+"low": 20,
+"high": 50,
+"familiarity": 1,
+"basis": "value Sonoma merlot, old, no premium"
+},
+"1996|alexander valley vineyards wetzel family estate merlot alexander valley|750": {
+"key": "1996|alexander valley vineyards wetzel family estate merlot alexander valley|750",
+"low": 20,
+"high": 50,
+"familiarity": 1,
+"basis": "value Sonoma merlot, old, no premium"
+},
+"1993|amarone della valpolicella classico bertani|750": {
+"key": "1993|amarone della valpolicella classico bertani|750",
+"low": 150,
+"high": 300,
+"familiarity": 2,
+"basis": "Bertani library Amarone, mature"
+},
+"1995|amarone della valpolicella classico bertani|750": {
+"key": "1995|amarone della valpolicella classico bertani|750",
+"low": 150,
+"high": 300,
+"familiarity": 2,
+"basis": "Bertani library Amarone, mature"
+},
+"1996|amarone della valpolicella classico bertani|750": {
+"key": "1996|amarone della valpolicella classico bertani|750",
+"low": 140,
+"high": 280,
+"familiarity": 2,
+"basis": "Bertani library Amarone, mature"
+},
+"2009|anderson s conn valley vineyard estate reserve cabernet sauvignon napa valley|750": {
+"key": "2009|anderson s conn valley vineyard estate reserve cabernet sauvignon napa valley|750",
+"low": 80,
+"high": 130,
+"familiarity": 2,
+"basis": "Napa estate reserve cab, mature"
+},
+"2011|anderson s conn valley vineyard estate reserve cabernet sauvignon napa valley|750": {
+"key": "2011|anderson s conn valley vineyard estate reserve cabernet sauvignon napa valley|750",
+"low": 70,
+"high": 110,
+"familiarity": 2,
+"basis": "Napa estate reserve cab, weak vintage"
+},
+"2010|anderson s conn valley vineyards magnum eloge red napa valley|1500": {
+"key": "2010|anderson s conn valley vineyards magnum eloge red napa valley|1500",
+"low": 280,
+"high": 420,
+"familiarity": 2,
+"basis": "ACV top blend, magnum"
+},
+"2009|anderson s conn valley vineyards eloge red napa valley|750": {
+"key": "2009|anderson s conn valley vineyards eloge red napa valley|750",
+"low": 130,
+"high": 190,
+"familiarity": 2,
+"basis": "ACV top blend"
+},
+"2006|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|750": {
+"key": "2006|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|750",
+"low": 80,
+"high": 130,
+"familiarity": 2,
+"basis": "Napa estate reserve cab, mature"
+},
+"2006|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|1500": {
+"key": "2006|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|1500",
+"low": 170,
+"high": 280,
+"familiarity": 2,
+"basis": "Napa estate reserve cab, magnum"
+},
+"2007|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|1500": {
+"key": "2007|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|1500",
+"low": 180,
+"high": 300,
+"familiarity": 2,
+"basis": "Napa estate reserve cab, strong vintage, magnum"
+},
+"2008|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|1500": {
+"key": "2008|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|1500",
+"low": 170,
+"high": 280,
+"familiarity": 2,
+"basis": "Napa estate reserve cab, magnum"
+},
+"2010|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|1500": {
+"key": "2010|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|1500",
+"low": 170,
+"high": 280,
+"familiarity": 2,
+"basis": "Napa estate reserve cab, magnum"
+},
+"1993|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|750": {
+"key": "1993|anderson s conn valley vineyards estate reserve cabernet sauvignon napa valley|750",
+"low": 80,
+"high": 150,
+"familiarity": 1,
+"basis": "early ACV reserve cab, old"
+},
+"2010|anderson s conn valley vineyards right bank red napa valley|750": {
+"key": "2010|anderson s conn valley vineyards right bank red napa valley|750",
+"low": 50,
+"high": 90,
+"familiarity": 1,
+"basis": "ACV merlot/franc blend"
+},
+"2020|anomaly cabernet sauvignon st helena napa valley|750": {
+"key": "2020|anomaly cabernet sauvignon st helena napa valley|750",
+"low": 90,
+"high": 130,
+"familiarity": 1,
+"basis": "small Napa cab, fire vintage"
+},
+"2022|anomaly cabernet sauvignon st helena napa valley|750": {
+"key": "2022|anomaly cabernet sauvignon st helena napa valley|750",
+"low": 100,
+"high": 140,
+"familiarity": 1,
+"basis": "small Napa cab, current release"
+},
+"2023|anomaly cabernet sauvignon st helena napa valley|750": {
+"key": "2023|anomaly cabernet sauvignon st helena napa valley|750",
+"low": 100,
+"high": 140,
+"familiarity": 1,
+"basis": "small Napa cab, current release"
+},
+"2022|anomaly designation red napa valley|750": {
+"key": "2022|anomaly designation red napa valley|750",
+"low": 100,
+"high": 200,
+"familiarity": 1,
+"basis": "small Napa producer, upper tier blend"
+},
+"1999|barbaresco gaja|750": {
+"key": "1999|barbaresco gaja|750",
+"low": 280,
+"high": 420,
+"familiarity": 2,
+"basis": "Gaja flagship Barbaresco, mature"
+},
+"2006|barbaresco gaja|1500": {
+"key": "2006|barbaresco gaja|1500",
+"low": 550,
+"high": 850,
+"familiarity": 2,
+"basis": "Gaja Barbaresco, magnum"
+},
+"2000|barnett vineyards merlot napa valley|750": {
+"key": "2000|barnett vineyards merlot napa valley|750",
+"low": 35,
+"high": 80,
+"familiarity": 1,
+"basis": "Spring Mtn merlot, old, little premium"
+},
+"2010|barolo cannubi comm g b burlotto|750": {
+"key": "2010|barolo cannubi comm g b burlotto|750",
+"low": 140,
+"high": 260,
+"familiarity": 2,
+"basis": "Burlotto cru, great vintage, hot producer"
+},
+"2015|barolo cannubi comm g b burlotto|750": {
+"key": "2015|barolo cannubi comm g b burlotto|750",
+"low": 100,
+"high": 170,
+"familiarity": 2,
+"basis": "Burlotto cru, hot producer"
+},
+"2011|barolo falletto bruno giacosa|750": {
+"key": "2011|barolo falletto bruno giacosa|750",
+"low": 170,
+"high": 280,
+"familiarity": 2,
+"basis": "Giacosa white label cru"
+},
+"1997|barolo le rocche del falletto di serralunga d alba bruno giacosa|750": {
+"key": "1997|barolo le rocche del falletto di serralunga d alba bruno giacosa|750",
+"low": 280,
+"high": 450,
+"familiarity": 2,
+"basis": "Giacosa top cru, mature"
+},
+"2016|barolo lecinquevigne damilano|750": {
+"key": "2016|barolo lecinquevigne damilano|750",
+"low": 38,
+"high": 60,
+"familiarity": 2,
+"basis": "entry Barolo, great vintage"
+},
+"2010|barolo monvigliero comm g b burlotto|750": {
+"key": "2010|barolo monvigliero comm g b burlotto|750",
+"low": 280,
+"high": 480,
+"familiarity": 2,
+"basis": "Burlotto flagship cru, great vintage"
+},
+"2013|barolo monvigliero comm g b burlotto|750": {
+"key": "2013|barolo monvigliero comm g b burlotto|750",
+"low": 220,
+"high": 380,
+"familiarity": 2,
+"basis": "Burlotto flagship cru"
+},
+"1997|barolo riserva stefano farina|750": {
+"key": "1997|barolo riserva stefano farina|750",
+"low": 40,
+"high": 90,
+"familiarity": 1,
+"basis": "minor negociant Barolo, mature"
+},
+"2010|barolo vigna rionda riserva massolino|750": {
+"key": "2010|barolo vigna rionda riserva massolino|750",
+"low": 200,
+"high": 320,
+"familiarity": 2,
+"basis": "Massolino top riserva, great vintage"
+},
+"2008|barolo vigneto monvigliero comm g b burlotto|750": {
+"key": "2008|barolo vigneto monvigliero comm g b burlotto|750",
+"low": 200,
+"high": 380,
+"familiarity": 2,
+"basis": "Burlotto flagship cru"
+},
+"2012|batard montrachet grand cru domaine vincent and sophie morey|750": {
+"key": "2012|batard montrachet grand cru domaine vincent and sophie morey|750",
+"low": 280,
+"high": 450,
+"familiarity": 2,
+"basis": "grand cru white Burgundy, good grower"
+},
+"1995|beaulieu vineyard private reserve georges de latour cabernet sauvignon napa valley|750": {
+"key": "1995|beaulieu vineyard private reserve georges de latour cabernet sauvignon napa valley|750",
+"low": 90,
+"high": 160,
+"familiarity": 2,
+"basis": "classic Napa reserve cab, mature"
+},
+"1997|beaulieu vineyard private reserve georges de latour cabernet sauvignon napa valley|750": {
+"key": "1997|beaulieu vineyard private reserve georges de latour cabernet sauvignon napa valley|750",
+"low": 110,
+"high": 200,
+"familiarity": 2,
+"basis": "classic Napa reserve cab, top vintage"
+},
+"2020|beaune theurons premier cru rouge domaine gagey louis jadot|750": {
+"key": "2020|beaune theurons premier cru rouge domaine gagey louis jadot|750",
+"low": 50,
+"high": 80,
+"familiarity": 2,
+"basis": "Jadot Beaune 1er cru"
+},
+"2002|beaune bressandes domaine des heritiers louis jadot|750": {
+"key": "2002|beaune bressandes domaine des heritiers louis jadot|750",
+"low": 60,
+"high": 120,
+"familiarity": 2,
+"basis": "Jadot Beaune 1er cru, mature"
+},
+"2019|bedrock wine co areio e vento e amor evangelho vineyard red contra costa county|750": {
+"key": "2019|bedrock wine co areio e vento e amor evangelho vineyard red contra costa county|750",
+"low": 45,
+"high": 80,
+"familiarity": 1,
+"basis": "Bedrock old-vine field blend"
+},
+"2020|bedrock wine co areio e vento e amor evangelho vineyard red contra costa county|750": {
+"key": "2020|bedrock wine co areio e vento e amor evangelho vineyard red contra costa county|750",
+"low": 45,
+"high": 80,
+"familiarity": 1,
+"basis": "Bedrock old-vine field blend"
+},
+"2019|bedrock wine co bedrock vineyard heritage red sonoma valley sonoma county|750": {
+"key": "2019|bedrock wine co bedrock vineyard heritage red sonoma valley sonoma county|750",
+"low": 45,
+"high": 70,
+"familiarity": 2,
+"basis": "Bedrock flagship heritage blend"
+},
+"2018|bedrock wine co bien nacido vineyard x block syrah santa maria valley|750": {
+"key": "2018|bedrock wine co bien nacido vineyard x block syrah santa maria valley|750",
+"low": 40,
+"high": 70,
+"familiarity": 1,
+"basis": "Bedrock single-vineyard syrah"
+},
+"2018|bedrock wine co carlisle vineyard zinfandel russian river valley|750": {
+"key": "2018|bedrock wine co carlisle vineyard zinfandel russian river valley|750",
+"low": 40,
+"high": 65,
+"familiarity": 2,
+"basis": "Bedrock single-vineyard zin"
+},
+"2019|bedrock wine co limerick lane vineyard zinfandel russian river valley sonoma county|750": {
+"key": "2019|bedrock wine co limerick lane vineyard zinfandel russian river valley sonoma county|750",
+"low": 35,
+"high": 60,
+"familiarity": 1,
+"basis": "Bedrock single-vineyard zin"
+},
+"2019|bedrock wine co lorenzo s heritage red dry creek valley sonoma county|750": {
+"key": "2019|bedrock wine co lorenzo s heritage red dry creek valley sonoma county|750",
+"low": 40,
+"high": 65,
+"familiarity": 2,
+"basis": "Bedrock heritage blend"
+},
+"2019|bedrock wine co monte rosso vineyard zinfandel sonoma valley sonoma county|750": {
+"key": "2019|bedrock wine co monte rosso vineyard zinfandel sonoma valley sonoma county|750",
+"low": 40,
+"high": 65,
+"familiarity": 2,
+"basis": "Bedrock single-vineyard zin"
+},
+"2018|bedrock wine co montecillo vineyard cabernet sauvignon moon mountain district sonoma county|750": {
+"key": "2018|bedrock wine co montecillo vineyard cabernet sauvignon moon mountain district sonoma county|750",
+"low": 55,
+"high": 85,
+"familiarity": 1,
+"basis": "Bedrock old-vine cab"
+},
+"2017|bedrock wine co montecillo vineyard cabernet sauvignon sonoma valley|750": {
+"key": "2017|bedrock wine co montecillo vineyard cabernet sauvignon sonoma valley|750",
+"low": 55,
+"high": 85,
+"familiarity": 1,
+"basis": "Bedrock old-vine cab"
+},
+"2017|bedrock wine co nervo ranch heritage red alexander valley|750": {
+"key": "2017|bedrock wine co nervo ranch heritage red alexander valley|750",
+"low": 30,
+"high": 50,
+"familiarity": 1,
+"basis": "Bedrock heritage blend, lower tier"
+},
+"2019|bedrock wine co nervo ranch heritage red alexander valley sonoma county|750": {
+"key": "2019|bedrock wine co nervo ranch heritage red alexander valley sonoma county|750",
+"low": 30,
+"high": 50,
+"familiarity": 1,
+"basis": "Bedrock heritage blend, lower tier"
+},
+"2019|bedrock wine co ode to lucien red|750": {
+"key": "2019|bedrock wine co ode to lucien red|750",
+"low": 30,
+"high": 50,
+"familiarity": 2,
+"basis": "Bedrock syrah blend"
+},
+"2019|bedrock wine co old hill ranch heritage red sonoma valley sonoma county|750": {
+"key": "2019|bedrock wine co old hill ranch heritage red sonoma valley sonoma county|750",
+"low": 50,
+"high": 80,
+"familiarity": 2,
+"basis": "Bedrock top heritage blend"
+},
+"2019|bedrock wine co papera ranch heritage red russian river valley sonoma county|750": {
+"key": "2019|bedrock wine co papera ranch heritage red russian river valley sonoma county|750",
+"low": 40,
+"high": 65,
+"familiarity": 1,
+"basis": "Bedrock heritage blend"
+},
+"2017|bedrock wine co schmiedt road zinfandel lodi|750": {
+"key": "2017|bedrock wine co schmiedt road zinfandel lodi|750",
+"low": 25,
+"high": 45,
+"familiarity": 1,
+"basis": "Bedrock Lodi zin, lower tier"
+},
+"1997|beringer bancroft ranch cabernet sauvignon howell mountain napa valley|750": {
+"key": "1997|beringer bancroft ranch cabernet sauvignon howell mountain napa valley|750",
+"low": 60,
+"high": 130,
+"familiarity": 1,
+"basis": "Beringer single-vineyard cab, mature"
+},
+"1997|beringer chabot vineyard cabernet sauvignon napa valley|750": {
+"key": "1997|beringer chabot vineyard cabernet sauvignon napa valley|750",
+"low": 60,
+"high": 130,
+"familiarity": 1,
+"basis": "Beringer single-vineyard cab, mature"
+},
+"1997|beringer marston vineyard cabernet sauvignon spring mountain district napa valley|750": {
+"key": "1997|beringer marston vineyard cabernet sauvignon spring mountain district napa valley|750",
+"low": 60,
+"high": 130,
+"familiarity": 1,
+"basis": "Beringer single-vineyard cab, mature"
+},
+"1993|beringer private reserve cabernet sauvignon napa valley|750": {
+"key": "1993|beringer private reserve cabernet sauvignon napa valley|750",
+"low": 70,
+"high": 140,
+"familiarity": 2,
+"basis": "Beringer PR cab, mature"
+},
+"1995|beringer private reserve cabernet sauvignon napa valley|750": {
+"key": "1995|beringer private reserve cabernet sauvignon napa valley|750",
+"low": 80,
+"high": 150,
+"familiarity": 2,
+"basis": "Beringer PR cab, mature"
+},
+"1996|beringer private reserve cabernet sauvignon napa valley|750": {
+"key": "1996|beringer private reserve cabernet sauvignon napa valley|750",
+"low": 80,
+"high": 140,
+"familiarity": 2,
+"basis": "Beringer PR cab, mature"
+},
+"1997|beringer private reserve cabernet sauvignon napa valley|750": {
+"key": "1997|beringer private reserve cabernet sauvignon napa valley|750",
+"low": 100,
+"high": 180,
+"familiarity": 2,
+"basis": "Beringer PR cab, top vintage"
+},
+"1997|beringer quarry vineyard cabernet sauvignon rutherford napa valley|750": {
+"key": "1997|beringer quarry vineyard cabernet sauvignon rutherford napa valley|750",
+"low": 60,
+"high": 120,
+"familiarity": 1,
+"basis": "Beringer single-vineyard cab, mature"
+},
+"1997|beringer tre colline vineyard cabernet sauvignon howell mountain napa valley|750": {
+"key": "1997|beringer tre colline vineyard cabernet sauvignon howell mountain napa valley|750",
+"low": 60,
+"high": 120,
+"familiarity": 1,
+"basis": "Beringer single-vineyard cab, mature"
+},
+"2006|billecart salmon champagne brut cuvee nicolas francois|750": {
+"key": "2006|billecart salmon champagne brut cuvee nicolas francois|750",
+"low": 140,
+"high": 220,
+"familiarity": 2,
+"basis": "Billecart prestige cuvee"
+},
+"2006|billecart salmon champagne cuvee louis brut blanc de blancs|750": {
+"key": "2006|billecart salmon champagne cuvee louis brut blanc de blancs|750",
+"low": 170,
+"high": 260,
+"familiarity": 2,
+"basis": "Billecart prestige BdB"
+},
+"NV|billecart salmon brut reserve champagne|750": {
+"key": "NV|billecart salmon brut reserve champagne|750",
+"low": 50,
+"high": 70,
+"familiarity": 3,
+"basis": "grande marque NV brut"
+},
+"NV|billecart salmon brut rose champagne|375": {
+"key": "NV|billecart salmon brut rose champagne|375",
+"low": 42,
+"high": 58,
+"familiarity": 3,
+"basis": "benchmark NV rose, half bottle"
+},
+"NV|billecart salmon brut rose champagne|1500": {
+"key": "NV|billecart salmon brut rose champagne|1500",
+"low": 190,
+"high": 260,
+"familiarity": 2,
+"basis": "benchmark NV rose, magnum"
+},
+"2014|blagny premier cru la piece sous le bois thierry et pascale matrot|750": {
+"key": "2014|blagny premier cru la piece sous le bois thierry et pascale matrot|750",
+"low": 35,
+"high": 65,
+"familiarity": 1,
+"basis": "minor 1er cru red, good grower"
+},
+"2022|blankiet estate prince of hearts paradise hills vineyard red napa valley|750": {
+"key": "2022|blankiet estate prince of hearts paradise hills vineyard red napa valley|750",
+"low": 70,
+"high": 110,
+"familiarity": 1,
+"basis": "Blankiet second label"
+},
+"2023|blankiet estate prince of hearts paradise hills vineyard rose napa valley|750": {
+"key": "2023|blankiet estate prince of hearts paradise hills vineyard rose napa valley|750",
+"low": 30,
+"high": 50,
+"familiarity": 1,
+"basis": "Blankiet second-label rose"
+},
+"2008|bodega numanthia termanthia toro|750": {
+"key": "2008|bodega numanthia termanthia toro|750",
+"low": 150,
+"high": 260,
+"familiarity": 2,
+"basis": "Toro flagship, mature"
+},
+"NV|bollinger special cuvee brut champagne|750": {
+"key": "NV|bollinger special cuvee brut champagne|750",
+"low": 60,
+"high": 80,
+"familiarity": 3,
+"basis": "grande marque NV brut"
+},
+"2019|bond melbury|750": {
+"key": "2019|bond melbury|750",
+"low": 450,
+"high": 650,
+"familiarity": 2,
+"basis": "Harlan-family cult Napa cab"
+},
+"2020|bond melbury|750": {
+"key": "2020|bond melbury|750",
+"low": 400,
+"high": 600,
+"familiarity": 2,
+"basis": "cult Napa cab, fire vintage"
+},
+"2021|bond melbury|750": {
+"key": "2021|bond melbury|750",
+"low": 500,
+"high": 750,
+"familiarity": 2,
+"basis": "cult Napa cab, top vintage"
+},
+"2022|bond melbury|750": {
+"key": "2022|bond melbury|750",
+"low": 500,
+"high": 750,
+"familiarity": 2,
+"basis": "cult Napa cab, recent release"
+},
+"2019|bond pluribus|750": {
+"key": "2019|bond pluribus|750",
+"low": 450,
+"high": 650,
+"familiarity": 2,
+"basis": "Harlan-family cult Napa cab"
+},
+"2020|bond pluribus|750": {
+"key": "2020|bond pluribus|750",
+"low": 400,
+"high": 600,
+"familiarity": 2,
+"basis": "cult Napa cab, fire vintage"
+},
+"2021|bond pluribus|750": {
+"key": "2021|bond pluribus|750",
+"low": 500,
+"high": 750,
+"familiarity": 2,
+"basis": "cult Napa cab, top vintage"
+},
+"2022|bond pluribus|750": {
+"key": "2022|bond pluribus|750",
+"low": 500,
+"high": 750,
+"familiarity": 2,
+"basis": "cult Napa cab, recent release"
+},
+"2019|bond quella|750": {
+"key": "2019|bond quella|750",
+"low": 440,
+"high": 640,
+"familiarity": 2,
+"basis": "Harlan-family cult Napa cab"
+},
+"2020|bond quella|750": {
+"key": "2020|bond quella|750",
+"low": 400,
+"high": 600,
+"familiarity": 2,
+"basis": "cult Napa cab, fire vintage"
+},
+"2021|bond quella|750": {
+"key": "2021|bond quella|750",
+"low": 500,
+"high": 750,
+"familiarity": 2,
+"basis": "cult Napa cab, top vintage"
+},
+"2022|bond quella|750": {
+"key": "2022|bond quella|750",
+"low": 500,
+"high": 750,
+"familiarity": 2,
+"basis": "cult Napa cab, recent release"
+},
+"2019|bond st eden|750": {
+"key": "2019|bond st eden|750",
+"low": 500,
+"high": 700,
+"familiarity": 2,
+"basis": "Bond top-demand cru"
+},
+"2020|bond st eden|750": {
+"key": "2020|bond st eden|750",
+"low": 430,
+"high": 650,
+"familiarity": 2,
+"basis": "Bond top-demand cru, fire vintage"
+},
+"2021|bond st eden|750": {
+"key": "2021|bond st eden|750",
+"low": 550,
+"high": 800,
+"familiarity": 2,
+"basis": "Bond top-demand cru, top vintage"
+},
+"2022|bond st eden|750": {
+"key": "2022|bond st eden|750",
+"low": 550,
+"high": 800,
+"familiarity": 2,
+"basis": "Bond top-demand cru, recent release"
+},
+"2019|bond vecina|750": {
+"key": "2019|bond vecina|750",
+"low": 500,
+"high": 700,
+"familiarity": 2,
+"basis": "Bond top-demand cru"
+},
+"2020|bond vecina|750": {
+"key": "2020|bond vecina|750",
+"low": 430,
+"high": 650,
+"familiarity": 2,
+"basis": "Bond top-demand cru, fire vintage"
+},
+"2021|bond vecina|750": {
+"key": "2021|bond vecina|750",
+"low": 550,
+"high": 800,
+"familiarity": 2,
+"basis": "Bond top-demand cru, top vintage"
+},
+"2022|bond vecina|750": {
+"key": "2022|bond vecina|750",
+"low": 550,
+"high": 800,
+"familiarity": 2,
+"basis": "Bond top-demand cru, recent release"
+},
+"2017|bourgogne chateau de cary potet|750": {
+"key": "2017|bourgogne chateau de cary potet|750",
+"low": 18,
+"high": 35,
+"familiarity": 1,
+"basis": "Chalonnaise regional Bourgogne"
+},
+"2023|bourgogne colin barollet|750": {
+"key": "2023|bourgogne colin barollet|750",
+"low": 22,
+"high": 40,
+"familiarity": 1,
+"basis": "small grower regional Bourgogne"
+},
+"2005|bourgogne cuvee saint vincent vincent girardin|750": {
+"key": "2005|bourgogne cuvee saint vincent vincent girardin|750",
+"low": 20,
+"high": 45,
+"familiarity": 1,
+"basis": "negociant regional Bourgogne, old"
+},
+"1995|brunello di montalcino campogiovanni|1500": {
+"key": "1995|brunello di montalcino campogiovanni|1500",
+"low": 120,
+"high": 220,
+"familiarity": 1,
+"basis": "San Felice Brunello, mature magnum"
+},
+"2015|brunello di montalcino cerbaia|750": {
+"key": "2015|brunello di montalcino cerbaia|750",
+"low": 55,
+"high": 95,
+"familiarity": 1,
+"basis": "small grower Brunello, good vintage"
+},
+"1990|brunello di montalcino estate castello banfi|1500": {
+"key": "1990|brunello di montalcino estate castello banfi|1500",
+"low": 180,
+"high": 350,
+"familiarity": 2,
+"basis": "Banfi Brunello, great old vintage, magnum"
+},
+"1975|brunello di montalcino la chiesa di s restituta|750": {
+"key": "1975|brunello di montalcino la chiesa di s restituta|750",
+"low": 70,
+"high": 200,
+"familiarity": 1,
+"basis": "old Brunello, minor estate then"
+},
+"2018|brunello di montalcino pertimali livio sassetti|750": {
+"key": "2018|brunello di montalcino pertimali livio sassetti|750",
+"low": 45,
+"high": 75,
+"familiarity": 1,
+"basis": "traditional grower Brunello"
+},
+"2004|burly cabernet sauvignon napa valley|750": {
+"key": "2004|burly cabernet sauvignon napa valley|750",
+"low": 50,
+"high": 100,
+"familiarity": 1,
+"basis": "small Rutherford cab, library"
+},
+"2005|burly cabernet sauvignon napa valley|750": {
+"key": "2005|burly cabernet sauvignon napa valley|750",
+"low": 50,
+"high": 100,
+"familiarity": 1,
+"basis": "small Rutherford cab, library"
+},
+"2006|burly cabernet sauvignon napa valley|750": {
+"key": "2006|burly cabernet sauvignon napa valley|750",
+"low": 50,
+"high": 100,
+"familiarity": 1,
+"basis": "small Rutherford cab, library"
+},
+"2007|burly cabernet sauvignon napa valley|750": {
+"key": "2007|burly cabernet sauvignon napa valley|750",
+"low": 50,
+"high": 100,
+"familiarity": 1,
+"basis": "small Rutherford cab, library"
+},
+"2008|burly cabernet sauvignon napa valley|1500": {
+"key": "2008|burly cabernet sauvignon napa valley|1500",
+"low": 110,
+"high": 220,
+"familiarity": 1,
+"basis": "small Rutherford cab, magnum"
+},
+"2007|ca del merlo veneto giuseppe quintarelli|750": {
+"key": "2007|ca del merlo veneto giuseppe quintarelli|750",
+"low": 85,
+"high": 140,
+"familiarity": 2,
+"basis": "Quintarelli IGT red"
+},
+"2005|cain vineyard cain concept the benchland napa valley|1500": {
+"key": "2005|cain vineyard cain concept the benchland napa valley|1500",
+"low": 170,
+"high": 260,
+"familiarity": 2,
+"basis": "Cain mid-tier blend, magnum"
+},
+"2015|calera 40th anniversary vintage pinot noir central coast|750": {
+"key": "2015|calera 40th anniversary vintage pinot noir central coast|750",
+"low": 30,
+"high": 60,
+"familiarity": 1,
+"basis": "Calera commemorative pinot"
+},
+"2013|carter cellars beckstoffer to kalon vineyard the three kings cabernet sauvignon|750": {
+"key": "2013|carter cellars beckstoffer to kalon vineyard the three kings cabernet sauvignon|750",
+"low": 170,
+"high": 300,
+"familiarity": 1,
+"basis": "To Kalon cult-style cab, top vintage"
+},
+"1993|castello di ama l apparita|1500": {
+"key": "1993|castello di ama l apparita|1500",
+"low": 300,
+"high": 600,
+"familiarity": 1,
+"basis": "Super Tuscan merlot, old magnum"
+},
+"2014|cattleya wines pratt vineyard chardonnay russian river valley|750": {
+"key": "2014|cattleya wines pratt vineyard chardonnay russian river valley|750",
+"low": 50,
+"high": 85,
+"familiarity": 1,
+"basis": "boutique single-vineyard chardonnay"
+},
+"2022|caymus vineyards 50th anniversary cabernet sauvignon napa valley|750": {
+"key": "2022|caymus vineyards 50th anniversary cabernet sauvignon napa valley|750",
+"low": 80,
+"high": 120,
+"familiarity": 2,
+"basis": "Caymus commemorative release"
+},
+"1993|caymus vineyards cabernet sauvignon napa valley|750": {
+"key": "1993|caymus vineyards cabernet sauvignon napa valley|750",
+"low": 70,
+"high": 140,
+"familiarity": 1,
+"basis": "Caymus Napa cab, old"
+},
+"2007|caymus vineyards cabernet sauvignon napa valley|1500": {
+"key": "2007|caymus vineyards cabernet sauvignon napa valley|1500",
+"low": 180,
+"high": 280,
+"familiarity": 2,
+"basis": "Caymus Napa cab, magnum"
+},
+"2008|caymus vineyards cabernet sauvignon napa valley|1500": {
+"key": "2008|caymus vineyards cabernet sauvignon napa valley|1500",
+"low": 170,
+"high": 260,
+"familiarity": 2,
+"basis": "Caymus Napa cab, magnum"
+},
+"2009|caymus vineyards cabernet sauvignon napa valley|750": {
+"key": "2009|caymus vineyards cabernet sauvignon napa valley|750",
+"low": 80,
+"high": 120,
+"familiarity": 2,
+"basis": "Caymus Napa cab, mature"
+},
+"2009|caymus vineyards cabernet sauvignon napa valley|1500": {
+"key": "2009|caymus vineyards cabernet sauvignon napa valley|1500",
+"low": 170,
+"high": 260,
+"familiarity": 2,
+"basis": "Caymus Napa cab, magnum"
+},
+"2012|caymus vineyards cabernet sauvignon napa valley|750": {
+"key": "2012|caymus vineyards cabernet sauvignon napa valley|750",
+"low": 75,
+"high": 115,
+"familiarity": 2,
+"basis": "Caymus Napa cab, mature"
+},
+"2012|caymus vineyards cabernet sauvignon napa valley|1000": {
+"key": "2012|caymus vineyards cabernet sauvignon napa valley|1000",
+"low": 120,
+"high": 180,
+"familiarity": 2,
+"basis": "Caymus Napa cab, 1L format, aged"
+},
+"2013|caymus vineyards cabernet sauvignon napa valley|750": {
+"key": "2013|caymus vineyards cabernet sauvignon napa valley|750",
+"low": 100,
+"high": 140,
+"familiarity": 2,
+"basis": "Caymus Napa cab, strong vintage, library"
+},
+"2014|caymus vineyards cabernet sauvignon napa valley|3000": {
+"key": "2014|caymus vineyards cabernet sauvignon napa valley|3000",
+"low": 400,
+"high": 600,
+"familiarity": 2,
+"basis": "Caymus Napa cab, 3L ~4.5x 750"
+},
+"2023|caymus vineyards cabernet sauvignon napa valley|750": {
+"key": "2023|caymus vineyards cabernet sauvignon napa valley|750",
+"low": 80,
+"high": 110,
+"familiarity": 2,
+"basis": "Caymus current release"
+},
+"2010|caymus vineyards special selection cabernet sauvignon napa valley|750": {
+"key": "2010|caymus vineyards special selection cabernet sauvignon napa valley|750",
+"low": 180,
+"high": 260,
+"familiarity": 2,
+"basis": "Caymus Special Selection, library"
+},
+"2011|caymus vineyards special selection cabernet sauvignon napa valley|750": {
+"key": "2011|caymus vineyards special selection cabernet sauvignon napa valley|750",
+"low": 150,
+"high": 220,
+"familiarity": 2,
+"basis": "Special Selection, weak cool vintage"
+},
+"2013|caymus vineyards special selection cabernet sauvignon napa valley|750": {
+"key": "2013|caymus vineyards special selection cabernet sauvignon napa valley|750",
+"low": 200,
+"high": 280,
+"familiarity": 2,
+"basis": "Special Selection, top vintage"
+},
+"2013|chablis premier cru montee de tonnerre louis michel and fils|750": {
+"key": "2013|chablis premier cru montee de tonnerre louis michel and fils|750",
+"low": 50,
+"high": 80,
+"familiarity": 2,
+"basis": "top Chablis 1er, mature"
+},
+"2014|chablis premier cru montee de tonnerre louis michel and fils|750": {
+"key": "2014|chablis premier cru montee de tonnerre louis michel and fils|750",
+"low": 55,
+"high": 90,
+"familiarity": 2,
+"basis": "top Chablis 1er, great vintage"
+},
+"2014|chablis premier cru montmain louis michel and fils|750": {
+"key": "2014|chablis premier cru montmain louis michel and fils|750",
+"low": 40,
+"high": 65,
+"familiarity": 2,
+"basis": "Chablis 1er, good producer"
+},
+"1990|chapelle chambertin grand cru domaine rossignol trapet|750": {
+"key": "1990|chapelle chambertin grand cru domaine rossignol trapet|750",
+"low": 200,
+"high": 400,
+"familiarity": 1,
+"basis": "Gevrey grand cru, great old vintage"
+},
+"2003|charmes chambertin grand cru vincent girardin|750": {
+"key": "2003|charmes chambertin grand cru vincent girardin|750",
+"low": 100,
+"high": 180,
+"familiarity": 1,
+"basis": "negociant grand cru, hot vintage"
+},
+"2004|charmes chambertin grand cru vincent girardin|750": {
+"key": "2004|charmes chambertin grand cru vincent girardin|750",
+"low": 90,
+"high": 160,
+"familiarity": 1,
+"basis": "negociant grand cru, lesser vintage"
+},
+"2006|chassagne montrachet premier cru les embrazees domaine bernard morey et fils|750": {
+"key": "2006|chassagne montrachet premier cru les embrazees domaine bernard morey et fils|750",
+"low": 50,
+"high": 100,
+"familiarity": 1,
+"basis": "Chassagne 1er, aged, premox risk"
+},
+"2008|chassagne montrachet premier cru morgeot vincent and sophie morey|750": {
+"key": "2008|chassagne montrachet premier cru morgeot vincent and sophie morey|750",
+"low": 60,
+"high": 110,
+"familiarity": 1,
+"basis": "Chassagne 1er Morgeot, aged"
+},
+"2006|chassagne montrachet premier cru vieilles vignes abbaye de morgeot domaine vincent girardin|750": {
+"key": "2006|chassagne montrachet premier cru vieilles vignes abbaye de morgeot domaine vincent girardin|750",
+"low": 50,
+"high": 100,
+"familiarity": 1,
+"basis": "Chassagne 1er, negociant, aged"
+},
+"2008|chassagne montrachet vide bourse thomas morey|750": {
+"key": "2008|chassagne montrachet vide bourse thomas morey|750",
+"low": 70,
+"high": 120,
+"familiarity": 1,
+"basis": "Chassagne 1er, good grower, aged"
+},
+"2022|chateau barde haut st emilion|750": {
+"key": "2022|chateau barde haut st emilion|750",
+"low": 40,
+"high": 55,
+"familiarity": 2,
+"basis": "St Emilion GCC, recent"
+},
+"2009|chateau batailley pauillac|750": {
+"key": "2009|chateau batailley pauillac|750",
+"low": 60,
+"high": 85,
+"familiarity": 2,
+"basis": "5th growth Pauillac, great vintage"
+},
+"2008|chateau boswell winery cuvee blanc jacquelynn sonoma county|1500": {
+"key": "2008|chateau boswell winery cuvee blanc jacquelynn sonoma county|1500",
+"low": 70,
+"high": 140,
+"familiarity": 1,
+"basis": "small Napa estate white, magnum, guess"
+},
+"1992|chateau cantenac brown margaux|750": {
+"key": "1992|chateau cantenac brown margaux|750",
+"low": 40,
+"high": 80,
+"familiarity": 1,
+"basis": "3rd growth, poor vintage"
+},
+"1989|chateau chasse spleen moulis en medoc|750": {
+"key": "1989|chateau chasse spleen moulis en medoc|750",
+"low": 70,
+"high": 120,
+"familiarity": 2,
+"basis": "top cru bourgeois, great old vintage"
+},
+"1983|chateau cheval blanc st emilion|750": {
+"key": "1983|chateau cheval blanc st emilion|750",
+"low": 500,
+"high": 800,
+"familiarity": 2,
+"basis": "first growth level, good old vintage"
+},
+"1994|chateau cheval blanc st emilion|750": {
+"key": "1994|chateau cheval blanc st emilion|750",
+"low": 300,
+"high": 450,
+"familiarity": 2,
+"basis": "first growth level, lesser vintage"
+},
+"1995|chateau clinet pomerol|750": {
+"key": "1995|chateau clinet pomerol|750",
+"low": 80,
+"high": 140,
+"familiarity": 2,
+"basis": "good Pomerol, mature"
+},
+"2022|chateau de la huste fronsac|750": {
+"key": "2022|chateau de la huste fronsac|750",
+"low": 20,
+"high": 35,
+"familiarity": 1,
+"basis": "minor Fronsac, recent"
+},
+"1966|chateau ducru beaucaillou st julien|750": {
+"key": "1966|chateau ducru beaucaillou st julien|750",
+"low": 300,
+"high": 550,
+"familiarity": 2,
+"basis": "2nd growth, famous old vintage"
+},
+"2010|chateau ducru beaucaillou st julien|750": {
+"key": "2010|chateau ducru beaucaillou st julien|750",
+"low": 250,
+"high": 340,
+"familiarity": 2,
+"basis": "super second, great vintage"
+},
+"2000|chateau fombrauge st emilion|750": {
+"key": "2000|chateau fombrauge st emilion|750",
+"low": 35,
+"high": 60,
+"familiarity": 1,
+"basis": "St Emilion GC, mature"
+},
+"2022|chateau fourcas dupre listrac medoc|750": {
+"key": "2022|chateau fourcas dupre listrac medoc|750",
+"low": 20,
+"high": 30,
+"familiarity": 1,
+"basis": "Listrac cru bourgeois, recent"
+},
+"1983|chateau gombaude guillot pomerol|750": {
+"key": "1983|chateau gombaude guillot pomerol|750",
+"low": 60,
+"high": 150,
+"familiarity": 1,
+"basis": "minor Pomerol, old, guess"
+},
+"2012|chateau grand puy ducasse pauillac|750": {
+"key": "2012|chateau grand puy ducasse pauillac|750",
+"low": 40,
+"high": 60,
+"familiarity": 2,
+"basis": "5th growth, average vintage"
+},
+"1992|chateau haut brion graves|750": {
+"key": "1992|chateau haut brion graves|750",
+"low": 300,
+"high": 450,
+"familiarity": 2,
+"basis": "first growth, weak vintage"
+},
+"1994|chateau haut brion graves|750": {
+"key": "1994|chateau haut brion graves|750",
+"low": 350,
+"high": 500,
+"familiarity": 2,
+"basis": "first growth, lesser vintage"
+},
+"1995|chateau haut brion graves|750": {
+"key": "1995|chateau haut brion graves|750",
+"low": 600,
+"high": 850,
+"familiarity": 2,
+"basis": "first growth, strong vintage"
+},
+"1997|chateau haut brion graves|750": {
+"key": "1997|chateau haut brion graves|750",
+"low": 350,
+"high": 500,
+"familiarity": 2,
+"basis": "first growth, light vintage"
+},
+"2002|chateau haut brion graves|750": {
+"key": "2002|chateau haut brion graves|750",
+"low": 450,
+"high": 600,
+"familiarity": 2,
+"basis": "first growth, mid vintage"
+},
+"2018|chateau haut brion pessac leognan|750": {
+"key": "2018|chateau haut brion pessac leognan|750",
+"low": 650,
+"high": 850,
+"familiarity": 2,
+"basis": "first growth, great young vintage"
+},
+"1998|chateau haut cormey st emilion|750": {
+"key": "1998|chateau haut cormey st emilion|750",
+"low": 30,
+"high": 70,
+"familiarity": 1,
+"basis": "minor St Emilion, old, guess"
+},
+"1999|chateau haut cormey st emilion|750": {
+"key": "1999|chateau haut cormey st emilion|750",
+"low": 30,
+"high": 65,
+"familiarity": 1,
+"basis": "minor St Emilion, old, guess"
+},
+"2003|chateau haut batailley pauillac|750": {
+"key": "2003|chateau haut batailley pauillac|750",
+"low": 50,
+"high": 80,
+"familiarity": 2,
+"basis": "5th growth, hot vintage"
+},
+"1989|chateau la mission haut brion pessac leognan|750": {
+"key": "1989|chateau la mission haut brion pessac leognan|750",
+"low": 1500,
+"high": 2600,
+"familiarity": 2,
+"basis": "legendary 100pt vintage"
+},
+"1994|chateau la mission haut brion pessac leognan|750": {
+"key": "1994|chateau la mission haut brion pessac leognan|750",
+"low": 200,
+"high": 320,
+"familiarity": 2,
+"basis": "top Graves, lesser vintage"
+},
+"1983|chateau lafite rothschild pauillac|750": {
+"key": "1983|chateau lafite rothschild pauillac|750",
+"low": 700,
+"high": 1000,
+"familiarity": 2,
+"basis": "first growth, good old vintage"
+},
+"1992|chateau lafite rothschild pauillac|750": {
+"key": "1992|chateau lafite rothschild pauillac|750",
+"low": 400,
+"high": 600,
+"familiarity": 2,
+"basis": "first growth, weak vintage"
+},
+"2019|chateau lafleur pomerol|3000": {
+"key": "2019|chateau lafleur pomerol|3000",
+"low": 4500,
+"high": 7000,
+"familiarity": 2,
+"basis": "elite Pomerol, 3L ~5x 750"
+},
+"2023|chateau langoa barton st julien|750": {
+"key": "2023|chateau langoa barton st julien|750",
+"low": 55,
+"high": 75,
+"familiarity": 2,
+"basis": "3rd growth, recent release"
+},
+"1983|chateau latour pauillac|750": {
+"key": "1983|chateau latour pauillac|750",
+"low": 600,
+"high": 900,
+"familiarity": 2,
+"basis": "first growth, uneven old vintage"
+},
+"1988|chateau latour pauillac|750": {
+"key": "1988|chateau latour pauillac|750",
+"low": 500,
+"high": 750,
+"familiarity": 2,
+"basis": "first growth, classic vintage"
+},
+"1994|chateau latour pauillac|750": {
+"key": "1994|chateau latour pauillac|750",
+"low": 450,
+"high": 650,
+"familiarity": 2,
+"basis": "first growth, lesser vintage"
+},
+"1995|chateau latour pauillac|750": {
+"key": "1995|chateau latour pauillac|750",
+"low": 700,
+"high": 1000,
+"familiarity": 2,
+"basis": "first growth, strong vintage"
+},
+"1997|chateau latour pauillac|750": {
+"key": "1997|chateau latour pauillac|750",
+"low": 400,
+"high": 600,
+"familiarity": 2,
+"basis": "first growth, light vintage"
+},
+"1999|chateau latour pauillac|750": {
+"key": "1999|chateau latour pauillac|750",
+"low": 550,
+"high": 800,
+"familiarity": 2,
+"basis": "first growth, good vintage"
+},
+"1994|chateau leoville barton st julien|750": {
+"key": "1994|chateau leoville barton st julien|750",
+"low": 70,
+"high": 120,
+"familiarity": 2,
+"basis": "2nd growth, lesser vintage, mature"
+},
+"1993|chateau les ormes de pez st estephe|750": {
+"key": "1993|chateau les ormes de pez st estephe|750",
+"low": 40,
+"high": 80,
+"familiarity": 1,
+"basis": "cru bourgeois, weak old vintage"
+},
+"1998|chateau lynch bages pauillac|750": {
+"key": "1998|chateau lynch bages pauillac|750",
+"low": 130,
+"high": 200,
+"familiarity": 2,
+"basis": "5th growth star, mature"
+},
+"1995|chateau margaux margaux|750": {
+"key": "1995|chateau margaux margaux|750",
+"low": 800,
+"high": 1100,
+"familiarity": 2,
+"basis": "first growth, strong vintage"
+},
+"1997|chateau margaux margaux|750": {
+"key": "1997|chateau margaux margaux|750",
+"low": 450,
+"high": 650,
+"familiarity": 2,
+"basis": "first growth, light vintage"
+},
+"1986|chateau montelena estate cabernet sauvignon napa valley|750": {
+"key": "1986|chateau montelena estate cabernet sauvignon napa valley|750",
+"low": 150,
+"high": 250,
+"familiarity": 2,
+"basis": "classic Napa cab, old vintage"
+},
+"1994|chateau montelena estate cabernet sauvignon napa valley|750": {
+"key": "1994|chateau montelena estate cabernet sauvignon napa valley|750",
+"low": 120,
+"high": 200,
+"familiarity": 2,
+"basis": "classic Napa cab, good vintage"
+},
+"1996|chateau montelena estate cabernet sauvignon napa valley|750": {
+"key": "1996|chateau montelena estate cabernet sauvignon napa valley|750",
+"low": 100,
+"high": 170,
+"familiarity": 2,
+"basis": "classic Napa cab, mature"
+},
+"1997|chateau montelena estate cabernet sauvignon napa valley|750": {
+"key": "1997|chateau montelena estate cabernet sauvignon napa valley|750",
+"low": 120,
+"high": 200,
+"familiarity": 2,
+"basis": "classic Napa cab, strong vintage"
+},
+"2001|chateau montelena estate cabernet sauvignon napa valley|1500": {
+"key": "2001|chateau montelena estate cabernet sauvignon napa valley|1500",
+"low": 250,
+"high": 380,
+"familiarity": 2,
+"basis": "Montelena estate, top vintage, magnum"
+},
+"2003|chateau montelena estate cabernet sauvignon napa valley|1500": {
+"key": "2003|chateau montelena estate cabernet sauvignon napa valley|1500",
+"low": 220,
+"high": 320,
+"familiarity": 2,
+"basis": "Montelena estate, magnum"
+},
+"2015|chateau montrose st estephe|750": {
+"key": "2015|chateau montrose st estephe|750",
+"low": 170,
+"high": 230,
+"familiarity": 2,
+"basis": "2nd growth, strong vintage"
+},
+"2023|chateau montrose st estephe|750": {
+"key": "2023|chateau montrose st estephe|750",
+"low": 150,
+"high": 190,
+"familiarity": 2,
+"basis": "2nd growth, recent release"
+},
+"1990|chateau mouton rothschild pauillac|750": {
+"key": "1990|chateau mouton rothschild pauillac|750",
+"low": 500,
+"high": 750,
+"familiarity": 2,
+"basis": "first growth, underperforming vintage"
+},
+"1994|chateau mouton rothschild pauillac|750": {
+"key": "1994|chateau mouton rothschild pauillac|750",
+"low": 400,
+"high": 600,
+"familiarity": 2,
+"basis": "first growth, lesser vintage"
+},
+"1995|chateau mouton rothschild pauillac|750": {
+"key": "1995|chateau mouton rothschild pauillac|750",
+"low": 650,
+"high": 900,
+"familiarity": 2,
+"basis": "first growth, strong vintage"
+},
+"2001|chateau mouton rothschild pauillac|750": {
+"key": "2001|chateau mouton rothschild pauillac|750",
+"low": 550,
+"high": 750,
+"familiarity": 2,
+"basis": "first growth, mid vintage"
+},
+"1994|chateau pichon longueville lalande pauillac|750": {
+"key": "1994|chateau pichon longueville lalande pauillac|750",
+"low": 120,
+"high": 200,
+"familiarity": 2,
+"basis": "super second, lesser vintage"
+},
+"1996|chateau potensac medoc|750": {
+"key": "1996|chateau potensac medoc|750",
+"low": 35,
+"high": 65,
+"familiarity": 1,
+"basis": "Medoc cru bourgeois, mature"
+},
+"1982|chateau prieure lichine margaux|750": {
+"key": "1982|chateau prieure lichine margaux|750",
+"low": 100,
+"high": 180,
+"familiarity": 2,
+"basis": "4th growth, famous old vintage"
+},
+"1990|chateau raymond lafon sauternes|375": {
+"key": "1990|chateau raymond lafon sauternes|375",
+"low": 45,
+"high": 80,
+"familiarity": 1,
+"basis": "good Sauternes, great vintage, half"
+},
+"1989|chateau roc de cambes cotes de bourg|750": {
+"key": "1989|chateau roc de cambes cotes de bourg|750",
+"low": 50,
+"high": 100,
+"familiarity": 1,
+"basis": "top Bourg, old, guess"
+},
+"2005|chateau senejac haut medoc|750": {
+"key": "2005|chateau senejac haut medoc|750",
+"low": 30,
+"high": 50,
+"familiarity": 1,
+"basis": "Haut-Medoc cru bourgeois, mature"
+},
+"2009|chateau soussans margaux|750": {
+"key": "2009|chateau soussans margaux|750",
+"low": 25,
+"high": 45,
+"familiarity": 1,
+"basis": "minor Margaux, guess"
+},
+"1994|chateau ste michelle artist series meritage columbia valley|750": {
+"key": "1994|chateau ste michelle artist series meritage columbia valley|750",
+"low": 40,
+"high": 80,
+"familiarity": 1,
+"basis": "WA reserve blend, old, limited premium"
+},
+"2010|chateau ste michelle cabernet sauvignon columbia valley|750": {
+"key": "2010|chateau ste michelle cabernet sauvignon columbia valley|750",
+"low": 12,
+"high": 25,
+"familiarity": 2,
+"basis": "basic WA cab, no age premium"
+},
+"2007|chateau suduiraut sauternes|375": {
+"key": "2007|chateau suduiraut sauternes|375",
+"low": 30,
+"high": 45,
+"familiarity": 2,
+"basis": "1er cru Sauternes, half bottle"
+},
+"1989|chateau talbot st julien|750": {
+"key": "1989|chateau talbot st julien|750",
+"low": 90,
+"high": 150,
+"familiarity": 2,
+"basis": "4th growth, great old vintage"
+},
+"1995|chateau talbot st julien|750": {
+"key": "1995|chateau talbot st julien|750",
+"low": 60,
+"high": 100,
+"familiarity": 2,
+"basis": "4th growth, mature"
+},
+"2001|chateauneuf du pape chateau de beaucastel|750": {
+"key": "2001|chateauneuf du pape chateau de beaucastel|750",
+"low": 110,
+"high": 170,
+"familiarity": 2,
+"basis": "top CdP, strong vintage, mature"
+},
+"2003|chateauneuf du pape chateau de beaucastel|750": {
+"key": "2003|chateauneuf du pape chateau de beaucastel|750",
+"low": 100,
+"high": 150,
+"familiarity": 2,
+"basis": "top CdP, hot vintage"
+},
+"2010|chateauneuf du pape chateau de beaucastel|750": {
+"key": "2010|chateauneuf du pape chateau de beaucastel|750",
+"low": 120,
+"high": 180,
+"familiarity": 2,
+"basis": "top CdP, great vintage"
+},
+"1995|chateauneuf du pape grande cuvee hommage a jacques perrin chateau de beaucastel|750": {
+"key": "1995|chateauneuf du pape grande cuvee hommage a jacques perrin chateau de beaucastel|750",
+"low": 400,
+"high": 650,
+"familiarity": 2,
+"basis": "Beaucastel flagship cuvee, mature"
+},
+"2007|chateauneuf du pape chateau de beaucastel|1500": {
+"key": "2007|chateauneuf du pape chateau de beaucastel|1500",
+"low": 250,
+"high": 380,
+"familiarity": 2,
+"basis": "top CdP, great vintage, magnum"
+},
+"2003|chateauneuf du pape domaine du vieux lazaret|1500": {
+"key": "2003|chateauneuf du pape domaine du vieux lazaret|1500",
+"low": 60,
+"high": 110,
+"familiarity": 1,
+"basis": "basic CdP, aged, magnum"
+},
+"2010|chateauneuf du pape la crau domaine du vieux telegraphe|750": {
+"key": "2010|chateauneuf du pape la crau domaine du vieux telegraphe|750",
+"low": 90,
+"high": 140,
+"familiarity": 2,
+"basis": "classic CdP, great vintage"
+},
+"2002|cheval des andes red vistalba mendoza|750": {
+"key": "2002|cheval des andes red vistalba mendoza|750",
+"low": 70,
+"high": 130,
+"familiarity": 1,
+"basis": "Cheval Blanc Argentine JV, early vintage"
+},
+"2003|chevalier montrachet grand cru vincent girardin|750": {
+"key": "2003|chevalier montrachet grand cru vincent girardin|750",
+"low": 250,
+"high": 450,
+"familiarity": 1,
+"basis": "white grand cru, negociant, premox risk"
+},
+"2016|christopher tynan judge family vineyard syrah bennett valley sonoma coast|750": {
+"key": "2016|christopher tynan judge family vineyard syrah bennett valley sonoma coast|750",
+"low": 55,
+"high": 90,
+"familiarity": 1,
+"basis": "small-lot Sonoma syrah, guess"
+},
+"2017|christopher tynan judge family vineyard syrah bennett valley sonoma coast|750": {
+"key": "2017|christopher tynan judge family vineyard syrah bennett valley sonoma coast|750",
+"low": 55,
+"high": 90,
+"familiarity": 1,
+"basis": "small-lot Sonoma syrah, guess"
+},
+"2018|christopher tynan judge family vineyard syrah bennett valley sonoma coast|750": {
+"key": "2018|christopher tynan judge family vineyard syrah bennett valley sonoma coast|750",
+"low": 55,
+"high": 90,
+"familiarity": 1,
+"basis": "small-lot Sonoma syrah, guess"
+},
+"2016|christopher tynan meleagris gallopavo vineyard cabernet sauvignon old vines napa valley|750": {
+"key": "2016|christopher tynan meleagris gallopavo vineyard cabernet sauvignon old vines napa valley|750",
+"low": 150,
+"high": 250,
+"familiarity": 1,
+"basis": "small-lot Napa cab, guess"
+},
+"2017|christopher tynan meleagris gallopavo vineyard cabernet sauvignon old vines napa valley|750": {
+"key": "2017|christopher tynan meleagris gallopavo vineyard cabernet sauvignon old vines napa valley|750",
+"low": 150,
+"high": 250,
+"familiarity": 1,
+"basis": "small-lot Napa cab, guess"
+},
+"2008|clio jumilla spain|750": {
+"key": "2008|clio jumilla spain|750",
+"low": 40,
+"high": 60,
+"familiarity": 2,
+"basis": "El Nido's Clio, Jumilla monastrell"
+},
+"2003|clos de la roche cuvee vieilles vignes domaine ponsot|1500": {
+"key": "2003|clos de la roche cuvee vieilles vignes domaine ponsot|1500",
+"low": 1100,
+"high": 1800,
+"familiarity": 2,
+"basis": "Ponsot flagship grand cru, magnum"
+},
+"2004|clos de la roche grand cru joseph drouhin|750": {
+"key": "2004|clos de la roche grand cru joseph drouhin|750",
+"low": 150,
+"high": 250,
+"familiarity": 1,
+"basis": "negociant grand cru, lesser vintage"
+},
+"2009|clos de vougeot grand cru domaine mongeard mugneret|750": {
+"key": "2009|clos de vougeot grand cru domaine mongeard mugneret|750",
+"low": 120,
+"high": 180,
+"familiarity": 1,
+"basis": "Clos Vougeot, solid domaine, ripe vintage"
+},
+"2004|clos vougeot grand cru louis jadot|750": {
+"key": "2004|clos vougeot grand cru louis jadot|750",
+"low": 90,
+"high": 140,
+"familiarity": 1,
+"basis": "negociant Clos Vougeot, lesser vintage"
+},
+"2005|clos vougeot grand cru louis jadot|750": {
+"key": "2005|clos vougeot grand cru louis jadot|750",
+"low": 120,
+"high": 180,
+"familiarity": 1,
+"basis": "negociant Clos Vougeot, great vintage"
+},
+"2004|columbia crest private reserve red walter clore columbia valley|750": {
+"key": "2004|columbia crest private reserve red walter clore columbia valley|750",
+"low": 25,
+"high": 45,
+"familiarity": 1,
+"basis": "WA reserve blend, aged"
+},
+"2023|commission cabernet sauvignon napa valley|750": {
+"key": "2023|commission cabernet sauvignon napa valley|750",
+"low": 30,
+"high": 80,
+"familiarity": 0,
+"basis": "unknown Napa cab label, pure guess"
+},
+"2003|corton charlemagne grand cru vincent girardin|750": {
+"key": "2003|corton charlemagne grand cru vincent girardin|750",
+"low": 100,
+"high": 180,
+"familiarity": 1,
+"basis": "white grand cru, negociant, hot vintage"
+},
+"2004|corton charlemagne grand cru domaine des heritiers louis jadot|750": {
+"key": "2004|corton charlemagne grand cru domaine des heritiers louis jadot|750",
+"low": 120,
+"high": 200,
+"familiarity": 1,
+"basis": "Jadot domaine Corton-Charlemagne, aged"
+},
+"2002|corton charlemagne grand cru domaine des heritiers louis jadot|750": {
+"key": "2002|corton charlemagne grand cru domaine des heritiers louis jadot|750",
+"low": 130,
+"high": 220,
+"familiarity": 1,
+"basis": "Jadot domaine C-C, good vintage, aged"
+},
+"2005|corton charlemagne grand cru domaine des heritiers louis jadot|750": {
+"key": "2005|corton charlemagne grand cru domaine des heritiers louis jadot|750",
+"low": 130,
+"high": 220,
+"familiarity": 1,
+"basis": "Jadot domaine C-C, ripe vintage"
+},
+"2003|croix de beaucaillou st julien|750": {
+"key": "2003|croix de beaucaillou st julien|750",
+"low": 45,
+"high": 80,
+"familiarity": 1,
+"basis": "Ducru second wine, mature"
+},
+"2020|crozes hermitage domaine des lises|750": {
+"key": "2020|crozes hermitage domaine des lises|750",
+"low": 35,
+"high": 55,
+"familiarity": 1,
+"basis": "Graillot family Crozes, recent"
+},
+"1989|dalla valle maya|750": {
+"key": "1989|dalla valle maya|750",
+"low": 400,
+"high": 700,
+"familiarity": 2,
+"basis": "Napa cult blend, early vintage"
+},
+"1993|dalla valle maya|750": {
+"key": "1993|dalla valle maya|750",
+"low": 350,
+"high": 600,
+"familiarity": 2,
+"basis": "Napa cult blend, mature"
+},
+"2007|darioush darius ii cabernet sauvignon napa valley|750": {
+"key": "2007|darioush darius ii cabernet sauvignon napa valley|750",
+"low": 200,
+"high": 300,
+"familiarity": 2,
+"basis": "Darioush flagship cab, strong vintage"
+},
+"2008|darioush darius ii cabernet sauvignon napa valley|750": {
+"key": "2008|darioush darius ii cabernet sauvignon napa valley|750",
+"low": 180,
+"high": 280,
+"familiarity": 2,
+"basis": "Darioush flagship cab, library"
+},
+"2009|darioush darius ii cabernet sauvignon napa valley|750": {
+"key": "2009|darioush darius ii cabernet sauvignon napa valley|750",
+"low": 180,
+"high": 280,
+"familiarity": 2,
+"basis": "Darioush flagship cab, library"
+},
+"2010|darioush darius ii cabernet sauvignon napa valley|750": {
+"key": "2010|darioush darius ii cabernet sauvignon napa valley|750",
+"low": 180,
+"high": 280,
+"familiarity": 2,
+"basis": "Darioush flagship cab, library"
+},
+"1994|diamond creek lake cabernet sauvignon napa valley|750": {
+"key": "1994|diamond creek lake cabernet sauvignon napa valley|750",
+"low": 250,
+"high": 450,
+"familiarity": 1,
+"basis": "rare Diamond Creek block, top vintage"
+},
+"2006|dillard family wines parmer em cabernet sauvignon napa valley|750": {
+"key": "2006|dillard family wines parmer em cabernet sauvignon napa valley|750",
+"low": 30,
+"high": 90,
+"familiarity": 0,
+"basis": "unknown small Napa label, guess"
+},
+"1991|dominus estate red napa valley|750": {
+"key": "1991|dominus estate red napa valley|750",
+"low": 200,
+"high": 300,
+"familiarity": 2,
+"basis": "Napa icon, good old vintage"
+},
+"1992|dominus estate red napa valley|750": {
+"key": "1992|dominus estate red napa valley|750",
+"low": 150,
+"high": 250,
+"familiarity": 2,
+"basis": "Napa icon, mature"
+},
+"1994|dominus estate red napa valley|750": {
+"key": "1994|dominus estate red napa valley|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "Napa icon, famous vintage"
+},
+"2007|dominus estate red napa valley|750": {
+"key": "2007|dominus estate red napa valley|750",
+"low": 250,
+"high": 350,
+"familiarity": 2,
+"basis": "Napa icon, strong vintage"
+},
+"1997|don melchor private reserve puente alto vineyard cabernet sauvignon maipo valley|750": {
+"key": "1997|don melchor private reserve puente alto vineyard cabernet sauvignon maipo valley|750",
+"low": 70,
+"high": 130,
+"familiarity": 1,
+"basis": "Chilean icon cab, old"
+},
+"1994|don melchor puente alto vineyard cabernet sauvignon concha y toro maipo valley|750": {
+"key": "1994|don melchor puente alto vineyard cabernet sauvignon concha y toro maipo valley|750",
+"low": 70,
+"high": 130,
+"familiarity": 1,
+"basis": "Chilean icon cab, old"
+},
+"2021|double diamond schrader cellars oakville cabernet sauvignon|750": {
+"key": "2021|double diamond schrader cellars oakville cabernet sauvignon|750",
+"low": 80,
+"high": 110,
+"familiarity": 2,
+"basis": "Schrader entry cab, recent"
+},
+"2021|dunn vineyards cabernet sauvignon howell mountain napa valley|750": {
+"key": "2021|dunn vineyards cabernet sauvignon howell mountain napa valley|750",
+"low": 110,
+"high": 160,
+"familiarity": 2,
+"basis": "Dunn Howell Mtn cab, recent release"
+},
+"2019|dunn vineyards cabernet sauvignon napa valley|1500": {
+"key": "2019|dunn vineyards cabernet sauvignon napa valley|1500",
+"low": 160,
+"high": 230,
+"familiarity": 2,
+"basis": "Dunn Napa cab ~$80/750, magnum scaled"
+},
+"2007|dyer vineyard diamond mountain district cabernet sauvignon|750": {
+"key": "2007|dyer vineyard diamond mountain district cabernet sauvignon|750",
+"low": 80,
+"high": 150,
+"familiarity": 1,
+"basis": "tiny Diamond Mtn producer, mature good vintage"
+},
+"2006|echezeaux grand cru domaine andre gagey louis jadot|750": {
+"key": "2006|echezeaux grand cru domaine andre gagey louis jadot|750",
+"low": 150,
+"high": 260,
+"familiarity": 2,
+"basis": "Jadot grand cru, mature"
+},
+"2005|echezeaux grand cru vincent girardin|750": {
+"key": "2005|echezeaux grand cru vincent girardin|750",
+"low": 120,
+"high": 220,
+"familiarity": 2,
+"basis": "negociant grand cru, great vintage"
+},
+"2015|elk cove vineyards estate pinot noir willamette valley|750": {
+"key": "2015|elk cove vineyards estate pinot noir willamette valley|750",
+"low": 25,
+"high": 45,
+"familiarity": 2,
+"basis": "entry Oregon pinot, aged"
+},
+"2016|en route les pommiers pinot noir russian river valley|750": {
+"key": "2016|en route les pommiers pinot noir russian river valley|750",
+"low": 45,
+"high": 70,
+"familiarity": 2,
+"basis": "Far Niente family pinot"
+},
+"2016|etna rosso aetneus i custodi|750": {
+"key": "2016|etna rosso aetneus i custodi|750",
+"low": 35,
+"high": 60,
+"familiarity": 1,
+"basis": "Etna rosso top cuvee, small producer"
+},
+"2016|etna rosso pettinociarelle famiglia statella|750": {
+"key": "2016|etna rosso pettinociarelle famiglia statella|750",
+"low": 30,
+"high": 60,
+"familiarity": 1,
+"basis": "small Etna producer, guess by tier"
+},
+"1996|far niente nickel and nickel estate cabernet sauvignon napa valley|750": {
+"key": "1996|far niente nickel and nickel estate cabernet sauvignon napa valley|750",
+"low": 140,
+"high": 250,
+"familiarity": 2,
+"basis": "Far Niente estate cab, mature"
+},
+"1997|far niente nickel and nickel estate cabernet sauvignon napa valley|750": {
+"key": "1997|far niente nickel and nickel estate cabernet sauvignon napa valley|750",
+"low": 160,
+"high": 275,
+"familiarity": 2,
+"basis": "Far Niente cab, strong vintage, mature"
+},
+"1998|far niente nickel and nickel estate cabernet sauvignon napa valley|750": {
+"key": "1998|far niente nickel and nickel estate cabernet sauvignon napa valley|750",
+"low": 110,
+"high": 200,
+"familiarity": 2,
+"basis": "Far Niente cab, weak vintage"
+},
+"1999|far niente nickel and nickel estate cabernet sauvignon napa valley|750": {
+"key": "1999|far niente nickel and nickel estate cabernet sauvignon napa valley|750",
+"low": 130,
+"high": 220,
+"familiarity": 2,
+"basis": "Far Niente cab, mature"
+},
+"2000|far niente nickel and nickel estate cabernet sauvignon napa valley|750": {
+"key": "2000|far niente nickel and nickel estate cabernet sauvignon napa valley|750",
+"low": 110,
+"high": 200,
+"familiarity": 2,
+"basis": "Far Niente cab, lesser vintage"
+},
+"1996|far niente estate cabernet sauvignon napa valley|750": {
+"key": "1996|far niente estate cabernet sauvignon napa valley|750",
+"low": 140,
+"high": 250,
+"familiarity": 2,
+"basis": "Far Niente estate cab, mature"
+},
+"2022|fine disregard altas piedras grenache sonoma county|750": {
+"key": "2022|fine disregard altas piedras grenache sonoma county|750",
+"low": 30,
+"high": 50,
+"familiarity": 1,
+"basis": "small Napa natural-leaning producer"
+},
+"2022|fine disregard finca arena carignane contra costa county|750": {
+"key": "2022|fine disregard finca arena carignane contra costa county|750",
+"low": 28,
+"high": 45,
+"familiarity": 1,
+"basis": "small producer old-vine carignane"
+},
+"2022|fingers crossed life and death red|750": {
+"key": "2022|fingers crossed life and death red|750",
+"low": 20,
+"high": 45,
+"familiarity": 0,
+"basis": "unknown small CA label, guess"
+},
+"2022|fingers crossed life and death syrah|750": {
+"key": "2022|fingers crossed life and death syrah|750",
+"low": 20,
+"high": 50,
+"familiarity": 0,
+"basis": "unknown small CA label, guess"
+},
+"2022|fingers crossed life and death white|750": {
+"key": "2022|fingers crossed life and death white|750",
+"low": 18,
+"high": 40,
+"familiarity": 0,
+"basis": "unknown small CA label, guess"
+},
+"2015|flaccianello della pieve fontodi|750": {
+"key": "2015|flaccianello della pieve fontodi|750",
+"low": 130,
+"high": 190,
+"familiarity": 2,
+"basis": "top Tuscan sangiovese, great vintage"
+},
+"2016|flaccianello della pieve fontodi|750": {
+"key": "2016|flaccianello della pieve fontodi|750",
+"low": 140,
+"high": 210,
+"familiarity": 2,
+"basis": "top Tuscan sangiovese, acclaimed vintage"
+},
+"2005|franciscan cabernet sauvignon napa valley|3000": {
+"key": "2005|franciscan cabernet sauvignon napa valley|3000",
+"low": 90,
+"high": 200,
+"familiarity": 1,
+"basis": "mass-market Napa cab, old 3L"
+},
+"2006|freestone pinot noir sonoma coast|750": {
+"key": "2006|freestone pinot noir sonoma coast|750",
+"low": 45,
+"high": 90,
+"familiarity": 2,
+"basis": "Phelps Freestone pinot, aged"
+},
+"2000|gaja ca marcanda bolgheri|1500": {
+"key": "2000|gaja ca marcanda bolgheri|1500",
+"low": 280,
+"high": 500,
+"familiarity": 1,
+"basis": "Gaja Bolgheri flagship, early vintage magnum"
+},
+"1988|gaja sperss barolo|3000": {
+"key": "1988|gaja sperss barolo|3000",
+"low": 900,
+"high": 1800,
+"familiarity": 1,
+"basis": "Gaja single vineyard, old 3L, rare"
+},
+"2020|gigondas les deux juliette domaine du grand montmirail|750": {
+"key": "2020|gigondas les deux juliette domaine du grand montmirail|750",
+"low": 22,
+"high": 35,
+"familiarity": 1,
+"basis": "value Gigondas"
+},
+"2007|gigondas vieilles vignes les sauteyrades domaine saint damien|750": {
+"key": "2007|gigondas vieilles vignes les sauteyrades domaine saint damien|750",
+"low": 35,
+"high": 65,
+"familiarity": 1,
+"basis": "good Gigondas, great vintage, aged"
+},
+"1995|grace family vineyards cabernet sauvignon napa valley bottle number 3 of 4|3000": {
+"key": "1995|grace family vineyards cabernet sauvignon napa valley bottle number 3 of 4|3000",
+"low": 1500,
+"high": 3500,
+"familiarity": 1,
+"basis": "cult Napa cab, very rare 3L"
+},
+"2006|grands echezeaux grand cru domaine mongeard mugneret|750": {
+"key": "2006|grands echezeaux grand cru domaine mongeard mugneret|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "domaine grand cru, mature"
+},
+"2008|grands echezeaux grand cru domaine mongeard mugneret|750": {
+"key": "2008|grands echezeaux grand cru domaine mongeard mugneret|750",
+"low": 230,
+"high": 380,
+"familiarity": 2,
+"basis": "domaine grand cru, mature"
+},
+"2010|grgich hills estate estate cabernet sauvignon napa valley|3000": {
+"key": "2010|grgich hills estate estate cabernet sauvignon napa valley|3000",
+"low": 350,
+"high": 600,
+"familiarity": 1,
+"basis": "Grgich cab ~$75/750, 3L scaled"
+},
+"1992|harlan estate red napa valley|750": {
+"key": "1992|harlan estate red napa valley|750",
+"low": 800,
+"high": 1500,
+"familiarity": 2,
+"basis": "cult Napa, early vintage"
+},
+"2007|harlan estate red napa valley|750": {
+"key": "2007|harlan estate red napa valley|750",
+"low": 950,
+"high": 1400,
+"familiarity": 2,
+"basis": "cult Napa, top vintage"
+},
+"2022|hautes cotes de nuits domaine vigne au roy blanc prosper maufoux|750": {
+"key": "2022|hautes cotes de nuits domaine vigne au roy blanc prosper maufoux|750",
+"low": 28,
+"high": 45,
+"familiarity": 1,
+"basis": "regional white Burgundy, negociant"
+},
+"2022|horsepower fiddleneck vineyard grenache walla walla valley|750": {
+"key": "2022|horsepower fiddleneck vineyard grenache walla walla valley|750",
+"low": 120,
+"high": 200,
+"familiarity": 2,
+"basis": "Cayuse sister label, allocated"
+},
+"2022|horsepower high contrast vineyard syrah walla walla valley|750": {
+"key": "2022|horsepower high contrast vineyard syrah walla walla valley|750",
+"low": 120,
+"high": 200,
+"familiarity": 2,
+"basis": "Cayuse sister label, allocated"
+},
+"2021|horsepower sur echalas vineyard grenache walla walla valley|750": {
+"key": "2021|horsepower sur echalas vineyard grenache walla walla valley|750",
+"low": 130,
+"high": 230,
+"familiarity": 2,
+"basis": "Horsepower top site, allocated"
+},
+"2022|horsepower sur echalas vineyard grenache walla walla valley|750": {
+"key": "2022|horsepower sur echalas vineyard grenache walla walla valley|750",
+"low": 130,
+"high": 220,
+"familiarity": 2,
+"basis": "Horsepower top site, allocated"
+},
+"2021|horsepower sur echalas vineyard syrah walla walla valley|750": {
+"key": "2021|horsepower sur echalas vineyard syrah walla walla valley|750",
+"low": 130,
+"high": 230,
+"familiarity": 2,
+"basis": "Horsepower top site, allocated"
+},
+"2022|horsepower sur echalas vineyard syrah walla walla valley|750": {
+"key": "2022|horsepower sur echalas vineyard syrah walla walla valley|750",
+"low": 130,
+"high": 220,
+"familiarity": 2,
+"basis": "Horsepower top site, allocated"
+},
+"2022|horsepower the tribe vineyard syrah walla walla valley|750": {
+"key": "2022|horsepower the tribe vineyard syrah walla walla valley|750",
+"low": 120,
+"high": 200,
+"familiarity": 2,
+"basis": "Cayuse sister label, allocated"
+},
+"2014|immortal hidden ridge vineyard slope cabernet sauvignon sonoma county|750": {
+"key": "2014|immortal hidden ridge vineyard slope cabernet sauvignon sonoma county|750",
+"low": 120,
+"high": 200,
+"familiarity": 1,
+"basis": "Sonoma mountain cab, upper tier"
+},
+"2013|inglenook cabernet sauvignon rutherford|750": {
+"key": "2013|inglenook cabernet sauvignon rutherford|750",
+"low": 70,
+"high": 110,
+"familiarity": 2,
+"basis": "Inglenook cab (ex-Cask), great vintage"
+},
+"1994|jordan cabernet sauvignon alexander valley|750": {
+"key": "1994|jordan cabernet sauvignon alexander valley|750",
+"low": 80,
+"high": 140,
+"familiarity": 2,
+"basis": "classic Sonoma cab, old library"
+},
+"2003|joseph phelps backus vineyard cabernet sauvignon oakville napa valley|750": {
+"key": "2003|joseph phelps backus vineyard cabernet sauvignon oakville napa valley|750",
+"low": 140,
+"high": 220,
+"familiarity": 2,
+"basis": "Phelps single vineyard, mature"
+},
+"2008|joseph phelps backus vineyard cabernet sauvignon oakville napa valley|750": {
+"key": "2008|joseph phelps backus vineyard cabernet sauvignon oakville napa valley|750",
+"low": 140,
+"high": 225,
+"familiarity": 2,
+"basis": "Phelps single vineyard, mature"
+},
+"2013|joseph phelps backus vineyard cabernet sauvignon oakville napa valley|750": {
+"key": "2013|joseph phelps backus vineyard cabernet sauvignon oakville napa valley|750",
+"low": 170,
+"high": 260,
+"familiarity": 2,
+"basis": "Phelps single vineyard, top vintage"
+},
+"2008|joseph phelps backus vineyard cabernet sauvignon oakville napa valley bottle no 524 of 600|1500": {
+"key": "2008|joseph phelps backus vineyard cabernet sauvignon oakville napa valley bottle no 524 of 600|1500",
+"low": 300,
+"high": 500,
+"familiarity": 2,
+"basis": "Phelps Backus magnum, scaled"
+},
+"2014|kamen estate kashmir cabernet sauvignon sonoma|750": {
+"key": "2014|kamen estate kashmir cabernet sauvignon sonoma|750",
+"low": 130,
+"high": 200,
+"familiarity": 1,
+"basis": "Sonoma reserve cab, small producer"
+},
+"2009|keenan cabernet sauvignon napa valley|750": {
+"key": "2009|keenan cabernet sauvignon napa valley|750",
+"low": 45,
+"high": 75,
+"familiarity": 2,
+"basis": "Spring Mtn producer, regular cab, aged"
+},
+"2002|keenan merlot napa valley|1500": {
+"key": "2002|keenan merlot napa valley|1500",
+"low": 90,
+"high": 160,
+"familiarity": 1,
+"basis": "Keenan merlot, old magnum"
+},
+"2002|keenan reserve cabernet sauvignon spring mountain district napa valley|750": {
+"key": "2002|keenan reserve cabernet sauvignon spring mountain district napa valley|750",
+"low": 90,
+"high": 150,
+"familiarity": 2,
+"basis": "Keenan reserve cab, mature"
+},
+"2007|keenan reserve cabernet sauvignon spring mountain district napa valley|750": {
+"key": "2007|keenan reserve cabernet sauvignon spring mountain district napa valley|750",
+"low": 90,
+"high": 150,
+"familiarity": 2,
+"basis": "Keenan reserve cab, strong vintage"
+},
+"2008|keenan reserve cabernet sauvignon spring mountain district napa valley|750": {
+"key": "2008|keenan reserve cabernet sauvignon spring mountain district napa valley|750",
+"low": 80,
+"high": 135,
+"familiarity": 2,
+"basis": "Keenan reserve cab, mature"
+},
+"2009|keenan reserve cabernet sauvignon spring mountain district napa valley|750": {
+"key": "2009|keenan reserve cabernet sauvignon spring mountain district napa valley|750",
+"low": 80,
+"high": 135,
+"familiarity": 2,
+"basis": "Keenan reserve cab, mature"
+},
+"2003|keenan reserve mailbox vineyard merlot spring mountain district napa valley|750": {
+"key": "2003|keenan reserve mailbox vineyard merlot spring mountain district napa valley|750",
+"low": 75,
+"high": 130,
+"familiarity": 1,
+"basis": "Keenan reserve merlot, mature"
+},
+"2009|keenan summer blend chardonnay napa valley|750": {
+"key": "2009|keenan summer blend chardonnay napa valley|750",
+"low": 15,
+"high": 35,
+"familiarity": 1,
+"basis": "simple chard, likely past prime"
+},
+"2016|ken wright cellars carter vineyard pinot noir eola amity hills|750": {
+"key": "2016|ken wright cellars carter vineyard pinot noir eola amity hills|750",
+"low": 50,
+"high": 75,
+"familiarity": 2,
+"basis": "Oregon single vineyard pinot"
+},
+"2017|ken wright cellars freedom hill vineyard pinot noir willamette valley|1500": {
+"key": "2017|ken wright cellars freedom hill vineyard pinot noir willamette valley|1500",
+"low": 100,
+"high": 160,
+"familiarity": 2,
+"basis": "Oregon single vineyard pinot magnum"
+},
+"2015|ken wright cellars latchkey vineyard pinot noir dundee hills|375": {
+"key": "2015|ken wright cellars latchkey vineyard pinot noir dundee hills|375",
+"low": 22,
+"high": 40,
+"familiarity": 1,
+"basis": "single vineyard pinot half bottle"
+},
+"2016|ken wright cellars mccrone vineyard pinot noir willamette valley|1500": {
+"key": "2016|ken wright cellars mccrone vineyard pinot noir willamette valley|1500",
+"low": 100,
+"high": 160,
+"familiarity": 2,
+"basis": "Oregon single vineyard pinot magnum"
+},
+"2016|ken wright cellars savoya vineyard pinot noir yamhill carlton|1500": {
+"key": "2016|ken wright cellars savoya vineyard pinot noir yamhill carlton|1500",
+"low": 100,
+"high": 160,
+"familiarity": 2,
+"basis": "Oregon single vineyard pinot magnum"
+},
+"2023|la dame de montrose st estephe|750": {
+"key": "2023|la dame de montrose st estephe|750",
+"low": 45,
+"high": 70,
+"familiarity": 2,
+"basis": "2nd wine of 2nd growth, young"
+},
+"1994|la jota vineyard co 13th anniversary release cabernet sauvignon howell mountain|1500": {
+"key": "1994|la jota vineyard co 13th anniversary release cabernet sauvignon howell mountain|1500",
+"low": 200,
+"high": 380,
+"familiarity": 1,
+"basis": "Howell Mtn anniversary cab, old magnum"
+},
+"1994|la jota cabernet franc howell mountain|750": {
+"key": "1994|la jota cabernet franc howell mountain|750",
+"low": 50,
+"high": 100,
+"familiarity": 1,
+"basis": "Howell Mtn cab franc, old"
+},
+"2013|la peira deusyls de peira pays d herault|750": {
+"key": "2013|la peira deusyls de peira pays d herault|750",
+"low": 40,
+"high": 75,
+"familiarity": 1,
+"basis": "cult Languedoc estate, aged"
+},
+"2014|la peira deusyls de peira pays d herault|750": {
+"key": "2014|la peira deusyls de peira pays d herault|750",
+"low": 40,
+"high": 75,
+"familiarity": 1,
+"basis": "cult Languedoc estate, aged"
+},
+"2012|la peira las flors de la peira terrasses du larzac|750": {
+"key": "2012|la peira las flors de la peira terrasses du larzac|750",
+"low": 40,
+"high": 65,
+"familiarity": 1,
+"basis": "cult Languedoc estate, aged"
+},
+"2007|lail vineyards blueprint cabernet sauvignon|750": {
+"key": "2007|lail vineyards blueprint cabernet sauvignon|750",
+"low": 60,
+"high": 110,
+"familiarity": 2,
+"basis": "Lail entry cab, strong vintage, aged"
+},
+"2007|lail vineyards j daniel cuvee cabernet sauvignon|750": {
+"key": "2007|lail vineyards j daniel cuvee cabernet sauvignon|750",
+"low": 200,
+"high": 320,
+"familiarity": 2,
+"basis": "Lail flagship cab, strong vintage"
+},
+"2020|langhe cavallotto|750": {
+"key": "2020|langhe cavallotto|750",
+"low": 25,
+"high": 40,
+"familiarity": 2,
+"basis": "Langhe nebbiolo, good producer"
+},
+"NV|laurent perrier cuvee rose champagne|750": {
+"key": "NV|laurent perrier cuvee rose champagne|750",
+"low": 85,
+"high": 115,
+"familiarity": 3,
+"basis": "widely sold NV rose champagne"
+},
+"2016|lewis cellars cabernet sauvignon napa valley|750": {
+"key": "2016|lewis cellars cabernet sauvignon napa valley|750",
+"low": 100,
+"high": 150,
+"familiarity": 2,
+"basis": "Napa cab, strong vintage"
+},
+"2023|lula lula vineyard special selection pinot noir anderson valley|750": {
+"key": "2023|lula lula vineyard special selection pinot noir anderson valley|750",
+"low": 45,
+"high": 70,
+"familiarity": 1,
+"basis": "small Anderson Valley pinot"
+},
+"2022|m etain scarecrow cabernet sauvignon rutherford|750": {
+"key": "2022|m etain scarecrow cabernet sauvignon rutherford|750",
+"low": 125,
+"high": 180,
+"familiarity": 2,
+"basis": "Scarecrow second wine"
+},
+"2019|masseto tenuta dell ornellaia|750": {
+"key": "2019|masseto tenuta dell ornellaia|750",
+"low": 900,
+"high": 1300,
+"familiarity": 2,
+"basis": "cult Tuscan merlot, top vintage"
+},
+"2018|matriarch bond red napa valley|750": {
+"key": "2018|matriarch bond red napa valley|750",
+"low": 190,
+"high": 260,
+"familiarity": 2,
+"basis": "Bond second wine, strong vintage"
+},
+"2019|matriarch bond red napa valley|750": {
+"key": "2019|matriarch bond red napa valley|750",
+"low": 190,
+"high": 260,
+"familiarity": 2,
+"basis": "Bond second wine, strong vintage"
+},
+"2020|matriarch bond red napa valley|750": {
+"key": "2020|matriarch bond red napa valley|750",
+"low": 150,
+"high": 230,
+"familiarity": 2,
+"basis": "Bond second wine, fire vintage"
+},
+"2021|matriarch bond red napa valley|750": {
+"key": "2021|matriarch bond red napa valley|750",
+"low": 190,
+"high": 275,
+"familiarity": 2,
+"basis": "Bond second wine, top vintage"
+},
+"2022|matriarch bond red napa valley|750": {
+"key": "2022|matriarch bond red napa valley|750",
+"low": 180,
+"high": 260,
+"familiarity": 2,
+"basis": "Bond second wine, recent"
+},
+"2006|melka wines chloe and jeremy cabernet sauvignon napa valley|750": {
+"key": "2006|melka wines chloe and jeremy cabernet sauvignon napa valley|750",
+"low": 70,
+"high": 130,
+"familiarity": 1,
+"basis": "Melka CJ cab, mature"
+},
+"1994|merryvale profile red st helena|750": {
+"key": "1994|merryvale profile red st helena|750",
+"low": 80,
+"high": 150,
+"familiarity": 1,
+"basis": "Napa flagship blend, old library"
+},
+"2003|meursault louis jadot|750": {
+"key": "2003|meursault louis jadot|750",
+"low": 35,
+"high": 80,
+"familiarity": 1,
+"basis": "village white, hot vintage, old, risky"
+},
+"2006|meursault premier cru les genevrieres vincent girardin|750": {
+"key": "2006|meursault premier cru les genevrieres vincent girardin|750",
+"low": 65,
+"high": 120,
+"familiarity": 1,
+"basis": "1er cru Meursault, aged"
+},
+"2009|meursault charmes premier cru thierry et pascale matrot|750": {
+"key": "2009|meursault charmes premier cru thierry et pascale matrot|750",
+"low": 75,
+"high": 130,
+"familiarity": 1,
+"basis": "1er cru Meursault, good domaine, aged"
+},
+"2002|moet et chandon andy warhol collection dom perignon|750": {
+"key": "2002|moet et chandon andy warhol collection dom perignon|750",
+"low": 300,
+"high": 460,
+"familiarity": 2,
+"basis": "great DP vintage, special label"
+},
+"2008|moet et chandon dom perignon|750": {
+"key": "2008|moet et chandon dom perignon|750",
+"low": 280,
+"high": 380,
+"familiarity": 3,
+"basis": "acclaimed DP vintage"
+},
+"2009|moet et chandon dom perignon|750": {
+"key": "2009|moet et chandon dom perignon|750",
+"low": 220,
+"high": 300,
+"familiarity": 3,
+"basis": "DP, widely available"
+},
+"1990|moet et chandon dom perignon champagne|750": {
+"key": "1990|moet et chandon dom perignon champagne|750",
+"low": 500,
+"high": 850,
+"familiarity": 2,
+"basis": "old great DP vintage"
+},
+"1992|moet et chandon dom perignon champagne|750": {
+"key": "1992|moet et chandon dom perignon champagne|750",
+"low": 300,
+"high": 500,
+"familiarity": 2,
+"basis": "old DP, lesser vintage"
+},
+"1998|moet et chandon dom perignon champagne|750": {
+"key": "1998|moet et chandon dom perignon champagne|750",
+"low": 300,
+"high": 450,
+"familiarity": 2,
+"basis": "mature DP"
+},
+"1999|moet et chandon dom perignon champagne|750": {
+"key": "1999|moet et chandon dom perignon champagne|750",
+"low": 280,
+"high": 420,
+"familiarity": 2,
+"basis": "mature DP"
+},
+"2004|moet et chandon dom perignon champagne|750": {
+"key": "2004|moet et chandon dom perignon champagne|750",
+"low": 280,
+"high": 380,
+"familiarity": 2,
+"basis": "DP, good vintage"
+},
+"2009|moet et chandon dom perignon champagne|750": {
+"key": "2009|moet et chandon dom perignon champagne|750",
+"low": 220,
+"high": 300,
+"familiarity": 3,
+"basis": "DP, widely available"
+},
+"2005|montagny premier cru j m boillot|750": {
+"key": "2005|montagny premier cru j m boillot|750",
+"low": 25,
+"high": 50,
+"familiarity": 1,
+"basis": "Cote Chalonnaise white, old, risky"
+},
+"2006|montagny premier cru j m boillot|750": {
+"key": "2006|montagny premier cru j m boillot|750",
+"low": 25,
+"high": 50,
+"familiarity": 1,
+"basis": "Cote Chalonnaise white, old, risky"
+},
+"2016|morgan double l vineyard pinot noir santa lucia highlands|750": {
+"key": "2016|morgan double l vineyard pinot noir santa lucia highlands|750",
+"low": 50,
+"high": 75,
+"familiarity": 2,
+"basis": "SLH estate pinot"
+},
+"2019|myriad beckstoffer dr crane vineyard elysian cabernet sauvignon napa valley|750": {
+"key": "2019|myriad beckstoffer dr crane vineyard elysian cabernet sauvignon napa valley|750",
+"low": 150,
+"high": 260,
+"familiarity": 1,
+"basis": "small Napa Beckstoffer cab"
+},
+"2016|nickel and nickel branding iron cabernet sauvignon napa valley|750": {
+"key": "2016|nickel and nickel branding iron cabernet sauvignon napa valley|750",
+"low": 100,
+"high": 140,
+"familiarity": 2,
+"basis": "N&N single vineyard cab"
+},
+"NV|nicolas feuillatte premier cru brut champagne|375": {
+"key": "NV|nicolas feuillatte premier cru brut champagne|375",
+"low": 18,
+"high": 30,
+"familiarity": 2,
+"basis": "value NV champagne half"
+},
+"1993|opus one red napa valley|750": {
+"key": "1993|opus one red napa valley|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "Opus One, old library"
+},
+"1998|opus one red napa valley|1500": {
+"key": "1998|opus one red napa valley|1500",
+"low": 550,
+"high": 850,
+"familiarity": 2,
+"basis": "Opus One magnum, weak vintage"
+},
+"2002|opus one red napa valley|750": {
+"key": "2002|opus one red napa valley|750",
+"low": 350,
+"high": 500,
+"familiarity": 2,
+"basis": "Opus One, strong vintage, mature"
+},
+"2016|opus one red napa valley|750": {
+"key": "2016|opus one red napa valley|750",
+"low": 400,
+"high": 520,
+"familiarity": 3,
+"basis": "Opus One, top vintage"
+},
+"1994|ornellaia tenuta dell ornellaia|750": {
+"key": "1994|ornellaia tenuta dell ornellaia|750",
+"low": 200,
+"high": 320,
+"familiarity": 2,
+"basis": "super Tuscan, old"
+},
+"2000|ornellaia tenuta dell ornellaia|750": {
+"key": "2000|ornellaia tenuta dell ornellaia|750",
+"low": 200,
+"high": 300,
+"familiarity": 2,
+"basis": "super Tuscan, mature"
+},
+"2002|ornellaia tenuta dell ornellaia|750": {
+"key": "2002|ornellaia tenuta dell ornellaia|750",
+"low": 150,
+"high": 240,
+"familiarity": 2,
+"basis": "super Tuscan, weak vintage"
+},
+"2007|pahlmeyer chardonnay napa valley|750": {
+"key": "2007|pahlmeyer chardonnay napa valley|750",
+"low": 50,
+"high": 90,
+"familiarity": 1,
+"basis": "rich Napa chard, aged, risky"
+},
+"1994|paloma merlot napa valley|750": {
+"key": "1994|paloma merlot napa valley|750",
+"low": 60,
+"high": 120,
+"familiarity": 1,
+"basis": "Spring Mtn merlot, debut era"
+},
+"2002|pavillon rouge du chateau margaux margaux|750": {
+"key": "2002|pavillon rouge du chateau margaux margaux|750",
+"low": 120,
+"high": 180,
+"familiarity": 2,
+"basis": "1st growth second wine, mature"
+},
+"1994|penfolds bin 707 cabernet sauvignon|750": {
+"key": "1994|penfolds bin 707 cabernet sauvignon|750",
+"low": 200,
+"high": 350,
+"familiarity": 2,
+"basis": "Penfolds icon cab, old"
+},
+"1989|penfolds bin 95 grange hermitage|750": {
+"key": "1989|penfolds bin 95 grange hermitage|750",
+"low": 350,
+"high": 550,
+"familiarity": 2,
+"basis": "Grange, old, middling vintage"
+},
+"2006|pernand vergelesses premier cru clos de la croix de pierre domaine des heritiers louis jadot|750": {
+"key": "2006|pernand vergelesses premier cru clos de la croix de pierre domaine des heritiers louis jadot|750",
+"low": 35,
+"high": 65,
+"familiarity": 1,
+"basis": "Jadot monopole 1er, aged"
+},
+"2005|pernand vergelesses rouge clos de la croix de pierre louis jadot|750": {
+"key": "2005|pernand vergelesses rouge clos de la croix de pierre louis jadot|750",
+"low": 40,
+"high": 70,
+"familiarity": 1,
+"basis": "Jadot monopole, great vintage, aged"
+},
+"1999|petrus pomerol|750": {
+"key": "1999|petrus pomerol|750",
+"low": 3500,
+"high": 5000,
+"familiarity": 2,
+"basis": "Petrus, solid vintage"
+},
+"2008|phifer pavitt date night cabernet sauvignon napa valley|750": {
+"key": "2008|phifer pavitt date night cabernet sauvignon napa valley|750",
+"low": 80,
+"high": 130,
+"familiarity": 1,
+"basis": "small Napa cab, aged"
+},
+"2009|phifer pavitt date night cabernet sauvignon napa valley|1500": {
+"key": "2009|phifer pavitt date night cabernet sauvignon napa valley|1500",
+"low": 170,
+"high": 280,
+"familiarity": 1,
+"basis": "small Napa cab magnum"
+},
+"2010|phifer pavitt date night cabernet sauvignon napa valley|750": {
+"key": "2010|phifer pavitt date night cabernet sauvignon napa valley|750",
+"low": 80,
+"high": 130,
+"familiarity": 1,
+"basis": "small Napa cab, aged"
+},
+"2011|phifer pavitt date night cabernet sauvignon napa valley|750": {
+"key": "2011|phifer pavitt date night cabernet sauvignon napa valley|750",
+"low": 70,
+"high": 115,
+"familiarity": 1,
+"basis": "small Napa cab, weak vintage"
+},
+"NV|piper heidsieck jean paul gaultier edition champagne|750": {
+"key": "NV|piper heidsieck jean paul gaultier edition champagne|750",
+"low": 45,
+"high": 75,
+"familiarity": 1,
+"basis": "NV brut in designer sleeve"
+},
+"2004|poggio al lupo toscana|750": {
+"key": "2004|poggio al lupo toscana|750",
+"low": 25,
+"high": 55,
+"familiarity": 0,
+"basis": "unfamiliar Tuscan IGT, guess"
+},
+"1992|pommard chateau de pommard|750": {
+"key": "1992|pommard chateau de pommard|750",
+"low": 60,
+"high": 120,
+"familiarity": 1,
+"basis": "old village Pommard, weak vintage"
+},
+"2011|promontory harlan estate red napa valley|750": {
+"key": "2011|promontory harlan estate red napa valley|750",
+"low": 350,
+"high": 520,
+"familiarity": 1,
+"basis": "Harlan family estate, cool vintage"
+},
+"2020|promontory harlan estate red napa valley|750": {
+"key": "2020|promontory harlan estate red napa valley|750",
+"low": 450,
+"high": 750,
+"familiarity": 2,
+"basis": "Harlan family Promontory flagship, smoke-year vintage"
+},
+"2020|promontory penultimate harlan estate red napa valley|750": {
+"key": "2020|promontory penultimate harlan estate red napa valley|750",
+"low": 175,
+"high": 325,
+"familiarity": 1,
+"basis": "newer Promontory second label, young"
+},
+"2021|promontory penultimate harlan estate red napa valley|750": {
+"key": "2021|promontory penultimate harlan estate red napa valley|750",
+"low": 200,
+"high": 350,
+"familiarity": 1,
+"basis": "newer Promontory second label, strong vintage"
+},
+"2006|puligny montrachet j m boillot|750": {
+"key": "2006|puligny montrachet j m boillot|750",
+"low": 60,
+"high": 110,
+"familiarity": 1,
+"basis": "village Puligny, mature, no age premium"
+},
+"2005|puligny montrachet premier cru champ canet j m boillot|750": {
+"key": "2005|puligny montrachet premier cru champ canet j m boillot|750",
+"low": 100,
+"high": 180,
+"familiarity": 1,
+"basis": "1er cru Puligny, mature, oxidation risk"
+},
+"2006|puligny montrachet premier cru champ canet j m boillot|750": {
+"key": "2006|puligny montrachet premier cru champ canet j m boillot|750",
+"low": 100,
+"high": 170,
+"familiarity": 1,
+"basis": "1er cru Puligny, mature"
+},
+"2012|puligny montrachet premier cru champ canet etienne sauzet|750": {
+"key": "2012|puligny montrachet premier cru champ canet etienne sauzet|750",
+"low": 150,
+"high": 250,
+"familiarity": 2,
+"basis": "top Puligny producer 1er cru, mature"
+},
+"2006|puligny montrachet premier cru les combettes domaine vincent girardin|750": {
+"key": "2006|puligny montrachet premier cru les combettes domaine vincent girardin|750",
+"low": 70,
+"high": 140,
+"familiarity": 1,
+"basis": "negociant-style 1er cru, mature"
+},
+"2014|purlieu beckstoffer missouri hopper vineyard cabernet sauvignon napa valley|750": {
+"key": "2014|purlieu beckstoffer missouri hopper vineyard cabernet sauvignon napa valley|750",
+"low": 125,
+"high": 200,
+"familiarity": 1,
+"basis": "Fayard Beckstoffer single vineyard"
+},
+"2014|purlieu beckstoffer to kalon vineyard cabernet sauvignon napa valley|750": {
+"key": "2014|purlieu beckstoffer to kalon vineyard cabernet sauvignon napa valley|750",
+"low": 175,
+"high": 275,
+"familiarity": 1,
+"basis": "Beckstoffer To Kalon bottling, small producer"
+},
+"2014|purlieu martinez vineyard cabernet sauvignon napa valley|750": {
+"key": "2014|purlieu martinez vineyard cabernet sauvignon napa valley|750",
+"low": 100,
+"high": 175,
+"familiarity": 1,
+"basis": "small producer single vineyard cab"
+},
+"2006|quintessa red rutherford napa valley|1500": {
+"key": "2006|quintessa red rutherford napa valley|1500",
+"low": 375,
+"high": 525,
+"familiarity": 2,
+"basis": "magnum of established Napa blend, mature"
+},
+"2007|quintessa red rutherford napa valley|750": {
+"key": "2007|quintessa red rutherford napa valley|750",
+"low": 190,
+"high": 275,
+"familiarity": 2,
+"basis": "well-regarded vintage, mature"
+},
+"2018|quivet cellars kenefick ranch napa valley cabernet sauvignon|750": {
+"key": "2018|quivet cellars kenefick ranch napa valley cabernet sauvignon|750",
+"low": 70,
+"high": 110,
+"familiarity": 1,
+"basis": "small producer single vineyard"
+},
+"2020|quivet cellars kenefick ranch napa valley cabernet sauvignon|750": {
+"key": "2020|quivet cellars kenefick ranch napa valley cabernet sauvignon|750",
+"low": 65,
+"high": 100,
+"familiarity": 1,
+"basis": "small producer single vineyard, weak vintage"
+},
+"2020|quivet cellars napa valley cabernet sauvignon|750": {
+"key": "2020|quivet cellars napa valley cabernet sauvignon|750",
+"low": 50,
+"high": 80,
+"familiarity": 1,
+"basis": "small producer appellation cab"
+},
+"2012|retro cellars old vine elevation petite sirah howell mountain|750": {
+"key": "2012|retro cellars old vine elevation petite sirah howell mountain|750",
+"low": 40,
+"high": 75,
+"familiarity": 1,
+"basis": "small producer old vine PS"
+},
+"2011|retro cellars old vine petite sirah howell mountain|750": {
+"key": "2011|retro cellars old vine petite sirah howell mountain|750",
+"low": 30,
+"high": 55,
+"familiarity": 1,
+"basis": "small producer PS, cool vintage"
+},
+"2012|richebourg thibault liger belair|750": {
+"key": "2012|richebourg thibault liger belair|750",
+"low": 700,
+"high": 1100,
+"familiarity": 2,
+"basis": "grand cru Vosne, good vintage"
+},
+"2013|richebourg thibault liger belair|750": {
+"key": "2013|richebourg thibault liger belair|750",
+"low": 600,
+"high": 950,
+"familiarity": 2,
+"basis": "grand cru Vosne, lighter vintage"
+},
+"2014|richebourg thibault liger belair|750": {
+"key": "2014|richebourg thibault liger belair|750",
+"low": 600,
+"high": 950,
+"familiarity": 2,
+"basis": "grand cru Vosne"
+},
+"2007|ridge dusi ranch late harvest zinfandel paso robles|750": {
+"key": "2007|ridge dusi ranch late harvest zinfandel paso robles|750",
+"low": 35,
+"high": 70,
+"familiarity": 1,
+"basis": "ATP late harvest zin, rare, aged"
+},
+"2023|ridge estate monte bello vineyard cabernet sauvignon santa cruz mountains|750": {
+"key": "2023|ridge estate monte bello vineyard cabernet sauvignon santa cruz mountains|750",
+"low": 75,
+"high": 110,
+"familiarity": 2,
+"basis": "Ridge Estate cab (not flagship), young"
+},
+"2024|ridge geyserville vineyard red alexander valley|1500": {
+"key": "2024|ridge geyserville vineyard red alexander valley|1500",
+"low": 100,
+"high": 135,
+"familiarity": 2,
+"basis": "magnum of $50 field blend, current"
+},
+"2023|ridge geyserville red alexander valley|1500": {
+"key": "2023|ridge geyserville red alexander valley|1500",
+"low": 100,
+"high": 135,
+"familiarity": 2,
+"basis": "magnum of $50 field blend, current"
+},
+"2010|ridge montebello red santa cruz mountains|1500": {
+"key": "2010|ridge montebello red santa cruz mountains|1500",
+"low": 550,
+"high": 800,
+"familiarity": 2,
+"basis": "magnum Monte Bello, strong vintage, mature"
+},
+"2023|ridge montebello red santa cruz mountains|750": {
+"key": "2023|ridge montebello red santa cruz mountains|750",
+"low": 230,
+"high": 325,
+"familiarity": 2,
+"basis": "flagship Monte Bello, current release"
+},
+"2021|riesling kabinett krettnacher euchariusberg hofgut falkenstein|750": {
+"key": "2021|riesling kabinett krettnacher euchariusberg hofgut falkenstein|750",
+"low": 22,
+"high": 32,
+"familiarity": 2,
+"basis": "Saar kabinett, Weygandt import"
+},
+"2021|riesling kabinett niedermenniger im kleinschock hofgut falkenstein|750": {
+"key": "2021|riesling kabinett niedermenniger im kleinschock hofgut falkenstein|750",
+"low": 22,
+"high": 32,
+"familiarity": 2,
+"basis": "Saar kabinett, Weygandt import"
+},
+"2021|riesling kabinett ockfener bockstein hofgut falkenstein|750": {
+"key": "2021|riesling kabinett ockfener bockstein hofgut falkenstein|750",
+"low": 22,
+"high": 32,
+"familiarity": 2,
+"basis": "Saar kabinett, Weygandt import"
+},
+"2021|riesling kabinett trocken niedermenniger herrenberg hofgut falkenstein|750": {
+"key": "2021|riesling kabinett trocken niedermenniger herrenberg hofgut falkenstein|750",
+"low": 22,
+"high": 32,
+"familiarity": 2,
+"basis": "Saar kabinett trocken"
+},
+"2021|riesling spatlese feinherb niedermenniger herrenberg hofgut falkenstein|750": {
+"key": "2021|riesling spatlese feinherb niedermenniger herrenberg hofgut falkenstein|750",
+"low": 28,
+"high": 40,
+"familiarity": 2,
+"basis": "Saar spatlese feinherb"
+},
+"2015|rivers marie cabernet sauvignon calistoga napa valley|750": {
+"key": "2015|rivers marie cabernet sauvignon calistoga napa valley|750",
+"low": 75,
+"high": 115,
+"familiarity": 1,
+"basis": "small cult-ish producer sub-AVA cab"
+},
+"2015|rivers marie cabernet sauvignon napa valley|750": {
+"key": "2015|rivers marie cabernet sauvignon napa valley|750",
+"low": 60,
+"high": 90,
+"familiarity": 1,
+"basis": "Napa appellation cab, small producer"
+},
+"2016|rivers marie cabernet sauvignon napa valley|750": {
+"key": "2016|rivers marie cabernet sauvignon napa valley|750",
+"low": 60,
+"high": 90,
+"familiarity": 1,
+"basis": "Napa appellation cab, small producer"
+},
+"2017|rivers marie cabernet sauvignon napa valley|750": {
+"key": "2017|rivers marie cabernet sauvignon napa valley|750",
+"low": 55,
+"high": 85,
+"familiarity": 1,
+"basis": "Napa appellation cab, fire vintage"
+},
+"2008|robert foley magnum claret napa valley|1500": {
+"key": "2008|robert foley magnum claret napa valley|1500",
+"low": 100,
+"high": 160,
+"familiarity": 1,
+"basis": "magnum of ~$55 Napa blend, mature"
+},
+"2009|robert foley charbono napa valley|750": {
+"key": "2009|robert foley charbono napa valley|750",
+"low": 35,
+"high": 55,
+"familiarity": 1,
+"basis": "niche varietal, small producer"
+},
+"2006|robert foley claret napa valley|750": {
+"key": "2006|robert foley claret napa valley|750",
+"low": 45,
+"high": 75,
+"familiarity": 1,
+"basis": "small producer Bordeaux blend, mature"
+},
+"2008|robert foley claret napa valley|750": {
+"key": "2008|robert foley claret napa valley|750",
+"low": 45,
+"high": 75,
+"familiarity": 1,
+"basis": "small producer Bordeaux blend, mature"
+},
+"2008|robert foley merlot napa valley|750": {
+"key": "2008|robert foley merlot napa valley|750",
+"low": 50,
+"high": 80,
+"familiarity": 1,
+"basis": "small producer merlot, mature"
+},
+"2008|robert foley the griffin red|750": {
+"key": "2008|robert foley the griffin red|750",
+"low": 30,
+"high": 50,
+"familiarity": 1,
+"basis": "entry-level red blend, aged"
+},
+"2004|rully blanc premier cru meix cadot j m boillot|750": {
+"key": "2004|rully blanc premier cru meix cadot j m boillot|750",
+"low": 30,
+"high": 55,
+"familiarity": 1,
+"basis": "Cote Chalonnaise white, old, no premium"
+},
+"2005|rully blanc premier cru meix cadot j m boillot|750": {
+"key": "2005|rully blanc premier cru meix cadot j m boillot|750",
+"low": 30,
+"high": 55,
+"familiarity": 1,
+"basis": "Cote Chalonnaise white, old, no premium"
+},
+"2006|rully blanc premier cru meix cadot j m boillot|750": {
+"key": "2006|rully blanc premier cru meix cadot j m boillot|750",
+"low": 30,
+"high": 55,
+"familiarity": 1,
+"basis": "Cote Chalonnaise white, old, no premium"
+},
+"2009|rully blanc premier cru meix cadot j m boillot|750": {
+"key": "2009|rully blanc premier cru meix cadot j m boillot|750",
+"low": 30,
+"high": 55,
+"familiarity": 1,
+"basis": "Cote Chalonnaise white, aged"
+},
+"2003|saint aubin premier cru les murgers de dents de chiens vincent girardin|750": {
+"key": "2003|saint aubin premier cru les murgers de dents de chiens vincent girardin|750",
+"low": 30,
+"high": 60,
+"familiarity": 1,
+"basis": "hot-vintage St-Aubin 1er, likely past peak"
+},
+"2007|saint joseph les granits m chapoutier|750": {
+"key": "2007|saint joseph les granits m chapoutier|750",
+"low": 70,
+"high": 120,
+"familiarity": 2,
+"basis": "top St-Joseph cuvee, good vintage, mature"
+},
+"2007|sancerre cuvee maxime vieilles vignes vincent et jean yves delaporte|750": {
+"key": "2007|sancerre cuvee maxime vieilles vignes vincent et jean yves delaporte|750",
+"low": 25,
+"high": 45,
+"familiarity": 1,
+"basis": "old Sancerre, no age premium"
+},
+"2018|sancerre en chailloux louis benjamin dagueneau|750": {
+"key": "2018|sancerre en chailloux louis benjamin dagueneau|750",
+"low": 120,
+"high": 200,
+"familiarity": 2,
+"basis": "Dagueneau cuvee (Pouilly-Fume En Chailloux?)"
+},
+"2004|santenay premier cru vieilles vignes les gravieres domaine vincent girardin|750": {
+"key": "2004|santenay premier cru vieilles vignes les gravieres domaine vincent girardin|750",
+"low": 35,
+"high": 65,
+"familiarity": 1,
+"basis": "Santenay 1er, old, modest vintage"
+},
+"1986|sassicaia tenuta san guido|750": {
+"key": "1986|sassicaia tenuta san guido|750",
+"low": 300,
+"high": 550,
+"familiarity": 2,
+"basis": "iconic Super Tuscan, older vintage"
+},
+"1999|sassicaia tenuta san guido|750": {
+"key": "1999|sassicaia tenuta san guido|750",
+"low": 300,
+"high": 450,
+"familiarity": 2,
+"basis": "iconic Super Tuscan, good vintage"
+},
+"2001|sassicaia tenuta san guido|750": {
+"key": "2001|sassicaia tenuta san guido|750",
+"low": 325,
+"high": 500,
+"familiarity": 2,
+"basis": "iconic Super Tuscan, strong vintage"
+},
+"2002|savigny les beaune louis jadot|750": {
+"key": "2002|savigny les beaune louis jadot|750",
+"low": 40,
+"high": 70,
+"familiarity": 1,
+"basis": "village Burgundy negociant, mature"
+},
+"2004|savigny les beaune premier cru les narbantons domaine mongeard mugneret|750": {
+"key": "2004|savigny les beaune premier cru les narbantons domaine mongeard mugneret|750",
+"low": 50,
+"high": 90,
+"familiarity": 1,
+"basis": "Savigny 1er, weak vintage, mature"
+},
+"1999|solaia marchesi antinori|750": {
+"key": "1999|solaia marchesi antinori|750",
+"low": 300,
+"high": 450,
+"familiarity": 2,
+"basis": "top Super Tuscan, good vintage, mature"
+},
+"2000|solaia marchesi antinori|750": {
+"key": "2000|solaia marchesi antinori|750",
+"low": 275,
+"high": 400,
+"familiarity": 2,
+"basis": "top Super Tuscan, mature"
+},
+"1994|spring mountain vineyard estate miravalle alba chevalier red napa valley|750": {
+"key": "1994|spring mountain vineyard estate miravalle alba chevalier red napa valley|750",
+"low": 60,
+"high": 120,
+"familiarity": 1,
+"basis": "older Napa mountain blend, modest name"
+},
+"2000|stag s leap wine cellars estate cask 23 cabernet sauvignon napa valley|1500": {
+"key": "2000|stag s leap wine cellars estate cask 23 cabernet sauvignon napa valley|1500",
+"low": 400,
+"high": 600,
+"familiarity": 2,
+"basis": "magnum Cask 23, weak vintage, mature"
+},
+"1995|stag s leap wine cellars estate cask 23 napa valley|1500": {
+"key": "1995|stag s leap wine cellars estate cask 23 napa valley|1500",
+"low": 500,
+"high": 750,
+"familiarity": 2,
+"basis": "magnum Cask 23, good vintage, old"
+},
+"1995|sterling vineyards reserve red napa valley|1500": {
+"key": "1995|sterling vineyards reserve red napa valley|1500",
+"low": 100,
+"high": 180,
+"familiarity": 1,
+"basis": "magnum older Napa reserve, modest demand"
+},
+"2003|tablas creek vineyard esprit de beaucastel paso robles|750": {
+"key": "2003|tablas creek vineyard esprit de beaucastel paso robles|750",
+"low": 50,
+"high": 90,
+"familiarity": 2,
+"basis": "Paso Rhone blend flagship, aged"
+},
+"1998|taittinger comtes de champagne blanc de blancs brut|750": {
+"key": "1998|taittinger comtes de champagne blanc de blancs brut|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "prestige cuvee, mature vintage"
+},
+"1977|taylor s vintage port|750": {
+"key": "1977|taylor s vintage port|750",
+"low": 175,
+"high": 275,
+"familiarity": 2,
+"basis": "classic great port vintage, old"
+},
+"1992|taylor s vintage port|750": {
+"key": "1992|taylor s vintage port|750",
+"low": 120,
+"high": 180,
+"familiarity": 2,
+"basis": "tercentenary declaration, strong"
+},
+"1994|taylor s vintage port|750": {
+"key": "1994|taylor s vintage port|750",
+"low": 130,
+"high": 200,
+"familiarity": 2,
+"basis": "highly rated port vintage"
+},
+"1990|terrabianca estate campaccio|750": {
+"key": "1990|terrabianca estate campaccio|750",
+"low": 40,
+"high": 90,
+"familiarity": 1,
+"basis": "minor Super Tuscan, old"
+},
+"1995|the hess collection cabernet sauvignon napa valley|1500": {
+"key": "1995|the hess collection cabernet sauvignon napa valley|1500",
+"low": 80,
+"high": 150,
+"familiarity": 1,
+"basis": "magnum mid-tier Napa cab, old"
+},
+"2021|the maiden harlan estate red napa valley|750": {
+"key": "2021|the maiden harlan estate red napa valley|750",
+"low": 275,
+"high": 400,
+"familiarity": 2,
+"basis": "Harlan second wine, strong vintage"
+},
+"2008|tobacco road vitality cabernet sauvignon napa valley|750": {
+"key": "2008|tobacco road vitality cabernet sauvignon napa valley|750",
+"low": 30,
+"high": 80,
+"familiarity": 0,
+"basis": "unknown small Napa label"
+},
+"2018|torrin akasha central coast|750": {
+"key": "2018|torrin akasha central coast|750",
+"low": 55,
+"high": 90,
+"familiarity": 1,
+"basis": "Paso boutique Rhone, lower tier"
+},
+"2018|torrin banshee willow creek district paso robles|750": {
+"key": "2018|torrin banshee willow creek district paso robles|750",
+"low": 75,
+"high": 120,
+"familiarity": 1,
+"basis": "Paso boutique Rhone blend"
+},
+"2019|torrin banshee willow creek district paso robles|750": {
+"key": "2019|torrin banshee willow creek district paso robles|750",
+"low": 75,
+"high": 120,
+"familiarity": 1,
+"basis": "Paso boutique Rhone blend"
+},
+"2018|torrin le devoir paso robles|750": {
+"key": "2018|torrin le devoir paso robles|750",
+"low": 75,
+"high": 120,
+"familiarity": 1,
+"basis": "Paso boutique blend"
+},
+"2019|torrin le devoir paso robles|750": {
+"key": "2019|torrin le devoir paso robles|750",
+"low": 75,
+"high": 120,
+"familiarity": 1,
+"basis": "Paso boutique blend"
+},
+"2018|torrin maven willow creek district paso robles|750": {
+"key": "2018|torrin maven willow creek district paso robles|750",
+"low": 75,
+"high": 120,
+"familiarity": 1,
+"basis": "Paso boutique blend"
+},
+"2019|torrin maven willow creek district paso robles|750": {
+"key": "2019|torrin maven willow creek district paso robles|750",
+"low": 75,
+"high": 120,
+"familiarity": 1,
+"basis": "Paso boutique blend"
+},
+"2018|torrin seneschal willow creek district paso robles|750": {
+"key": "2018|torrin seneschal willow creek district paso robles|750",
+"low": 75,
+"high": 120,
+"familiarity": 1,
+"basis": "Paso boutique blend"
+},
+"2018|torrin tsundere willow creek district paso robles|750": {
+"key": "2018|torrin tsundere willow creek district paso robles|750",
+"low": 75,
+"high": 120,
+"familiarity": 1,
+"basis": "Paso boutique blend"
+},
+"2023|turley bedrock vineyard zinfandel sonoma valley|750": {
+"key": "2023|turley bedrock vineyard zinfandel sonoma valley|750",
+"low": 45,
+"high": 60,
+"familiarity": 2,
+"basis": "Turley single vineyard zin, current"
+},
+"2017|turley casa nuestra red napa valley|750": {
+"key": "2017|turley casa nuestra red napa valley|750",
+"low": 40,
+"high": 60,
+"familiarity": 1,
+"basis": "Turley field blend, aged"
+},
+"2018|turley casa nuestra red napa valley|750": {
+"key": "2018|turley casa nuestra red napa valley|750",
+"low": 40,
+"high": 60,
+"familiarity": 1,
+"basis": "Turley field blend, aged"
+},
+"2022|turley fredericks vineyard zinfandel sonoma valley|750": {
+"key": "2022|turley fredericks vineyard zinfandel sonoma valley|750",
+"low": 40,
+"high": 55,
+"familiarity": 2,
+"basis": "Turley single vineyard zin"
+},
+"2015|turley hayne vineyard petite syrah napa valley|750": {
+"key": "2015|turley hayne vineyard petite syrah napa valley|750",
+"low": 55,
+"high": 90,
+"familiarity": 1,
+"basis": "Turley top PS site, aged"
+},
+"2016|turley hayne vineyard petite syrah napa valley|750": {
+"key": "2016|turley hayne vineyard petite syrah napa valley|750",
+"low": 55,
+"high": 90,
+"familiarity": 1,
+"basis": "Turley top PS site, aged"
+},
+"2019|turley hayne vineyard petite syrah napa valley|750": {
+"key": "2019|turley hayne vineyard petite syrah napa valley|750",
+"low": 55,
+"high": 85,
+"familiarity": 1,
+"basis": "Turley top PS site"
+},
+"2023|turley juvenile zinfandel california|750": {
+"key": "2023|turley juvenile zinfandel california|750",
+"low": 30,
+"high": 40,
+"familiarity": 2,
+"basis": "Turley young-vine zin, current"
+},
+"2023|turley kirschenmann vineyard zinfandel lodi|750": {
+"key": "2023|turley kirschenmann vineyard zinfandel lodi|750",
+"low": 35,
+"high": 45,
+"familiarity": 2,
+"basis": "Turley Lodi single vineyard"
+},
+"2016|turley library vineyard petite syrah napa valley|750": {
+"key": "2016|turley library vineyard petite syrah napa valley|750",
+"low": 45,
+"high": 70,
+"familiarity": 1,
+"basis": "Turley single vineyard PS, aged"
+},
+"2017|turley library vineyard petite syrah napa valley|750": {
+"key": "2017|turley library vineyard petite syrah napa valley|750",
+"low": 45,
+"high": 70,
+"familiarity": 1,
+"basis": "Turley single vineyard PS, aged"
+},
+"2018|turley library vineyard petite syrah napa valley|750": {
+"key": "2018|turley library vineyard petite syrah napa valley|750",
+"low": 45,
+"high": 70,
+"familiarity": 1,
+"basis": "Turley single vineyard PS"
+},
+"2015|turley pesenti vineyard petite syrah paso robles|750": {
+"key": "2015|turley pesenti vineyard petite syrah paso robles|750",
+"low": 40,
+"high": 60,
+"familiarity": 1,
+"basis": "Turley Paso PS, aged"
+},
+"2017|turley pesenti vineyard petite syrah paso robles|750": {
+"key": "2017|turley pesenti vineyard petite syrah paso robles|750",
+"low": 40,
+"high": 60,
+"familiarity": 1,
+"basis": "Turley Paso PS"
+},
+"2018|turley pesenti vineyard petite syrah paso robles|750": {
+"key": "2018|turley pesenti vineyard petite syrah paso robles|750",
+"low": 40,
+"high": 60,
+"familiarity": 1,
+"basis": "Turley Paso PS"
+},
+"2019|turley pesenti vineyard petite syrah paso robles|750": {
+"key": "2019|turley pesenti vineyard petite syrah paso robles|750",
+"low": 40,
+"high": 60,
+"familiarity": 1,
+"basis": "Turley Paso PS"
+},
+"2016|turley turley estate petite syrah napa valley|750": {
+"key": "2016|turley turley estate petite syrah napa valley|750",
+"low": 45,
+"high": 70,
+"familiarity": 1,
+"basis": "Turley estate PS, aged"
+},
+"2017|turley turley estate petite syrah napa valley|750": {
+"key": "2017|turley turley estate petite syrah napa valley|750",
+"low": 45,
+"high": 70,
+"familiarity": 1,
+"basis": "Turley estate PS, aged"
+},
+"2018|turley turley estate petite syrah napa valley|750": {
+"key": "2018|turley turley estate petite syrah napa valley|750",
+"low": 45,
+"high": 70,
+"familiarity": 1,
+"basis": "Turley estate PS"
+},
+"2023|turley whitney tennessee zinfandel alexander valley|750": {
+"key": "2023|turley whitney tennessee zinfandel alexander valley|750",
+"low": 40,
+"high": 55,
+"familiarity": 1,
+"basis": "Turley single vineyard zin, current"
+},
+"2006|twomey merlot napa valley|750": {
+"key": "2006|twomey merlot napa valley|750",
+"low": 45,
+"high": 80,
+"familiarity": 1,
+"basis": "Silver Oak sister merlot, mature"
+},
+"1995|veuve clicquot ponsardin champagne brut la grande dame|750": {
+"key": "1995|veuve clicquot ponsardin champagne brut la grande dame|750",
+"low": 225,
+"high": 375,
+"familiarity": 2,
+"basis": "prestige cuvee, old vintage"
+},
+"1995|veuve clicquot ponsardin brut la grande dame champagne|750": {
+"key": "1995|veuve clicquot ponsardin brut la grande dame champagne|750",
+"low": 225,
+"high": 375,
+"familiarity": 2,
+"basis": "prestige cuvee, old vintage"
+},
+"NV|veuve clicquot brut champagne|750": {
+"key": "NV|veuve clicquot brut champagne|750",
+"low": 55,
+"high": 70,
+"familiarity": 3,
+"basis": "ubiquitous NV Yellow Label"
+},
+"2015|vineyard 29 cru napa valley cabernet sauvignon|750": {
+"key": "2015|vineyard 29 cru napa valley cabernet sauvignon|750",
+"low": 85,
+"high": 125,
+"familiarity": 1,
+"basis": "second-tier label of Napa estate"
+},
+"2018|vineyard 29 cru napa valley cabernet sauvignon|750": {
+"key": "2018|vineyard 29 cru napa valley cabernet sauvignon|750",
+"low": 85,
+"high": 125,
+"familiarity": 1,
+"basis": "second-tier label of Napa estate"
+},
+"2019|vineyard 29 cru napa valley cabernet sauvignon|750": {
+"key": "2019|vineyard 29 cru napa valley cabernet sauvignon|750",
+"low": 85,
+"high": 125,
+"familiarity": 1,
+"basis": "second-tier label of Napa estate"
+},
+"2020|vineyard 29 cru napa valley cabernet sauvignon|750": {
+"key": "2020|vineyard 29 cru napa valley cabernet sauvignon|750",
+"low": 75,
+"high": 115,
+"familiarity": 1,
+"basis": "second-tier label, weak vintage"
+},
+"2010|wallis family estate diamond mountain district cabernet sauvignon|750": {
+"key": "2010|wallis family estate diamond mountain district cabernet sauvignon|750",
+"low": 75,
+"high": 130,
+"familiarity": 1,
+"basis": "small Diamond Mtn estate, mature"
+},
+"2016|walt blue jay pinot noir anderson valley|750": {
+"key": "2016|walt blue jay pinot noir anderson valley|750",
+"low": 25,
+"high": 40,
+"familiarity": 2,
+"basis": "entry Walt pinot, aged, no premium"
+},
+"2010|whitehall lane winery and vineyards cabernet sauvignon napa valley|750": {
+"key": "2010|whitehall lane winery and vineyards cabernet sauvignon napa valley|750",
+"low": 35,
+"high": 60,
+"familiarity": 1,
+"basis": "mid-tier Napa cab, mature"
+},
+"2011|wiener gemischter satz rosengartle alte reben weingut wieninger|750": {
+"key": "2011|wiener gemischter satz rosengartle alte reben weingut wieninger|750",
+"low": 30,
+"high": 60,
+"familiarity": 1,
+"basis": "single-site Vienna field blend, aged"
+},
+"2011|william cole cuvee jane marie chardonnay napa valley|1500": {
+"key": "2011|william cole cuvee jane marie chardonnay napa valley|1500",
+"low": 60,
+"high": 110,
+"familiarity": 1,
+"basis": "magnum small-producer chardonnay, old"
+},
+"2016|willowlake cabernet sauvignon napa valley|750": {
+"key": "2016|willowlake cabernet sauvignon napa valley|750",
+"low": 30,
+"high": 70,
+"familiarity": 0,
+"basis": "unknown small Napa label"
+},
+"1996|zd wines cabernet sauvignon napa valley|750": {
+"key": "1996|zd wines cabernet sauvignon napa valley|750",
+"low": 50,
+"high": 100,
+"familiarity": 1,
+"basis": "old mid-tier Napa cab"
+},
+"NV|ballantine s liqueur blended scotch whisky 10 years old george ballantine and son limited glasgow scotland 43 1935 1937 bottling 4 bottles approximately 3 4 full bottles|757": {
+"key": "NV|ballantine s liqueur blended scotch whisky 10 years old george ballantine and son limited glasgow scotland 43 1935 1937 bottling 4 bottles approximately 3 4 full bottles|757",
+"low": 150,
+"high": 600,
+"familiarity": 1,
+"basis": "pre-war blend, partial fill, collector-only"
+},
+"NV|beam s choice kentucky straight bourbon whiskey 8 years old|750": {
+"key": "NV|beam s choice kentucky straight bourbon whiskey 8 years old|750",
+"low": 50,
+"high": 120,
+"familiarity": 1,
+"basis": "dusty vintage bourbon, era unclear"
+},
+"NV|beam s choice kentucky straight bourbon whiskey 8 years old|757": {
+"key": "NV|beam s choice kentucky straight bourbon whiskey 8 years old|757",
+"low": 60,
+"high": 150,
+"familiarity": 1,
+"basis": "dusty 4/5 quart bourbon, pre-1980"
+},
+"NV|beam s choice kentucky straight bourbon whiskey 8 years old 43 1971 bottling appears to be 1 2 full|757": {
+"key": "NV|beam s choice kentucky straight bourbon whiskey 8 years old 43 1971 bottling appears to be 1 2 full|757",
+"low": 30,
+"high": 80,
+"familiarity": 1,
+"basis": "1971 dusty, half full"
+},
+"NV|beam s choice kentucky straight bourbon whiskey 8 years old 43 1975 bottling full bottle|757": {
+"key": "NV|beam s choice kentucky straight bourbon whiskey 8 years old 43 1975 bottling full bottle|757",
+"low": 75,
+"high": 175,
+"familiarity": 1,
+"basis": "1975 dusty bourbon, full"
+},
+"NV|bell s royal vat blended scotch whisky 12 years old arthur bell sons ltd perth scotland|757": {
+"key": "NV|bell s royal vat blended scotch whisky 12 years old arthur bell sons ltd perth scotland|757",
+"low": 50,
+"high": 150,
+"familiarity": 1,
+"basis": "old blended scotch bottling"
+},
+"NV|blanton s single barrel special reserve kentucky straight bourbon whiskey frankfort ky 40 export only bottling dumped on 6 15 22 from barrel no 753 in warehouse h rick no 38 bottle no 14 hs wax sealed letter b stopper sealed decorative decanter corrosion noted on top of seal|700": {
+"key": "NV|blanton s single barrel special reserve kentucky straight bourbon whiskey frankfort ky 40 export only bottling dumped on 6 15 22 from barrel no 753 in warehouse h rick no 38 bottle no 14 hs wax sealed letter b stopper sealed decorative decanter corrosion noted on top of seal|700",
+"low": 50,
+"high": 100,
+"familiarity": 2,
+"basis": "export green-label Blanton's, recent"
+},
+"NV|bob white kentucky straight bourbon whiskey 43 1968 bottling 110 months old full decanters|757": {
+"key": "NV|bob white kentucky straight bourbon whiskey 43 1968 bottling 110 months old full decanters|757",
+"low": 75,
+"high": 250,
+"familiarity": 0,
+"basis": "obscure 1968 dusty decanter"
+},
+"NV|chartreuse green v e p liqueur fabriquee par les peres chartreux france|1000": {
+"key": "NV|chartreuse green v e p liqueur fabriquee par les peres chartreux france|1000",
+"low": 225,
+"high": 375,
+"familiarity": 2,
+"basis": "VEP liter, allocated"
+},
+"NV|chicken cock pure rye whiskey aged in wood bottled in bond distillers corporation limited montreal canada 50 thought to be 1920s bottling full bottle 34 02 oz sealed original tin can used by bootleggers to keep contents hidden includes twist key|473": {
+"key": "NV|chicken cock pure rye whiskey aged in wood bottled in bond distillers corporation limited montreal canada 50 thought to be 1920s bottling full bottle 34 02 oz sealed original tin can used by bootleggers to keep contents hidden includes twist key|473",
+"low": 400,
+"high": 1500,
+"familiarity": 1,
+"basis": "Prohibition-era tin, collector-only"
+},
+"NV|chicken cock pure rye whiskey aged in wood bottled in bond distillers corporation limited montreal canada 50 thought to be 1920s bottling full bottle 60 45 oz sealed original tin can used by bootleggers to keep contents hidden includes twist key|946": {
+"key": "NV|chicken cock pure rye whiskey aged in wood bottled in bond distillers corporation limited montreal canada 50 thought to be 1920s bottling full bottle 60 45 oz sealed original tin can used by bootleggers to keep contents hidden includes twist key|946",
+"low": 1500,
+"high": 3500,
+"familiarity": 1,
+"basis": "prohibition-era Chicken Cock tin, collector market"
+},
+"NV|chicken cock pure rye whiskey aged in wood bottled in bond distillers corporation limited montreal canada 50 thought to be 1920s bottling full bottle 62 67 oz sealed original tin can used by bootleggers to keep contents hidden includes twist key|946": {
+"key": "NV|chicken cock pure rye whiskey aged in wood bottled in bond distillers corporation limited montreal canada 50 thought to be 1920s bottling full bottle 62 67 oz sealed original tin can used by bootleggers to keep contents hidden includes twist key|946",
+"low": 1500,
+"high": 3500,
+"familiarity": 1,
+"basis": "prohibition-era Chicken Cock tin, collector market"
+},
+"NV|chicken cock pure rye whiskey aged in wood bottled in bond distillers corporation limited montreal canada 50 thought to be 1920s bottling full bottle 63 55 oz sealed original tin can used by bootleggers to keep contents hidden includes twist key|946": {
+"key": "NV|chicken cock pure rye whiskey aged in wood bottled in bond distillers corporation limited montreal canada 50 thought to be 1920s bottling full bottle 63 55 oz sealed original tin can used by bootleggers to keep contents hidden includes twist key|946",
+"low": 1500,
+"high": 3500,
+"familiarity": 1,
+"basis": "prohibition-era Chicken Cock tin, collector market"
+},
+"NV|chicken cock pure rye whiskey aged in wood bottled in bond distillers corporation limited montreal canada 50 thought to be 1920s bottling full bottle 63 61 oz sealed original tin can used by bootleggers to keep contents hidden includes twist key|946": {
+"key": "NV|chicken cock pure rye whiskey aged in wood bottled in bond distillers corporation limited montreal canada 50 thought to be 1920s bottling full bottle 63 61 oz sealed original tin can used by bootleggers to keep contents hidden includes twist key|946",
+"low": 1500,
+"high": 3500,
+"familiarity": 1,
+"basis": "prohibition-era Chicken Cock tin, collector market"
+},
+"NV|crown royal extra rare xr waterloo canadian whisky canada 40 2006 limited bottling discontinued hs sealed includes red velvet bag|750": {
+"key": "NV|crown royal extra rare xr waterloo canadian whisky canada 40 2006 limited bottling discontinued hs sealed includes red velvet bag|750",
+"low": 200,
+"high": 450,
+"familiarity": 2,
+"basis": "discontinued XR red, secondary market"
+},
+"NV|edouard pernod d absinthe couvet switzerland and pontarlier france|1000": {
+"key": "NV|edouard pernod d absinthe couvet switzerland and pontarlier france|1000",
+"low": 2000,
+"high": 10000,
+"familiarity": 1,
+"basis": "likely pre-ban absinthe, fill/date unknown"
+},
+"NV|ezra brooks kentucky straight bourbon whiskey 100 months old 45 thought to be bottled in late 1960s early 1970s full bottle cracking of outer plastic coating|757": {
+"key": "NV|ezra brooks kentucky straight bourbon whiskey 100 months old 45 thought to be bottled in late 1960s early 1970s full bottle cracking of outer plastic coating|757",
+"low": 120,
+"high": 300,
+"familiarity": 1,
+"basis": "1960s-70s dusty, mid-tier brand"
+},
+"NV|ezra brooks kentucky straight bourbon whiskey 12 years old frankfort ky|757": {
+"key": "NV|ezra brooks kentucky straight bourbon whiskey 12 years old frankfort ky|757",
+"low": 100,
+"high": 250,
+"familiarity": 1,
+"basis": "dusty 12yr, undated"
+},
+"NV|ezra brooks kentucky straight bourbon whiskey 12 years old frankfort ky 45 1969 bottling appears to have good fill sealed in jack o diamonds china decanter soiled ocb|757": {
+"key": "NV|ezra brooks kentucky straight bourbon whiskey 12 years old frankfort ky 45 1969 bottling appears to have good fill sealed in jack o diamonds china decanter soiled ocb|757",
+"low": 100,
+"high": 250,
+"familiarity": 1,
+"basis": "1969 dusty in china decanter"
+},
+"NV|ezra brooks kentucky straight bourbon whiskey 12 years old frankfort ky 45 1969 bottling appears to have good fill sealed in king of clubs china decanter soiled ocb|757": {
+"key": "NV|ezra brooks kentucky straight bourbon whiskey 12 years old frankfort ky 45 1969 bottling appears to have good fill sealed in king of clubs china decanter soiled ocb|757",
+"low": 100,
+"high": 250,
+"familiarity": 1,
+"basis": "1969 dusty in china decanter"
+},
+"NV|ezra brooks kentucky straight bourbon whiskey 12 years old frankfort ky 45 1969 bottling appears to have good fill sealed in queen of hearts china decanter soiled ocb|757": {
+"key": "NV|ezra brooks kentucky straight bourbon whiskey 12 years old frankfort ky 45 1969 bottling appears to have good fill sealed in queen of hearts china decanter soiled ocb|757",
+"low": 100,
+"high": 250,
+"familiarity": 1,
+"basis": "1969 dusty in china decanter"
+},
+"NV|ezra brooks kentucky straight bourbon whiskey 12 years old frankfort ky 45 1971 bottling appears to have good fill sealed in the pirate china decanter includes original hanging tag and ocb|757": {
+"key": "NV|ezra brooks kentucky straight bourbon whiskey 12 years old frankfort ky 45 1971 bottling appears to have good fill sealed in the pirate china decanter includes original hanging tag and ocb|757",
+"low": 100,
+"high": 250,
+"familiarity": 1,
+"basis": "1971 dusty in china decanter"
+},
+"NV|ezra brooks kentucky straight bourbon whiskey 152 months old frankfort ky|757": {
+"key": "NV|ezra brooks kentucky straight bourbon whiskey 152 months old frankfort ky|757",
+"low": 150,
+"high": 350,
+"familiarity": 1,
+"basis": "odd-age dusty, undated"
+},
+"NV|ezra brooks kentucky straight bourbon whiskey 155 months old frankfort ky|757": {
+"key": "NV|ezra brooks kentucky straight bourbon whiskey 155 months old frankfort ky|757",
+"low": 150,
+"high": 350,
+"familiarity": 1,
+"basis": "odd-age dusty, undated"
+},
+"NV|ezra brooks kentucky straight bourbon whiskey 90 months old frankfort ky|757": {
+"key": "NV|ezra brooks kentucky straight bourbon whiskey 90 months old frankfort ky|757",
+"low": 80,
+"high": 200,
+"familiarity": 1,
+"basis": "dusty 7.5yr, undated"
+},
+"NV|ezra brooks kentucky straight bourbon whiskey 90 months old frankfort ky 45 1974 bottling 1 full bottle 1 partially full bottle|757": {
+"key": "NV|ezra brooks kentucky straight bourbon whiskey 90 months old frankfort ky 45 1974 bottling 1 full bottle 1 partially full bottle|757",
+"low": 60,
+"high": 160,
+"familiarity": 1,
+"basis": "1974 dusty, one bottle partial"
+},
+"NV|fleischmann s kentucky straight bourbon whiskey owensboro ky 43 1976 bottling full bottle|757": {
+"key": "NV|fleischmann s kentucky straight bourbon whiskey owensboro ky 43 1976 bottling full bottle|757",
+"low": 50,
+"high": 130,
+"familiarity": 1,
+"basis": "1970s budget-brand dusty"
+},
+"NV|george dickel tennessee sour mash whisky tullahoma tn 45 thought to be 1970s bottling full bottle|946": {
+"key": "NV|george dickel tennessee sour mash whisky tullahoma tn 45 thought to be 1970s bottling full bottle|946",
+"low": 100,
+"high": 250,
+"familiarity": 1,
+"basis": "1970s Dickel 90 proof quart dusty"
+},
+"NV|grand old parr very rare deluxe blended scotch whisky 12 years old scotland|757": {
+"key": "NV|grand old parr very rare deluxe blended scotch whisky 12 years old scotland|757",
+"low": 80,
+"high": 180,
+"familiarity": 1,
+"basis": "pre-1980 dusty blended scotch"
+},
+"NV|green chartreuse distillee par les peres chartreux l garnier france|750": {
+"key": "NV|green chartreuse distillee par les peres chartreux l garnier france|750",
+"low": 400,
+"high": 1500,
+"familiarity": 1,
+"basis": "vintage Chartreuse, era unclear"
+},
+"NV|green chartreuse liqueur fabriquee par les peres charteux voiron france 55 1960s bottling into neck sealed 1 pint 7 6 fl oz|750": {
+"key": "NV|green chartreuse liqueur fabriquee par les peres charteux voiron france 55 1960s bottling into neck sealed 1 pint 7 6 fl oz|750",
+"low": 700,
+"high": 1800,
+"familiarity": 1,
+"basis": "1960s Voiron Chartreuse, collectible"
+},
+"NV|heaven hill kentucky straight bourbon whiskey 120 months old heaven hill distilleries inc bardstown ky 43 1969 bottling appears to have good fill 62 77 oz broken off stopper at top section of cork but sealed never opened sealed my old kentucky home ceramic decanter includes original hanging tag and ocb|757": {
+"key": "NV|heaven hill kentucky straight bourbon whiskey 120 months old heaven hill distilleries inc bardstown ky 43 1969 bottling appears to have good fill 62 77 oz broken off stopper at top section of cork but sealed never opened sealed my old kentucky home ceramic decanter includes original hanging tag and ocb|757",
+"low": 150,
+"high": 350,
+"familiarity": 1,
+"basis": "1969 10yr dusty, ceramic decanter"
+},
+"NV|hoffman kentucky straight bourbon whiskey 100 months old lawrenceburg ky|757": {
+"key": "NV|hoffman kentucky straight bourbon whiskey 100 months old lawrenceburg ky|757",
+"low": 100,
+"high": 350,
+"familiarity": 1,
+"basis": "defunct-distillery dusty, undated"
+},
+"NV|hoffman kentucky straight bourbon whiskey 8 years old hoffman distilling co lawrenceburg ky|757": {
+"key": "NV|hoffman kentucky straight bourbon whiskey 8 years old hoffman distilling co lawrenceburg ky|757",
+"low": 100,
+"high": 350,
+"familiarity": 1,
+"basis": "defunct-distillery dusty, undated"
+},
+"NV|hoffman original kentucky straight bourbon whiskey lawrenceburg ky|757": {
+"key": "NV|hoffman original kentucky straight bourbon whiskey lawrenceburg ky|757",
+"low": 80,
+"high": 250,
+"familiarity": 1,
+"basis": "defunct-distillery dusty, undated"
+},
+"NV|hoffman s kentucky straight bourbon whiskey 100 months old lawrenceburg ky|757": {
+"key": "NV|hoffman s kentucky straight bourbon whiskey 100 months old lawrenceburg ky|757",
+"low": 100,
+"high": 350,
+"familiarity": 1,
+"basis": "defunct-distillery dusty, undated"
+},
+"NV|i w harper kentucky straight bourbon whiskey bottled in bond i w harper distilling company louisville ky 50 made fall 1948|757": {
+"key": "NV|i w harper kentucky straight bourbon whiskey bottled in bond i w harper distilling company louisville ky 50 made fall 1948|757",
+"low": 400,
+"high": 1000,
+"familiarity": 1,
+"basis": "1950s BIB dusty, Bernheim era"
+},
+"NV|j a dougherty s sons pure rye whiskey bottled in bond 13 years old a overholt and co philadelphia pa 50 made spring 1916 bottled spring 1930 ls for medicinal purposes only printed on bottle|473": {
+"key": "NV|j a dougherty s sons pure rye whiskey bottled in bond 13 years old a overholt and co philadelphia pa 50 made spring 1916 bottled spring 1930 ls for medicinal purposes only printed on bottle|473",
+"low": 1500,
+"high": 4000,
+"familiarity": 1,
+"basis": "pre-pro rye medicinal pint"
+},
+"NV|j w dant blended whisky 16 years old 43 1969 bottling full bottle 57 09 oz sealed bobwhite 7 field birds ceramic decanter includes original hanging tag and ocb|757": {
+"key": "NV|j w dant blended whisky 16 years old 43 1969 bottling full bottle 57 09 oz sealed bobwhite 7 field birds ceramic decanter includes original hanging tag and ocb|757",
+"low": 60,
+"high": 160,
+"familiarity": 1,
+"basis": "1969 blended whisky in decanter"
+},
+"NV|j w dant kentucky straight bourbon whisky 8 years old 43 1969 bottling good fill 52 39 oz sealed the alamo great moments in history glass decanter includes original hanging tag and ocb|757": {
+"key": "NV|j w dant kentucky straight bourbon whisky 8 years old 43 1969 bottling good fill 52 39 oz sealed the alamo great moments in history glass decanter includes original hanging tag and ocb|757",
+"low": 60,
+"high": 160,
+"familiarity": 1,
+"basis": "1969 dusty in glass decanter"
+},
+"NV|jack daniel s 1913 gold medal tennessee whiskey lynchburg tn 45 limited 1998 release bottle no 027315 hs sealed includes original hanging tag|750": {
+"key": "NV|jack daniel s 1913 gold medal tennessee whiskey lynchburg tn 45 limited 1998 release bottle no 027315 hs sealed includes original hanging tag|750",
+"low": 150,
+"high": 300,
+"familiarity": 2,
+"basis": "Gold Medal series, secondary market"
+},
+"NV|jack daniel s 1914 gold medal tennessee whiskey lynchburg tn 45 limited 2001 release bottle no 104779 high shoulder sealed includes original hanging tag|750": {
+"key": "NV|jack daniel s 1914 gold medal tennessee whiskey lynchburg tn 45 limited 2001 release bottle no 104779 high shoulder sealed includes original hanging tag|750",
+"low": 120,
+"high": 250,
+"familiarity": 2,
+"basis": "Gold Medal series, secondary market"
+},
+"NV|jim beam bicentennial kentucky straight bourbon whiskey 100 months old 40 1975 bottling full bottle|757": {
+"key": "NV|jim beam bicentennial kentucky straight bourbon whiskey 100 months old 40 1975 bottling full bottle|757",
+"low": 50,
+"high": 130,
+"familiarity": 1,
+"basis": "1970s Beam 80 proof dusty"
+},
+"NV|jim beam bicentennial kentucky straight bourbon whiskey 100 months old 40 1976 bottling full bottle|757": {
+"key": "NV|jim beam bicentennial kentucky straight bourbon whiskey 100 months old 40 1976 bottling full bottle|757",
+"low": 50,
+"high": 130,
+"familiarity": 1,
+"basis": "1970s Beam 80 proof dusty"
+},
+"NV|jim beam bicentennial kentucky straight bourbon whiskey 100 months old 40 1976 bottling full bottles|757": {
+"key": "NV|jim beam bicentennial kentucky straight bourbon whiskey 100 months old 40 1976 bottling full bottles|757",
+"low": 50,
+"high": 130,
+"familiarity": 1,
+"basis": "1970s Beam 80 proof dusty"
+},
+"NV|jim beam kentucky straight bourbon whiskey 100 months old 40 1976 bottling approximately 1 2 full|757": {
+"key": "NV|jim beam kentucky straight bourbon whiskey 100 months old 40 1976 bottling approximately 1 2 full|757",
+"low": 25,
+"high": 60,
+"familiarity": 1,
+"basis": "1970s Beam dusty, half full"
+},
+"NV|jim beam kentucky straight bourbon whiskey 100 months old 40 1976 bottling full bottle|757": {
+"key": "NV|jim beam kentucky straight bourbon whiskey 100 months old 40 1976 bottling full bottle|757",
+"low": 50,
+"high": 130,
+"familiarity": 1,
+"basis": "1970s Beam 80 proof dusty"
+},
+"NV|johnnie walker black label scotch whisky 12 years old kilmarnock scotland 43 4 1972 bottling 2 3 full|757": {
+"key": "NV|johnnie walker black label scotch whisky 12 years old kilmarnock scotland 43 4 1972 bottling 2 3 full|757",
+"low": 80,
+"high": 180,
+"familiarity": 1,
+"basis": "1970s JW Black dusty, 2/3 full"
+},
+"NV|kentucky tavern kentucky straight bourbon whiskey 8 years old glenmore distilleries co louisville owensboro ky 40 1969 bottling full bottle 60 18 oz personally selected for south carolina tricentennial 1670 1970|946": {
+"key": "NV|kentucky tavern kentucky straight bourbon whiskey 8 years old glenmore distilleries co louisville owensboro ky 40 1969 bottling full bottle 60 18 oz personally selected for south carolina tricentennial 1670 1970|946",
+"low": 100,
+"high": 250,
+"familiarity": 1,
+"basis": "1969 Glenmore quart dusty"
+},
+"NV|l encantada l esprit armagnac domaine del cassou 1993 bas armaganc cask strength aged 27 years in oak cask france 48 5 distilled 1993 bottle no 036 of 150|750": {
+"key": "NV|l encantada l esprit armagnac domaine del cassou 1993 bas armaganc cask strength aged 27 years in oak cask france 48 5 distilled 1993 bottle no 036 of 150|750",
+"low": 180,
+"high": 350,
+"familiarity": 2,
+"basis": "indie single-cask armagnac, 27yr"
+},
+"NV|l encantada l esprit armagnac domaine le freche 1987 bas armaganc cask strength aged 32 years in oak cask france 42 7 distilled 1987 bottle no 039 of 220|750": {
+"key": "NV|l encantada l esprit armagnac domaine le freche 1987 bas armaganc cask strength aged 32 years in oak cask france 42 7 distilled 1987 bottle no 039 of 220|750",
+"low": 220,
+"high": 450,
+"familiarity": 2,
+"basis": "indie single-cask armagnac, 32yr"
+},
+"NV|l encantada l esprit armagnac domaine saurine 2009 bas armaganc cask strength aged 13 years in oak cask france 56 5 distilled 2009 bottle nos 176 and 177 204 2ts 2 sealed 2wxc 2ocb|750": {
+"key": "NV|l encantada l esprit armagnac domaine saurine 2009 bas armaganc cask strength aged 13 years in oak cask france 56 5 distilled 2009 bottle nos 176 and 177 204 2ts 2 sealed 2wxc 2ocb|750",
+"low": 100,
+"high": 180,
+"familiarity": 2,
+"basis": "indie single-cask armagnac, 13yr"
+},
+"NV|l de salignac and co 50 years old napoleon cognac|757": {
+"key": "NV|l de salignac and co 50 years old napoleon cognac|757",
+"low": 100,
+"high": 400,
+"familiarity": 0,
+"basis": "obscure old cognac, pure guess"
+},
+"NV|la grande passion liqueur marnier lapostolle|750": {
+"key": "NV|la grande passion liqueur marnier lapostolle|750",
+"low": 30,
+"high": 90,
+"familiarity": 1,
+"basis": "discontinued liqueur dusty"
+},
+"NV|long john special reserve scotch whisky long john distilleries ltd glasgow|700": {
+"key": "NV|long john special reserve scotch whisky long john distilleries ltd glasgow|700",
+"low": 20,
+"high": 60,
+"familiarity": 1,
+"basis": "cheap blend dusty"
+},
+"2000|marc de bourgogne brandy domaine de la romanee conti|750": {
+"key": "2000|marc de bourgogne brandy domaine de la romanee conti|750",
+"low": 700,
+"high": 1300,
+"familiarity": 2,
+"basis": "DRC marc, scarce"
+},
+"NV|old cabin still kentucky straight bourbon whiskey 6 years old stitzel weller distillery louisville ky 45 1969 bottling full bottle 49 60 oz|757": {
+"key": "NV|old cabin still kentucky straight bourbon whiskey 6 years old stitzel weller distillery louisville ky 45 1969 bottling full bottle 49 60 oz|757",
+"low": 450,
+"high": 1000,
+"familiarity": 1,
+"basis": "1969 Stitzel-Weller dusty"
+},
+"NV|old crow kentucky straight bourbon whiskey 7 years old w a gaines div of the old crow distillery co frankfort ky 43 thought to be 1970s bottling full bottle 59 09 oz broken off stopper at top section of cork but sealed never opened sealed ceramic decanter includes original hanging tag 3 plastic crow figurines and ocb|757": {
+"key": "NV|old crow kentucky straight bourbon whiskey 7 years old w a gaines div of the old crow distillery co frankfort ky 43 thought to be 1970s bottling full bottle 59 09 oz broken off stopper at top section of cork but sealed never opened sealed ceramic decanter includes original hanging tag 3 plastic crow figurines and ocb|757",
+"low": 80,
+"high": 220,
+"familiarity": 1,
+"basis": "1970s National Distillers dusty decanter"
+},
+"NV|old crow kentucky straight bourbon whiskey bottled in bond the old crow distillery company frankfort kentucky 50 made fall 1950 bottled fall 1954 approximately 4 5 full|757": {
+"key": "NV|old crow kentucky straight bourbon whiskey bottled in bond the old crow distillery company frankfort kentucky 50 made fall 1950 bottled fall 1954 approximately 4 5 full|757",
+"low": 350,
+"high": 800,
+"familiarity": 1,
+"basis": "1950s BIB dusty, 4/5 full"
+},
+"NV|old fitzgerald bottled in bond kentucky straight bourbon whiskey old fitzgerald distillery inc louisville ky 50 made fall 1967|757": {
+"key": "NV|old fitzgerald bottled in bond kentucky straight bourbon whiskey old fitzgerald distillery inc louisville ky 50 made fall 1967|757",
+"low": 600,
+"high": 1200,
+"familiarity": 2,
+"basis": "Stitzel-Weller era BIB dusty"
+},
+"NV|old fitzgerald bottled in bond kentucky straight bourbon whiskey stitzel weller distillery louisville ky 50 made spring 1963|757": {
+"key": "NV|old fitzgerald bottled in bond kentucky straight bourbon whiskey stitzel weller distillery louisville ky 50 made spring 1963|757",
+"low": 700,
+"high": 1400,
+"familiarity": 2,
+"basis": "Stitzel-Weller BIB dusty"
+},
+"NV|old fitzgerald bottled in bond kentucky straight bourbon whiskey stitzel weller distillery louisville ky 50 made spring 1965|757": {
+"key": "NV|old fitzgerald bottled in bond kentucky straight bourbon whiskey stitzel weller distillery louisville ky 50 made spring 1965|757",
+"low": 650,
+"high": 1300,
+"familiarity": 2,
+"basis": "Stitzel-Weller BIB dusty"
+},
+"NV|old fitzgerald bottled in bond kentucky straight bourbon whiskey stitzel weller distillery louisville ky 50 made spring 1965 bottled spring 1971 good fill 51 62 oz sealed irish patriots decanter includes original hanging tag|757": {
+"key": "NV|old fitzgerald bottled in bond kentucky straight bourbon whiskey stitzel weller distillery louisville ky 50 made spring 1965 bottled spring 1971 good fill 51 62 oz sealed irish patriots decanter includes original hanging tag|757",
+"low": 500,
+"high": 1000,
+"familiarity": 2,
+"basis": "Stitzel-Weller BIB in decanter"
+},
+"NV|old fitzgerald prime kentucky straight bourbon whiskey 7 years old old fitzgerald distillery louisville ky 43 4 1971 bottling 49 25 oz|757": {
+"key": "NV|old fitzgerald prime kentucky straight bourbon whiskey 7 years old old fitzgerald distillery louisville ky 43 4 1971 bottling 49 25 oz|757",
+"low": 300,
+"high": 600,
+"familiarity": 2,
+"basis": "1971 Stitzel-Weller Prime dusty"
+},
+"NV|old fitzgerald prime kentucky straight bourbon whiskey 7 years old old fitzgerald distillery louisville ky 43 4 1971 bottling 51 38 oz|757": {
+"key": "NV|old fitzgerald prime kentucky straight bourbon whiskey 7 years old old fitzgerald distillery louisville ky 43 4 1971 bottling 51 38 oz|757",
+"low": 300,
+"high": 600,
+"familiarity": 2,
+"basis": "1971 Stitzel-Weller Prime dusty"
+},
+"NV|old fitzgerald prime kentucky straight bourbon whiskey 7 years old stitzel weller distillery louisville ky|757": {
+"key": "NV|old fitzgerald prime kentucky straight bourbon whiskey 7 years old stitzel weller distillery louisville ky|757",
+"low": 300,
+"high": 600,
+"familiarity": 2,
+"basis": "Stitzel-Weller Prime dusty, undated"
+},
+"NV|old forester kentucky straight bourbon whiskey birthday bourbon 12 years old brown forman distillers ltd louisville ky 50 limited edition barrelled 2003|750": {
+"key": "NV|old forester kentucky straight bourbon whiskey birthday bourbon 12 years old brown forman distillers ltd louisville ky 50 limited edition barrelled 2003|750",
+"low": 350,
+"high": 650,
+"familiarity": 2,
+"basis": "2015 Birthday Bourbon, secondary market"
+},
+"NV|old grand dad kentucky straight bourbon whiskey the old grand dad distillery company frankfort ky|757": {
+"key": "NV|old grand dad kentucky straight bourbon whiskey the old grand dad distillery company frankfort ky|757",
+"low": 100,
+"high": 250,
+"familiarity": 1,
+"basis": "National Distillers era dusty"
+},
+"NV|old grand dad kentucky straight bourbon whiskey bottled in bond the old grand dad distillery company frankfort ky|750": {
+"key": "NV|old grand dad kentucky straight bourbon whiskey bottled in bond the old grand dad distillery company frankfort ky|750",
+"low": 150,
+"high": 300,
+"familiarity": 1,
+"basis": "1980s National Distillers BIB dusty"
+},
+"NV|old grand dad kentucky straight bourbon whiskey frankfort and louisville ky 43 1964 bottling hs sealed includes original wooden stand rocker and pour spout|3785": {
+"key": "NV|old grand dad kentucky straight bourbon whiskey frankfort and louisville ky 43 1964 bottling hs sealed includes original wooden stand rocker and pour spout|3785",
+"low": 1200,
+"high": 3000,
+"familiarity": 1,
+"basis": "1964 gallon dusty with cradle"
+},
+"NV|old suntory japanese whisky suntory ltd|750": {
+"key": "NV|old suntory japanese whisky suntory ltd|750",
+"low": 60,
+"high": 150,
+"familiarity": 1,
+"basis": "Suntory Old blend, older export"
+},
+"NV|old weller original 107 barrel proof 7 years old kentucky straight bourbon whiskey w l weller and sons louisville ky 53 5 thought to be early 1980s bottling into neck c 9411 personalized bottle for rgm|750": {
+"key": "NV|old weller original 107 barrel proof 7 years old kentucky straight bourbon whiskey w l weller and sons louisville ky 53 5 thought to be early 1980s bottling into neck c 9411 personalized bottle for rgm|750",
+"low": 700,
+"high": 1500,
+"familiarity": 2,
+"basis": "early-80s Stitzel-Weller juice, sought after"
+},
+"NV|rare antique 10 year old kentucky straight bourbon whiskey frankfort distilling co louisville ky|757": {
+"key": "NV|rare antique 10 year old kentucky straight bourbon whiskey frankfort distilling co louisville ky|757",
+"low": 150,
+"high": 400,
+"familiarity": 1,
+"basis": "old Frankfort Distilling dusty, undated"
+},
+"NV|rebel yell kentucky straight bourbon whiskey 6 years old stitzel weller distillery louisville ky|757": {
+"key": "NV|rebel yell kentucky straight bourbon whiskey 6 years old stitzel weller distillery louisville ky|757",
+"low": 250,
+"high": 550,
+"familiarity": 1,
+"basis": "Stitzel-Weller wheater dusty"
+},
+"NV|remy martin louis xiii rarest reserve cognac|757": {
+"key": "NV|remy martin louis xiii rarest reserve cognac|757",
+"low": 3500,
+"high": 5500,
+"familiarity": 2,
+"basis": "older Louis XIII decanter"
+},
+"NV|ron bacardi superior rum santiago cuba|757": {
+"key": "NV|ron bacardi superior rum santiago cuba|757",
+"low": 400,
+"high": 1200,
+"familiarity": 1,
+"basis": "pre-1960 Cuban Bacardi, collectible"
+},
+"NV|the president s choice distinguished gentleman kentucky straight bourbon whisky brown forman distillers corp louisville ky 45 15 1968 bottling htms for barrel a231005 through barrel a231029|757": {
+"key": "NV|the president s choice distinguished gentleman kentucky straight bourbon whisky brown forman distillers corp louisville ky 45 15 1968 bottling htms for barrel a231005 through barrel a231029|757",
+"low": 100,
+"high": 300,
+"familiarity": 0,
+"basis": "obscure 1968 Brown-Forman private label"
+},
+"NV|van winkle special reserve kentucky straight bourbon whiskey 12 years old lot b old rip van winkle distillery frankfort ky|750": {
+"key": "NV|van winkle special reserve kentucky straight bourbon whiskey 12 years old lot b old rip van winkle distillery frankfort ky|750",
+"low": 500,
+"high": 900,
+"familiarity": 2,
+"basis": "Lot B, secondary market"
+},
+"NV|very old fitzgerald kentucky straight bourbon whiskey 8 years old bottled in bond stitzel weller distillery louisville ky 50 made fall 1953 bottled fall 1961 hs snl sealed includes original hanging tag and ocb|237": {
+"key": "NV|very old fitzgerald kentucky straight bourbon whiskey 8 years old bottled in bond stitzel weller distillery louisville ky 50 made fall 1953 bottled fall 1961 hs snl sealed includes original hanging tag and ocb|237",
+"low": 300,
+"high": 700,
+"familiarity": 1,
+"basis": "1950s VOF BIB half pint"
+},
+"NV|virginia gentleman straight bourbon whiskey a smith bowman distillery fredericksburg va 45 discontinued early 2000s bottling 2 into neck 2 sealed 2 cracked wax capsules includes 1 original hanging tag and ocb|750": {
+"key": "NV|virginia gentleman straight bourbon whiskey a smith bowman distillery fredericksburg va 45 discontinued early 2000s bottling 2 into neck 2 sealed 2 cracked wax capsules includes 1 original hanging tag and ocb|750",
+"low": 40,
+"high": 100,
+"familiarity": 1,
+"basis": "discontinued 90 proof, minor dusty"
+},
+"NV|whyte and mackays the duffer blended scotch whisky new york ny|757": {
+"key": "NV|whyte and mackays the duffer blended scotch whisky new york ny|757",
+"low": 30,
+"high": 90,
+"familiarity": 0,
+"basis": "novelty decanter blend, guess"
+},
+"NV|wild turkey 12 year austin nichols limited edition kentucky straight bourbon whiskey gold foil|750": {
+"key": "NV|wild turkey 12 year austin nichols limited edition kentucky straight bourbon whiskey gold foil|750",
+"low": 300,
+"high": 600,
+"familiarity": 2,
+"basis": "1990s WT 12 101 gold foil"
+},
+"NV|wild turkey kentucky straight bourbon whiskey 8 year old wild turkey distilling co lawrenceburg ky 50 5 first issue limited edition 1975 bottling full bottle|757": {
+"key": "NV|wild turkey kentucky straight bourbon whiskey 8 year old wild turkey distilling co lawrenceburg ky 50 5 first issue limited edition 1975 bottling full bottle|757",
+"low": 400,
+"high": 800,
+"familiarity": 1,
+"basis": "1975 WT 101 dusty"
+},
+"NV|wild turkey kentucky straight bourbon whiskey 8 years old austin nichols and co inc new york ny 50 5 1971 bottling appears to have good fill 59 47oz sealed in first edition wild turkey ceramic decanter includes original hanging tag and ocb|757": {
+"key": "NV|wild turkey kentucky straight bourbon whiskey 8 years old austin nichols and co inc new york ny 50 5 1971 bottling appears to have good fill 59 47oz sealed in first edition wild turkey ceramic decanter includes original hanging tag and ocb|757",
+"low": 400,
+"high": 900,
+"familiarity": 1,
+"basis": "1971 WT 101 first decanter"
+},
+"NV|wild turkey kentucky straight bourbon whiskey 8 years old austin nichols distilling co lawrenceburg ky|757": {
+"key": "NV|wild turkey kentucky straight bourbon whiskey 8 years old austin nichols distilling co lawrenceburg ky|757",
+"low": 300,
+"high": 600,
+"familiarity": 1,
+"basis": "1970s-80s WT 101 8yr dusty"
+},
+"NV|wild turkey kentucky straight bourbon whiskey 8 years old austin nichols distilling company lawrenceburg ky|1000": {
+"key": "NV|wild turkey kentucky straight bourbon whiskey 8 years old austin nichols distilling company lawrenceburg ky|1000",
+"low": 200,
+"high": 450,
+"familiarity": 1,
+"basis": "1980s-90s WT 101 8yr liter"
+},
+"2005|aloxe corton premier cru domaine gaston and pierre ravaut|750": {
+"key": "2005|aloxe corton premier cru domaine gaston and pierre ravaut|750",
+"low": 40,
+"high": 75,
+"familiarity": 1,
+"basis": "small-domaine 1er cru, good vintage"
+},
+"2004|altamura cabernet sauvignon napa valley|750": {
+"key": "2004|altamura cabernet sauvignon napa valley|750",
+"low": 100,
+"high": 160,
+"familiarity": 2,
+"basis": "Napa boutique cab, library"
+},
+"2005|altamura cabernet sauvignon napa valley|750": {
+"key": "2005|altamura cabernet sauvignon napa valley|750",
+"low": 100,
+"high": 170,
+"familiarity": 2,
+"basis": "Napa boutique cab, library"
+},
+"1977|amarone della valpolicella classico tommasi|750": {
+"key": "1977|amarone della valpolicella classico tommasi|750",
+"low": 90,
+"high": 200,
+"familiarity": 1,
+"basis": "old Amarone, mid producer"
+},
+"1990|barbaresco vigneto brich ronchi rocca albino|750": {
+"key": "1990|barbaresco vigneto brich ronchi rocca albino|750",
+"low": 120,
+"high": 220,
+"familiarity": 2,
+"basis": "top-vintage cru Barbaresco, mature"
+},
+"1985|barolo riserva vigna big podere rocche dei manzoni|750": {
+"key": "1985|barolo riserva vigna big podere rocche dei manzoni|750",
+"low": 150,
+"high": 300,
+"familiarity": 1,
+"basis": "mature cru Barolo riserva"
+},
+"1989|beaune clos des mouches rouge joseph drouhin|750": {
+"key": "1989|beaune clos des mouches rouge joseph drouhin|750",
+"low": 150,
+"high": 280,
+"familiarity": 2,
+"basis": "flagship Beaune 1er, mature"
+},
+"1987|beringer private reserve cabernet sauvignon napa valley|750": {
+"key": "1987|beringer private reserve cabernet sauvignon napa valley|750",
+"low": 100,
+"high": 180,
+"familiarity": 2,
+"basis": "classic Napa reserve, mature"
+},
+"1987|carruades de lafite rothschild pauillac|750": {
+"key": "1987|carruades de lafite rothschild pauillac|750",
+"low": 200,
+"high": 350,
+"familiarity": 2,
+"basis": "Lafite second wine, weak vintage"
+},
+"1990|chablis premier cru montmains domaine jean collet and fils|750": {
+"key": "1990|chablis premier cru montmains domaine jean collet and fils|750",
+"low": 60,
+"high": 130,
+"familiarity": 1,
+"basis": "old Chablis 1er, minor producer"
+},
+"1998|chambertin clos de beze domaine pierre damoy|750": {
+"key": "1998|chambertin clos de beze domaine pierre damoy|750",
+"low": 300,
+"high": 500,
+"familiarity": 2,
+"basis": "grand cru, solid producer"
+},
+"1989|chambertin clos de beze grand cru louis jadot|750": {
+"key": "1989|chambertin clos de beze grand cru louis jadot|750",
+"low": 400,
+"high": 700,
+"familiarity": 2,
+"basis": "mature top grand cru negociant"
+},
+"2002|chambertin grand cru jean and jean louis trapet|750": {
+"key": "2002|chambertin grand cru jean and jean louis trapet|750",
+"low": 400,
+"high": 700,
+"familiarity": 2,
+"basis": "top grower grand cru, great vintage"
+},
+"1990|chambertin grand cru joseph drouhin|750": {
+"key": "1990|chambertin grand cru joseph drouhin|750",
+"low": 500,
+"high": 900,
+"familiarity": 2,
+"basis": "great-vintage grand cru, mature"
+},
+"2002|chambolle musigny premier cru les amoureuses vincent girardin|750": {
+"key": "2002|chambolle musigny premier cru les amoureuses vincent girardin|750",
+"low": 300,
+"high": 550,
+"familiarity": 1,
+"basis": "famous 1er cru, negociant"
+},
+"2002|chapelle chambertin grand cru camille giroud|750": {
+"key": "2002|chapelle chambertin grand cru camille giroud|750",
+"low": 200,
+"high": 350,
+"familiarity": 1,
+"basis": "grand cru negociant, good vintage"
+},
+"2003|charmes chambertin grand cru geantet pansiot|750": {
+"key": "2003|charmes chambertin grand cru geantet pansiot|750",
+"low": 150,
+"high": 260,
+"familiarity": 2,
+"basis": "grand cru, hot vintage"
+},
+"1989|charmes chambertin grand cru vieilles vignes j truchot martin|750": {
+"key": "1989|charmes chambertin grand cru vieilles vignes j truchot martin|750",
+"low": 250,
+"high": 500,
+"familiarity": 1,
+"basis": "defunct cult grower, mature"
+},
+"2006|chassagne montrachet cailleret louis latour|750": {
+"key": "2006|chassagne montrachet cailleret louis latour|750",
+"low": 60,
+"high": 110,
+"familiarity": 1,
+"basis": "negociant Chassagne 1er"
+},
+"1989|chassagne montrachet les caillerets louis jadot|750": {
+"key": "1989|chassagne montrachet les caillerets louis jadot|750",
+"low": 100,
+"high": 200,
+"familiarity": 1,
+"basis": "mature Chassagne 1er negociant"
+},
+"1994|chassagne montrachet les encegnieres marc colin|750": {
+"key": "1994|chassagne montrachet les encegnieres marc colin|750",
+"low": 40,
+"high": 90,
+"familiarity": 1,
+"basis": "village lieu-dit, old"
+},
+"1987|chassagne montrachet marc colin|750": {
+"key": "1987|chassagne montrachet marc colin|750",
+"low": 40,
+"high": 90,
+"familiarity": 1,
+"basis": "village wine, weak vintage, old"
+},
+"1990|chassagne montrachet marquis de laguiche joseph drouhin|750": {
+"key": "1990|chassagne montrachet marquis de laguiche joseph drouhin|750",
+"low": 150,
+"high": 300,
+"familiarity": 2,
+"basis": "Drouhin Laguiche 1er, mature"
+},
+"1988|chassagne montrachet premier cru les vergers michel colin deleger|750": {
+"key": "1988|chassagne montrachet premier cru les vergers michel colin deleger|750",
+"low": 80,
+"high": 180,
+"familiarity": 1,
+"basis": "old Chassagne 1er, good grower"
+},
+"1982|chateau ausone st emilion|750": {
+"key": "1982|chateau ausone st emilion|750",
+"low": 800,
+"high": 1300,
+"familiarity": 2,
+"basis": "first-tier St Emilion, legendary vintage"
+},
+"1989|chateau bouscaut pessac leognan|750": {
+"key": "1989|chateau bouscaut pessac leognan|750",
+"low": 50,
+"high": 100,
+"familiarity": 2,
+"basis": "minor Graves cru classe, mature"
+},
+"1961|chateau calon segur st estephe|750": {
+"key": "1961|chateau calon segur st estephe|750",
+"low": 500,
+"high": 900,
+"familiarity": 2,
+"basis": "3rd growth, legendary old vintage"
+},
+"1982|chateau calon segur st estephe|750": {
+"key": "1982|chateau calon segur st estephe|750",
+"low": 200,
+"high": 320,
+"familiarity": 2,
+"basis": "3rd growth, great vintage"
+},
+"1982|chateau certan de may pomerol|750": {
+"key": "1982|chateau certan de may pomerol|750",
+"low": 300,
+"high": 550,
+"familiarity": 2,
+"basis": "top Pomerol, acclaimed vintage"
+},
+"1998|chateau certan de may pomerol|750": {
+"key": "1998|chateau certan de may pomerol|750",
+"low": 120,
+"high": 200,
+"familiarity": 2,
+"basis": "Pomerol, strong right-bank vintage"
+},
+"1982|chateau cheval blanc st emilion|750": {
+"key": "1982|chateau cheval blanc st emilion|750",
+"low": 1300,
+"high": 2000,
+"familiarity": 3,
+"basis": "first-tier, legendary vintage"
+},
+"2001|chateau clement pichon haut medoc|750": {
+"key": "2001|chateau clement pichon haut medoc|750",
+"low": 25,
+"high": 45,
+"familiarity": 1,
+"basis": "cru bourgeois, minor"
+},
+"1982|chateau cos d estournel st estephe|750": {
+"key": "1982|chateau cos d estournel st estephe|750",
+"low": 300,
+"high": 450,
+"familiarity": 2,
+"basis": "super-second, great vintage"
+},
+"1970|chateau d yquem sauternes|750": {
+"key": "1970|chateau d yquem sauternes|750",
+"low": 450,
+"high": 750,
+"familiarity": 2,
+"basis": "Yquem, decent old vintage"
+},
+"1975|chateau d yquem sauternes|750": {
+"key": "1975|chateau d yquem sauternes|750",
+"low": 500,
+"high": 850,
+"familiarity": 2,
+"basis": "Yquem, strong old vintage"
+},
+"1989|chateau de fieuzal pessac leognan|750": {
+"key": "1989|chateau de fieuzal pessac leognan|750",
+"low": 70,
+"high": 120,
+"familiarity": 2,
+"basis": "Graves classed, good vintage"
+},
+"1990|chateau de pez st estephe|750": {
+"key": "1990|chateau de pez st estephe|750",
+"low": 60,
+"high": 110,
+"familiarity": 2,
+"basis": "cru bourgeois, great vintage"
+},
+"1985|chateau ducru beaucaillou st julien|750": {
+"key": "1985|chateau ducru beaucaillou st julien|750",
+"low": 200,
+"high": 320,
+"familiarity": 2,
+"basis": "super-second, good mature vintage"
+},
+"1993|chateau duhart milon pauillac|750": {
+"key": "1993|chateau duhart milon pauillac|750",
+"low": 60,
+"high": 110,
+"familiarity": 2,
+"basis": "4th growth, weak vintage"
+},
+"1993|chateau gazin pomerol|750": {
+"key": "1993|chateau gazin pomerol|750",
+"low": 60,
+"high": 110,
+"familiarity": 2,
+"basis": "Pomerol, weak vintage"
+},
+"1967|chateau gilette sauternes|750": {
+"key": "1967|chateau gilette sauternes|750",
+"low": 300,
+"high": 550,
+"familiarity": 2,
+"basis": "late-release Sauternes, old"
+},
+"1989|chateau gloria st julien|750": {
+"key": "1989|chateau gloria st julien|750",
+"low": 70,
+"high": 120,
+"familiarity": 2,
+"basis": "cru bourgeois, great vintage"
+},
+"2006|chateau gloria st julien|750": {
+"key": "2006|chateau gloria st julien|750",
+"low": 45,
+"high": 70,
+"familiarity": 2,
+"basis": "cru bourgeois, average vintage"
+},
+"1986|chateau gombaude guillot pomerol|750": {
+"key": "1986|chateau gombaude guillot pomerol|750",
+"low": 60,
+"high": 120,
+"familiarity": 1,
+"basis": "minor Pomerol, mature"
+},
+"1982|chateau grand puy lacoste pauillac|750": {
+"key": "1982|chateau grand puy lacoste pauillac|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "5th growth over-performer, great vintage"
+},
+"1982|chateau gruaud larose st julien|750": {
+"key": "1982|chateau gruaud larose st julien|750",
+"low": 200,
+"high": 320,
+"familiarity": 2,
+"basis": "2nd growth, great vintage"
+},
+"1987|chateau gruaud larose st julien|750": {
+"key": "1987|chateau gruaud larose st julien|750",
+"low": 60,
+"high": 100,
+"familiarity": 2,
+"basis": "2nd growth, weak vintage"
+},
+"1982|chateau haut brion graves|750": {
+"key": "1982|chateau haut brion graves|750",
+"low": 900,
+"high": 1400,
+"familiarity": 2,
+"basis": "first growth, great vintage"
+},
+"1989|chateau haut brion pessac leognan|750": {
+"key": "1989|chateau haut brion pessac leognan|750",
+"low": 1500,
+"high": 2300,
+"familiarity": 2,
+"basis": "first growth, legendary vintage"
+},
+"1982|chateau l evangile pomerol|750": {
+"key": "1982|chateau l evangile pomerol|750",
+"low": 350,
+"high": 600,
+"familiarity": 2,
+"basis": "top Pomerol, great vintage, mature"
+},
+"1985|chateau la croix pomerol|750": {
+"key": "1985|chateau la croix pomerol|750",
+"low": 50,
+"high": 120,
+"familiarity": 1,
+"basis": "minor Pomerol, old, little premium"
+},
+"1989|chateau la fleur de gay pomerol|750": {
+"key": "1989|chateau la fleur de gay pomerol|750",
+"low": 120,
+"high": 220,
+"familiarity": 2,
+"basis": "highly rated Pomerol, strong vintage"
+},
+"1996|chateau la grave a pomerol pomerol|750": {
+"key": "1996|chateau la grave a pomerol pomerol|750",
+"low": 50,
+"high": 90,
+"familiarity": 1,
+"basis": "Moueix mid-tier Pomerol, average vintage"
+},
+"1989|chateau la louviere pessac leognan|750": {
+"key": "1989|chateau la louviere pessac leognan|750",
+"low": 60,
+"high": 110,
+"familiarity": 2,
+"basis": "unclassified Graves red, good vintage"
+},
+"1984|chateau lafite rothschild pauillac|750": {
+"key": "1984|chateau lafite rothschild pauillac|750",
+"low": 300,
+"high": 500,
+"familiarity": 2,
+"basis": "first growth, weak vintage"
+},
+"1989|chateau lafite rothschild pauillac|750": {
+"key": "1989|chateau lafite rothschild pauillac|750",
+"low": 750,
+"high": 1100,
+"familiarity": 2,
+"basis": "first growth, strong vintage"
+},
+"1991|chateau lafleur pensees pomerol|750": {
+"key": "1991|chateau lafleur pensees pomerol|750",
+"low": 100,
+"high": 200,
+"familiarity": 1,
+"basis": "second wine of Lafleur, weak vintage"
+},
+"1970|chateau latour pauillac|750": {
+"key": "1970|chateau latour pauillac|750",
+"low": 600,
+"high": 950,
+"familiarity": 2,
+"basis": "first growth, good old vintage"
+},
+"1987|chateau latour pauillac|750": {
+"key": "1987|chateau latour pauillac|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "first growth, weak vintage"
+},
+"1982|chateau leoville barton st julien|750": {
+"key": "1982|chateau leoville barton st julien|750",
+"low": 200,
+"high": 320,
+"familiarity": 2,
+"basis": "2nd growth, great vintage, mature"
+},
+"1985|chateau leoville barton st julien|750": {
+"key": "1985|chateau leoville barton st julien|750",
+"low": 120,
+"high": 190,
+"familiarity": 2,
+"basis": "2nd growth, good vintage"
+},
+"1989|chateau leoville barton st julien|750": {
+"key": "1989|chateau leoville barton st julien|750",
+"low": 120,
+"high": 190,
+"familiarity": 2,
+"basis": "2nd growth, good vintage"
+},
+"1982|chateau leoville las cases st julien|750": {
+"key": "1982|chateau leoville las cases st julien|750",
+"low": 450,
+"high": 700,
+"familiarity": 2,
+"basis": "super second, legendary vintage"
+},
+"1989|chateau leoville las cases st julien|750": {
+"key": "1989|chateau leoville las cases st julien|750",
+"low": 200,
+"high": 320,
+"familiarity": 2,
+"basis": "super second, good vintage"
+},
+"1961|chateau lynch bages pauillac|750": {
+"key": "1961|chateau lynch bages pauillac|750",
+"low": 500,
+"high": 900,
+"familiarity": 2,
+"basis": "5th growth, legendary old vintage"
+},
+"1986|chateau lynch bages pauillac|750": {
+"key": "1986|chateau lynch bages pauillac|750",
+"low": 150,
+"high": 250,
+"familiarity": 2,
+"basis": "5th growth, strong vintage"
+},
+"1989|chateau lynch bages pauillac|750": {
+"key": "1989|chateau lynch bages pauillac|750",
+"low": 200,
+"high": 350,
+"familiarity": 2,
+"basis": "5th growth, top-rated vintage"
+},
+"1982|chateau margaux margaux|750": {
+"key": "1982|chateau margaux margaux|750",
+"low": 1000,
+"high": 1500,
+"familiarity": 2,
+"basis": "first growth, great vintage"
+},
+"1987|chateau margaux margaux|750": {
+"key": "1987|chateau margaux margaux|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "first growth, weak vintage"
+},
+"1989|chateau margaux margaux|750": {
+"key": "1989|chateau margaux margaux|750",
+"low": 450,
+"high": 700,
+"familiarity": 2,
+"basis": "first growth, good vintage"
+},
+"1990|chateau montrose st estephe|750": {
+"key": "1990|chateau montrose st estephe|750",
+"low": 300,
+"high": 500,
+"familiarity": 2,
+"basis": "2nd growth, 100-pt vintage, variable"
+},
+"1989|chateau mouton rothschild pauillac|750": {
+"key": "1989|chateau mouton rothschild pauillac|750",
+"low": 450,
+"high": 700,
+"familiarity": 2,
+"basis": "first growth, good vintage"
+},
+"1989|chateau olivier pessac leognan|750": {
+"key": "1989|chateau olivier pessac leognan|750",
+"low": 50,
+"high": 90,
+"familiarity": 1,
+"basis": "classified Graves, modest reputation"
+},
+"1975|chateau pichon longueville lalande pauillac|750": {
+"key": "1975|chateau pichon longueville lalande pauillac|750",
+"low": 150,
+"high": 260,
+"familiarity": 2,
+"basis": "super second, firm old vintage"
+},
+"1982|chateau pichon longueville lalande pauillac|750": {
+"key": "1982|chateau pichon longueville lalande pauillac|750",
+"low": 450,
+"high": 700,
+"familiarity": 2,
+"basis": "super second, legendary vintage"
+},
+"1985|chateau pichon longueville lalande pauillac|750": {
+"key": "1985|chateau pichon longueville lalande pauillac|750",
+"low": 150,
+"high": 250,
+"familiarity": 2,
+"basis": "super second, good vintage"
+},
+"1986|chateau pichon longueville lalande pauillac|750": {
+"key": "1986|chateau pichon longueville lalande pauillac|750",
+"low": 200,
+"high": 320,
+"familiarity": 2,
+"basis": "super second, strong vintage"
+},
+"1990|chateau pichon longueville lalande pauillac|750": {
+"key": "1990|chateau pichon longueville lalande pauillac|750",
+"low": 150,
+"high": 250,
+"familiarity": 2,
+"basis": "super second, good vintage"
+},
+"1993|chateau pichon longueville lalande pauillac|750": {
+"key": "1993|chateau pichon longueville lalande pauillac|750",
+"low": 80,
+"high": 140,
+"familiarity": 2,
+"basis": "super second, weak vintage"
+},
+"1982|chateau pichon longueville lalande pauillac 1vts 1ts 2lbsl 1snc 1 bottle chipped|750": {
+"key": "1982|chateau pichon longueville lalande pauillac 1vts 1ts 2lbsl 1snc 1 bottle chipped|750",
+"low": 350,
+"high": 600,
+"familiarity": 2,
+"basis": "1982 PLL, fill/label/chip flaws discount"
+},
+"1997|chateau pichon longueville baron pauillac|750": {
+"key": "1997|chateau pichon longueville baron pauillac|750",
+"low": 80,
+"high": 130,
+"familiarity": 2,
+"basis": "2nd growth, light vintage"
+},
+"1998|chateau quinault l enclos st emilion|750": {
+"key": "1998|chateau quinault l enclos st emilion|750",
+"low": 40,
+"high": 75,
+"familiarity": 1,
+"basis": "minor St. Emilion, good RB vintage"
+},
+"1988|chateau raymond lafon sauternes|750": {
+"key": "1988|chateau raymond lafon sauternes|750",
+"low": 60,
+"high": 110,
+"familiarity": 1,
+"basis": "unclassified Sauternes, strong vintage"
+},
+"1998|chateau rouget pomerol|750": {
+"key": "1998|chateau rouget pomerol|750",
+"low": 50,
+"high": 90,
+"familiarity": 1,
+"basis": "lesser Pomerol, good vintage"
+},
+"1998|chateau smith haut lafitte blanc pessac leognan|750": {
+"key": "1998|chateau smith haut lafitte blanc pessac leognan|750",
+"low": 80,
+"high": 140,
+"familiarity": 1,
+"basis": "top Graves white, aging risk"
+},
+"1989|chateau sociando mallet haut medoc|750": {
+"key": "1989|chateau sociando mallet haut medoc|750",
+"low": 70,
+"high": 120,
+"familiarity": 2,
+"basis": "top cru bourgeois, good vintage"
+},
+"1982|chateau talbot st julien|750": {
+"key": "1982|chateau talbot st julien|750",
+"low": 130,
+"high": 210,
+"familiarity": 2,
+"basis": "4th growth, great vintage"
+},
+"1987|chateau talbot st julien|750": {
+"key": "1987|chateau talbot st julien|750",
+"low": 50,
+"high": 90,
+"familiarity": 2,
+"basis": "4th growth, weak vintage"
+},
+"1989|chateau trotanoy pomerol|750": {
+"key": "1989|chateau trotanoy pomerol|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "top Moueix Pomerol, good vintage"
+},
+"2005|chateauneuf du pape hommage a jacques perrin chateau de beaucastel|750": {
+"key": "2005|chateauneuf du pape hommage a jacques perrin chateau de beaucastel|750",
+"low": 400,
+"high": 650,
+"familiarity": 2,
+"basis": "flagship CdP cuvee, strong vintage"
+},
+"1989|chevalier montrachet grand cru les demoiselles domaine des heritiers louis jadot|750": {
+"key": "1989|chevalier montrachet grand cru les demoiselles domaine des heritiers louis jadot|750",
+"low": 300,
+"high": 600,
+"familiarity": 1,
+"basis": "Jadot white GC, old, oxidation risk"
+},
+"1990|chevalier montrachet grand cru les demoiselles domaine des heritiers louis jadot|750": {
+"key": "1990|chevalier montrachet grand cru les demoiselles domaine des heritiers louis jadot|750",
+"low": 300,
+"high": 600,
+"familiarity": 1,
+"basis": "Jadot white GC, old, oxidation risk"
+},
+"1988|clos de la roche grand cru cuvee william domaine ponsot|750": {
+"key": "1988|clos de la roche grand cru cuvee william domaine ponsot|750",
+"low": 400,
+"high": 900,
+"familiarity": 1,
+"basis": "Ponsot GC, old, scarce, fraud-prone"
+},
+"1996|clos de la roche grand cru louis jadot|750": {
+"key": "1996|clos de la roche grand cru louis jadot|750",
+"low": 150,
+"high": 260,
+"familiarity": 1,
+"basis": "negociant GC, good vintage"
+},
+"1989|clos de la roche grand cru truchot martin|750": {
+"key": "1989|clos de la roche grand cru truchot martin|750",
+"low": 250,
+"high": 600,
+"familiarity": 1,
+"basis": "small cult producer, rare, wide range"
+},
+"2002|clos des lambrays grand cru domaine des lambrays|1500": {
+"key": "2002|clos des lambrays grand cru domaine des lambrays|1500",
+"low": 450,
+"high": 750,
+"familiarity": 2,
+"basis": "monopole GC, good vintage, magnum"
+},
+"1996|clos du marquis st julien|750": {
+"key": "1996|clos du marquis st julien|750",
+"low": 60,
+"high": 100,
+"familiarity": 2,
+"basis": "Las Cases second wine"
+},
+"2001|clos saint denis grand cru domaine dujac|750": {
+"key": "2001|clos saint denis grand cru domaine dujac|750",
+"low": 350,
+"high": 550,
+"familiarity": 2,
+"basis": "Dujac GC, average vintage"
+},
+"2002|clos saint denis grand cru vincent girardin|750": {
+"key": "2002|clos saint denis grand cru vincent girardin|750",
+"low": 120,
+"high": 200,
+"familiarity": 1,
+"basis": "negociant GC, good vintage"
+},
+"1996|clos st denis grand cru domaine bertagna|750": {
+"key": "1996|clos st denis grand cru domaine bertagna|750",
+"low": 100,
+"high": 180,
+"familiarity": 1,
+"basis": "lesser domaine GC, good vintage"
+},
+"1995|clos vougeot grand cru louis latour|750": {
+"key": "1995|clos vougeot grand cru louis latour|750",
+"low": 80,
+"high": 150,
+"familiarity": 1,
+"basis": "negociant GC, modest reputation"
+},
+"1988|corton charlemagne domaine louis latour|750": {
+"key": "1988|corton charlemagne domaine louis latour|750",
+"low": 100,
+"high": 200,
+"familiarity": 1,
+"basis": "Latour white GC, old, aging risk"
+},
+"1990|corton charlemagne grand cru domaine louis latour|750": {
+"key": "1990|corton charlemagne grand cru domaine louis latour|750",
+"low": 120,
+"high": 220,
+"familiarity": 1,
+"basis": "Latour white GC, good vintage, old"
+},
+"1988|cote rotie la mouline e guigal|750": {
+"key": "1988|cote rotie la mouline e guigal|750",
+"low": 500,
+"high": 850,
+"familiarity": 2,
+"basis": "Guigal La-La, highly rated vintage"
+},
+"1963|croft vintage port|750": {
+"key": "1963|croft vintage port|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "classic 1963 port, lesser house"
+},
+"1987|dominus estate red napa valley|750": {
+"key": "1987|dominus estate red napa valley|750",
+"low": 150,
+"high": 260,
+"familiarity": 2,
+"basis": "early Dominus, mature Napa"
+},
+"1963|dow s vintage port|750": {
+"key": "1963|dow s vintage port|750",
+"low": 250,
+"high": 420,
+"familiarity": 2,
+"basis": "classic 1963 port"
+},
+"1993|echezeaux domaine de la romanee conti|750": {
+"key": "1993|echezeaux domaine de la romanee conti|750",
+"low": 1800,
+"high": 2800,
+"familiarity": 2,
+"basis": "DRC entry GC, strong vintage"
+},
+"2002|echezeaux grand cru domaine des perdrix|750": {
+"key": "2002|echezeaux grand cru domaine des perdrix|750",
+"low": 150,
+"high": 260,
+"familiarity": 1,
+"basis": "mid-tier domaine GC, good vintage"
+},
+"2001|echezeaux grand cru domaine dujac|750": {
+"key": "2001|echezeaux grand cru domaine dujac|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "Dujac GC, average vintage"
+},
+"2006|echezeaux grand cru les treux vieilles vignes domaine jean tardy and fils|750": {
+"key": "2006|echezeaux grand cru les treux vieilles vignes domaine jean tardy and fils|750",
+"low": 150,
+"high": 260,
+"familiarity": 1,
+"basis": "small domaine GC, decent vintage"
+},
+"1990|echezeaux grand cru louis jadot|750": {
+"key": "1990|echezeaux grand cru louis jadot|750",
+"low": 200,
+"high": 350,
+"familiarity": 1,
+"basis": "negociant GC, great vintage, old"
+},
+"1963|fonseca s vintage port|750": {
+"key": "1963|fonseca s vintage port|750",
+"low": 350,
+"high": 550,
+"familiarity": 2,
+"basis": "top house, classic 1963 port"
+},
+"1977|fonseca s vintage port|750": {
+"key": "1977|fonseca s vintage port|750",
+"low": 150,
+"high": 250,
+"familiarity": 2,
+"basis": "top house, strong vintage port"
+},
+"1963|graham vintage port|750": {
+"key": "1963|graham vintage port|750",
+"low": 300,
+"high": 480,
+"familiarity": 2,
+"basis": "top house, classic 1963 port"
+},
+"1996|grands echezeaux grand cru louis jadot|750": {
+"key": "1996|grands echezeaux grand cru louis jadot|750",
+"low": 250,
+"high": 400,
+"familiarity": 1,
+"basis": "negociant GC, good vintage"
+},
+"1993|grands echezeaux grand cru joseph drouhin|750": {
+"key": "1993|grands echezeaux grand cru joseph drouhin|750",
+"low": 250,
+"high": 400,
+"familiarity": 1,
+"basis": "Drouhin GC, strong vintage"
+},
+"2006|grands echezeaux grand cru joseph drouhin|750": {
+"key": "2006|grands echezeaux grand cru joseph drouhin|750",
+"low": 250,
+"high": 400,
+"familiarity": 1,
+"basis": "Drouhin GC, decent vintage"
+},
+"1986|joseph phelps vineyards eisele vineyard cabernet sauvignon napa valley|750": {
+"key": "1986|joseph phelps vineyards eisele vineyard cabernet sauvignon napa valley|750",
+"low": 150,
+"high": 300,
+"familiarity": 1,
+"basis": "historic single-vineyard Napa cab"
+},
+"1995|krug brut|750": {
+"key": "1995|krug brut|750",
+"low": 500,
+"high": 800,
+"familiarity": 2,
+"basis": "Krug vintage, mature, strong year"
+},
+"1993|la romanee domaine du chateau de vosne romanee bouchard pere and fils|750": {
+"key": "1993|la romanee domaine du chateau de vosne romanee bouchard pere and fils|750",
+"low": 400,
+"high": 800,
+"familiarity": 1,
+"basis": "monopole GC, Bouchard era, scarce"
+},
+"1986|louis roederer cristal brut|750": {
+"key": "1986|louis roederer cristal brut|750",
+"low": 450,
+"high": 800,
+"familiarity": 2,
+"basis": "prestige cuvee, old vintage"
+},
+"1992|meursalt clos des bouches cheres domaine rene manuel|750": {
+"key": "1992|meursalt clos des bouches cheres domaine rene manuel|750",
+"low": 50,
+"high": 120,
+"familiarity": 1,
+"basis": "village/1er white, old, aging risk"
+},
+"1992|meursault hospices de beaune premier cru genevrieres cuvee baudot louis jadot|750": {
+"key": "1992|meursault hospices de beaune premier cru genevrieres cuvee baudot louis jadot|750",
+"low": 100,
+"high": 200,
+"familiarity": 1,
+"basis": "Hospices 1er cru white, old"
+},
+"2006|meursault les pellans vieilles vignes domaine du chateau de chorey|750": {
+"key": "2006|meursault les pellans vieilles vignes domaine du chateau de chorey|750",
+"low": 50,
+"high": 90,
+"familiarity": 1,
+"basis": "village Meursault, small domaine"
+},
+"1994|meursault blagny premier cru chateau de blagny domaine louis latour|750": {
+"key": "1994|meursault blagny premier cru chateau de blagny domaine louis latour|750",
+"low": 50,
+"high": 110,
+"familiarity": 1,
+"basis": "Latour 1er white, weak vintage, old"
+},
+"1989|meursault genevrieres domaines du chateau de beaune bouchard pere and fils|750": {
+"key": "1989|meursault genevrieres domaines du chateau de beaune bouchard pere and fils|750",
+"low": 100,
+"high": 180,
+"familiarity": 1,
+"basis": "Bouchard 1er white, good vintage, old"
+},
+"1985|moet et chandon dom perignon|750": {
+"key": "1985|moet et chandon dom perignon|750",
+"low": 450,
+"high": 800,
+"familiarity": 2,
+"basis": "prestige cuvee, old vintage"
+},
+"1990|moet et chandon dom perignon|750": {
+"key": "1990|moet et chandon dom perignon|750",
+"low": 450,
+"high": 700,
+"familiarity": 2,
+"basis": "prestige cuvee, great vintage"
+},
+"1993|moet et chandon dom perignon|750": {
+"key": "1993|moet et chandon dom perignon|750",
+"low": 300,
+"high": 500,
+"familiarity": 2,
+"basis": "prestige cuvee, lesser vintage"
+},
+"1998|moet et chandon dom perignon brut|750": {
+"key": "1998|moet et chandon dom perignon brut|750",
+"low": 280,
+"high": 420,
+"familiarity": 2,
+"basis": "prestige cuvee, mature"
+},
+"1999|moet et chandon dom perignon brut|750": {
+"key": "1999|moet et chandon dom perignon brut|750",
+"low": 260,
+"high": 400,
+"familiarity": 2,
+"basis": "prestige cuvee, mature"
+},
+"1987|montrachet grand cru marc colin|750": {
+"key": "1987|montrachet grand cru marc colin|750",
+"low": 300,
+"high": 650,
+"familiarity": 1,
+"basis": "Montrachet GC, weak vintage, old"
+},
+"1993|nuits st georges premier cru les saint georges faiveley|750": {
+"key": "1993|nuits st georges premier cru les saint georges faiveley|750",
+"low": 100,
+"high": 180,
+"familiarity": 1,
+"basis": "top NSG 1er, strong vintage"
+},
+"1986|penfolds grange|750": {
+"key": "1986|penfolds grange|750",
+"low": 600,
+"high": 950,
+"familiarity": 2,
+"basis": "Grange, top vintage"
+},
+"1982|petrus pomerol|750": {
+"key": "1982|petrus pomerol|750",
+"low": 5000,
+"high": 7500,
+"familiarity": 2,
+"basis": "Petrus, legendary vintage"
+},
+"1986|petrus pomerol|750": {
+"key": "1986|petrus pomerol|750",
+"low": 2500,
+"high": 3600,
+"familiarity": 2,
+"basis": "Petrus, decent vintage"
+},
+"1990|pommard les perrieres j m gaunoux|750": {
+"key": "1990|pommard les perrieres j m gaunoux|750",
+"low": 60,
+"high": 130,
+"familiarity": 0,
+"basis": "obscure Pommard, great vintage"
+},
+"1989|pouilly fuisse chateau fuisse|750": {
+"key": "1989|pouilly fuisse chateau fuisse|750",
+"low": 40,
+"high": 100,
+"familiarity": 1,
+"basis": "Maconnais white, old, little premium"
+},
+"1991|pouilly fuisse vieilles vignes chateau fuisse|750": {
+"key": "1991|pouilly fuisse vieilles vignes chateau fuisse|750",
+"low": 40,
+"high": 100,
+"familiarity": 1,
+"basis": "Maconnais white, old, little premium"
+},
+"2005|puligny montrachet domaine patrick miolane|750": {
+"key": "2005|puligny montrachet domaine patrick miolane|750",
+"low": 50,
+"high": 90,
+"familiarity": 1,
+"basis": "village Puligny, small domaine"
+},
+"1991|puligny montrachet folatieres paul pernot|750": {
+"key": "1991|puligny montrachet folatieres paul pernot|750",
+"low": 80,
+"high": 160,
+"familiarity": 1,
+"basis": "good 1er white, old, average year"
+},
+"1991|puligny montrachet les combettes domaine leflaive|750": {
+"key": "1991|puligny montrachet les combettes domaine leflaive|750",
+"low": 250,
+"high": 450,
+"familiarity": 1,
+"basis": "Leflaive 1er, old, average year"
+},
+"1989|puligny montrachet les pucelles domaine leflaive|750": {
+"key": "1989|puligny montrachet les pucelles domaine leflaive|750",
+"low": 450,
+"high": 900,
+"familiarity": 1,
+"basis": "Leflaive top 1er, great vintage"
+},
+"1990|puligny montrachet premier cru clos de la pucelle domaine jean chartron|750": {
+"key": "1990|puligny montrachet premier cru clos de la pucelle domaine jean chartron|750",
+"low": 80,
+"high": 160,
+"familiarity": 1,
+"basis": "monopole 1er white, old"
+},
+"1991|puligny montrachet premier cru les demoiselles michel colin deleger|750": {
+"key": "1991|puligny montrachet premier cru les demoiselles michel colin deleger|750",
+"low": 150,
+"high": 300,
+"familiarity": 1,
+"basis": "sought producer, rare 1er, old"
+},
+"1963|quinta do noval vintage port|750": {
+"key": "1963|quinta do noval vintage port|750",
+"low": 300,
+"high": 500,
+"familiarity": 2,
+"basis": "top house, classic 1963 port"
+},
+"1974|recioto della valpolicella classico superiore bertani|750": {
+"key": "1974|recioto della valpolicella classico superiore bertani|750",
+"low": 100,
+"high": 200,
+"familiarity": 1,
+"basis": "old Bertani library sweet red"
+},
+"1981|recioto della valpolicella classico superiore bertani|750": {
+"key": "1981|recioto della valpolicella classico superiore bertani|750",
+"low": 80,
+"high": 160,
+"familiarity": 1,
+"basis": "old Bertani library sweet red"
+},
+"2002|romanee saint vivant grand cru nicolas potel|750": {
+"key": "2002|romanee saint vivant grand cru nicolas potel|750",
+"low": 150,
+"high": 260,
+"familiarity": 1,
+"basis": "negociant top GC, good vintage"
+},
+"1993|romanee st vivant domaine de la romanee conti|750": {
+"key": "1993|romanee st vivant domaine de la romanee conti|750",
+"low": 3000,
+"high": 4500,
+"familiarity": 2,
+"basis": "DRC GC, strong vintage"
+},
+"1996|romanee saint vivant grand cru louis jadot|750": {
+"key": "1996|romanee saint vivant grand cru louis jadot|750",
+"low": 250,
+"high": 420,
+"familiarity": 1,
+"basis": "negociant top GC, good vintage"
+},
+"2002|romanee saint vivant grand cru maison champy|750": {
+"key": "2002|romanee saint vivant grand cru maison champy|750",
+"low": 150,
+"high": 260,
+"familiarity": 1,
+"basis": "negociant top GC, good vintage"
+},
+"1982|salon le mesnil blanc de blancs brut|750": {
+"key": "1982|salon le mesnil blanc de blancs brut|750",
+"low": 1000,
+"high": 1700,
+"familiarity": 2,
+"basis": "Salon, old, rare"
+},
+"1985|taittinger comtes de champagne blanc de blancs brut|750": {
+"key": "1985|taittinger comtes de champagne blanc de blancs brut|750",
+"low": 300,
+"high": 500,
+"familiarity": 2,
+"basis": "prestige BdB, old vintage"
+},
+"1963|taylors vintage port|750": {
+"key": "1963|taylors vintage port|750",
+"low": 400,
+"high": 650,
+"familiarity": 2,
+"basis": "top house, classic 1963 port"
+},
+"1968|vega sicilia unico ribera del duero|750": {
+"key": "1968|vega sicilia unico ribera del duero|750",
+"low": 600,
+"high": 1000,
+"familiarity": 2,
+"basis": "Unico, old celebrated vintage"
+},
+"NV|veuve clicquot ponsardin brut|750": {
+"key": "NV|veuve clicquot ponsardin brut|750",
+"low": 50,
+"high": 70,
+"familiarity": 3,
+"basis": "standard NV champagne"
+},
+"1985|veuve clicquot ponsardin la grande dame brut|750": {
+"key": "1985|veuve clicquot ponsardin la grande dame brut|750",
+"low": 250,
+"high": 450,
+"familiarity": 2,
+"basis": "prestige cuvee, old vintage"
+},
+"1989|veuve clicquot ponsardin reserve brut|750": {
+"key": "1989|veuve clicquot ponsardin reserve brut|750",
+"low": 150,
+"high": 250,
+"familiarity": 1,
+"basis": "vintage reserve champagne, old"
+},
+"1986|vieux chateau certan pomerol|750": {
+"key": "1986|vieux chateau certan pomerol|750",
+"low": 250,
+"high": 400,
+"familiarity": 2,
+"basis": "top Pomerol, good vintage"
+},
+"1988|volnay santenots robert ampeau et fils|750": {
+"key": "1988|volnay santenots robert ampeau et fils|750",
+"low": 100,
+"high": 180,
+"familiarity": 1,
+"basis": "Ampeau library release, 1er"
+}
+}

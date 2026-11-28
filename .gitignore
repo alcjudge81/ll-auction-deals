@@ -1,0 +1,13 @@
+__pycache__/
+data/*_harvest.json
+data/*_lots.json
+data/*_scored.json
+data/*_scored.csv
+data/*_sample*
+data/batches/
+data/b_hold/
+data/triage_in/
+data/prices_pilot/
+out/
+data/prices/
+data/triage_out/
