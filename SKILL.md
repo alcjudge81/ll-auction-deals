@@ -37,10 +37,24 @@ chat summary.
 
 ## Setup (every run starts in a fresh workspace)
 
-The code and caches live in the private repo `alcjudge81/ll-auction-deals`. Attach it with
-add_repo (`owner: alcjudge81`, `repo: ll-auction-deals`, `access: push`) and clone it. The
-domain `www.lelandlittle.com` must be on the claude.ai allowlist (it is). Python needs only
-`requests`.
+The code and caches live in the **public** repo `alcjudge81/ll-auction-deals`. Clone it with
+`git clone --depth 1 https://github.com/alcjudge81/ll-auction-deals` (no special access is
+needed to read it). Saving back to the repo needs push access:
+
+- **In a chat:** attach it with add_repo (`owner: alcjudge81`, `repo: ll-auction-deals`,
+  `access: push`) before cloning, so you can push the cache at the end.
+- **In a scheduled run:** you can't attach repos or push. Don't try. Hand the new prices
+  off through Google Drive instead (step 8).
+
+Then, before step 1, **pull in prices that earlier scheduled runs left in Drive**: search
+Drive for files titled `ll-deals-new-prices-*` (`title contains 'll-deals-new-prices'`).
+For each one, `download_file_content`, decode it, and save it as
+`data/prices/drive_<file title>.json`. `python run.py merge` (step 3) folds them into the
+cache, and it never replaces a newer price with an older one. That way a scheduled run
+benefits from prices found by earlier scheduled runs, even before they reach the repo.
+
+The domain `www.lelandlittle.com` must be on the claude.ai allowlist (it is). Python needs
+only `requests`.
 
 ## Steps
 
@@ -86,11 +100,27 @@ URL.
    on `datasets/lots` and `datasets/lines` with the new `source.url` and
    `updated: {at, by}` (read each first for `ifVersion`). Then read
    `data/users/<id from db_whoami>/check` and `runs` and fix anything that failed.
-8. **Save caches:** commit `data/price_cache.json` and `data/triage_cache.json` (not the
-   harvest files) and push.
+8. **Save the new prices.**
+   - **If you can push** (a chat with the repo attached): commit `data/price_cache.json` and
+     `data/triage_cache.json` (not the harvest files) and push. If you merged any Drive
+     files in this run, they are now in the repo, so trash those Drive files.
+   - **If you can't push** (a scheduled run, or the push fails): run
+     `python run.py export-new --hours 18 --out data/new_prices.json` and upload that file
+     to Google Drive with `create_file`: title
+     `ll-deals-new-prices-<YYYY-MM-DD>-<auction id>.json`, `contentMimeType`
+     `application/json`, `disableConversionToGoogleType: true`, and `base64Content` set to
+     a file reference (`sha256:<hex>:<absolute path>`; get the hex with `sha256sum`). Say
+     in your report that new prices are waiting in Drive.
 9. **Report in chat:** the top 5-10 lots by % below retail with Strong or Good verdicts:
    lot number and link, wine, all-in per 750ml, retail per 750ml, % below, max bid, and any
    condition or fallback-price caveat. End with the dashboard link card.
+
+## Saving Drive prices to the repo (when Alex asks)
+
+When Alex asks to "save" or "merge" the new Leland Little prices into the repo, in a chat:
+attach and clone the repo with push access, pull in the Drive files as in Setup, run
+`python run.py merge`, commit and push `data/price_cache.json`, then trash the merged Drive
+files and say how many prices were added.
 
 ## Reruns during an auction
 

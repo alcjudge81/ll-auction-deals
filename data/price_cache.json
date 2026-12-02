@@ -152,7 +152,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Only lead is an old K&L SKU for the exact wine; price and stock not confirmed.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2010|anderson s conn valley vineyards magnum eloge red napa valley|1500": {
   "key": "2010|anderson s conn valley vineyards magnum eloge red napa valley|1500",
@@ -368,7 +368,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listing for 1985 Vigna Big; nearest seen are 1995/1996 Vigna Big (K&L, wine.com, stock unknown). Benchmark has only 1978 and 2004 Rocche dei Manzoni.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2019|bond melbury|750": {
   "key": "2019|bond melbury|750",
@@ -1153,7 +1153,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark shows two in-stock 2019 lots (5 and 7 btls) at $667; K&L's last price was $599.99, now sold out.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2020|bond vecina|750": {
   "key": "2020|bond vecina|750",
@@ -1220,7 +1220,7 @@
   "sanity_range": "",
   "confidence": "medium",
   "notes": "No active 2020 750ml found (Benchmark 2020 out of stock); best is the 2021 at Benchmark as a +1 yr proxy. K&L last sold the 2020 at $499.99.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2021|bond vecina|750": {
   "key": "2021|bond vecina|750",
@@ -1282,7 +1282,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark has 2 btls at $535; K&L's last price was $549.99 (sold out).",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2022|bond vecina|750": {
   "key": "2022|bond vecina|750",
@@ -1307,7 +1307,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Only 1 btl in stock at Benchmark; no other US retail listing for the 2022 found.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1975|brunello di montalcino la chiesa di s restituta|750": {
   "key": "1975|brunello di montalcino la chiesa di s restituta|750",
@@ -1321,7 +1321,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listing found for any 1970s vintage. Only non-US auction lots turned up (iDealwine 1972/1976), and those can't be used. Don't confuse it with Gaja's Pieve Santa Restituta.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1987|carruades de lafite rothschild pauillac|750": {
   "key": "1987|carruades de lafite rothschild pauillac|750",
@@ -1335,7 +1335,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Not priced: the shared web-search budget ran out before this wine could be searched. Saratoga's Lafite producer page (first page only) showed no Carruades. Needs a re-run.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1990|chablis premier cru montmains domaine jean collet and fils|750": {
   "key": "1990|chablis premier cru montmains domaine jean collet and fils|750",
@@ -1349,7 +1349,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Not priced: the shared web-search budget ran out before this wine could be searched, and the Saratoga producer page fetch failed. Needs a re-run.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1998|chambertin clos de beze domaine pierre damoy|750": {
   "key": "1998|chambertin clos de beze domaine pierre damoy|750",
@@ -1363,7 +1363,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Not priced: the shared web-search budget ran out before this wine could be searched. Saratoga's Damoy page lists only 2008+ vintages (long-term pre-arrival). Needs a re-run.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1989|chambertin clos de beze grand cru louis jadot|750": {
   "key": "1989|chambertin clos de beze grand cru louis jadot|750",
@@ -1661,7 +1661,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "K&L page shows Redwood City qty 2 (no explicit 'in stock' text). Sold-out listings at $275-$320 corroborate.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1982|chateau cheval blanc st emilion|750": {
   "key": "1982|chateau cheval blanc st emilion|750",
@@ -2146,7 +2146,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No active 1986 found (Benchmark, Saratoga, Millesima USA all out of stock; Wally's page shows no price). Best is a 1-year proxy: 1987 is a much weaker vintage, and this single Benchmark bottle looks high for it, so treat it as a rough reference only.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1988|chateau raymond lafon sauternes|750": {
   "key": "1988|chateau raymond lafon sauternes|750",
@@ -2194,7 +2194,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Flatiron SF shows 'In stock and ready to ship', 4 left. A sold-out $95 listing at MacArthur suggests $160 is at the high end of retail.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1998|chateau smith haut lafitte blanc pessac leognan|750": {
   "key": "1998|chateau smith haut lafitte blanc pessac leognan|750",
@@ -2245,7 +2245,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Saratoga 1998 Blanc is out of stock with no price, and Benchmark has no priced Blanc from 1995-2001; HDH carries only 2022+. Wine.com and K&L have 1998 Blanc pages that need checking by hand. Don't mix this up with the red (Rouge) 1998.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2003|clos de la roche cuvee vieilles vignes domaine ponsot|1500": {
   "key": "2003|clos de la roche cuvee vieilles vignes domaine ponsot|1500",
@@ -2297,7 +2297,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Benchmark has 1 magnum in stock. A second in-stock magnum at Grand Cru Liquid Assets for $795 backs up the price.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1988|corton charlemagne domaine louis latour|750": {
   "key": "1988|corton charlemagne domaine louis latour|750",
@@ -2311,7 +2311,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retailer listing found. Only non-US sources turned up (Vintage Grapes GmbH, Germany; iDealwine), and Saratoga's Louis Latour list has no vintages before 1996. The web-search budget ran out before more US retailers could be checked.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1963|dow s vintage port|750": {
   "key": "1963|dow s vintage port|750",
@@ -2366,7 +2366,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No active US listing found. Rue Pinard ($399, 'backordered') is a Netherlands-based marketplace and not eligible. Saratoga has no Dow's older than 1994, and no 1960-1966 proxy was found.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1993|echezeaux domaine de la romanee conti|750": {
   "key": "1993|echezeaux domaine de la romanee conti|750",
@@ -2399,7 +2399,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "The web-search budget ran out before this wine was searched. Only Saratoga's DRC list was checked: it has no 1993 Echezeaux, and its 1984-2001 Echezeaux are all speculative pre-arrival listings.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2006|echezeaux grand cru domaine andre gagey louis jadot|750": {
   "key": "2006|echezeaux grand cru domaine andre gagey louis jadot|750",
@@ -2413,7 +2413,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "The web-search budget ran out before this wine was searched. Saratoga's Maison Louis Jadot list shows no Echezeaux in its appellation filter. Not yet researched.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2002|echezeaux grand cru domaine des perdrix|750": {
   "key": "2002|echezeaux grand cru domaine des perdrix|750",
@@ -2457,7 +2457,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Flatiron listing is a private-cellar ('pvt') resale bottle, in stock and ready to ship; Benchmark sold out.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1977|fonseca s vintage port|750": {
   "key": "1977|fonseca s vintage port|750",
@@ -2518,7 +2518,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "K&L shows 1 bottle in San Francisco (size not printed but standard 750ml); Benchmark 1977 750ml out of stock; a lower Flatiron SF price ($179.99) is sold out.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1995|grace family vineyards cabernet sauvignon napa valley bottle number 3 of 4|3000": {
   "key": "1995|grace family vineyards cabernet sauvignon napa valley bottle number 3 of 4|3000",
@@ -2582,7 +2582,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No 1995 3L found at retail; price is the 1995 750ml ($313, Benchmark, in stock) scaled x4. Numbered 3L is far rarer than 750s, so real value could differ either way.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1963|graham vintage port|750": {
   "key": "1963|graham vintage port|750",
@@ -2643,7 +2643,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "One bottle at Meritage, no case discount. Not the same wine as Graham's 1963 Single Harvest Tawny. Several K&L 1963 SKUs (English bottlings, soiled labels) could not be read.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1996|grands echezeaux grand cru louis jadot|750": {
   "key": "1996|grands echezeaux grand cru louis jadot|750",
@@ -2680,7 +2680,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "No active 1996 or 1993-1999 retail listing found; only K&L's old sold-out price ($229.99), which may be dated. Web search budget ran out before more retailers could be checked.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2006|grands echezeaux grand cru joseph drouhin|750": {
   "key": "2006|grands echezeaux grand cru joseph drouhin|750",
@@ -2713,7 +2713,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No priced 2006 (or 2003-2009) retail listing found. Benchmark is sold out, Saratoga and Flatiron have none, and K&L was unreachable. Web search budget ran out, so check K&L/wine.com by hand.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2022|horsepower fiddleneck vineyard grenache walla walla valley|750": {
   "key": "2022|horsepower fiddleneck vineyard grenache walla walla valley|750",
@@ -2757,7 +2757,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Bottle Barn has 1 left (more on the way); store discounts don't apply (Fine & Rare category).",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2022|horsepower high contrast vineyard syrah walla walla valley|750": {
   "key": "2022|horsepower high contrast vineyard syrah walla walla valley|750",
@@ -2818,7 +2818,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "JJ Buckley has 4 bottles in stock and ships now; the price range across retailers is tight ($150-175).",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2022|horsepower the tribe vineyard syrah walla walla valley|750": {
   "key": "2022|horsepower the tribe vineyard syrah walla walla valley|750",
@@ -2876,7 +2876,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No retail listing found; K&L's 1992 HdB Genevrieres is Cuvee Philippe le Bon (Bouchard), a different cuvee, not used.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2002|opus one red napa valley|750": {
   "key": "2002|opus one red napa valley|750",
@@ -3140,7 +3140,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Tiny, prized parcel next to Chevalier-Montrachet; no US retail listing found for 1988-1994. Very old white Burgundy, high oxidation risk.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2007|quintessa red rutherford napa valley|750": {
   "key": "2007|quintessa red rutherford napa valley|750",
@@ -3238,7 +3238,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "K&L $279.99 bottle (5 at NYC store) is condition-impaired: 'Signs of Seepage, Detached/Stained Label'; clean K&L bottle was $336.07 (sold out). Don't confuse with wine.com's 1963 Very Old Single Harvest (tawny).",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1986|vieux chateau certan pomerol|750": {
   "key": "1986|vieux chateau certan pomerol|750",
@@ -3289,7 +3289,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No priced active or sold-out 1986 listing confirmed; check the Wally's and K&L 1986 pages by hand. HDH has nothing older than 2012. Search budget ran out before Zachys/Acker/Hi-Time could be checked.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1988|volnay santenots robert ampeau et fils|750": {
   "key": "1988|volnay santenots robert ampeau et fils|750",
@@ -3340,7 +3340,7 @@
   "sanity_range": "Non-US RP Fine Wines (France) listed the exact 1988 at EUR 72 incl. tax, out of stock (not used as benchmark)",
   "confidence": "none",
   "notes": "No US retailer listing for 1988 found, active or sold out; the only \u00b13yr proxy price is the 1990 at $195 (sold out). Benchmark's Ampeau pages list no 1988 Santenots.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2023|la dame de montrose st estephe|750": {
   "key": "2023|la dame de montrose st estephe|750",
@@ -3828,7 +3828,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No active US listing for 1990 or within +/-3 years; only recent vintages (2016/2018) seen at Benchmark.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1981|recioto della valpolicella classico superiore bertani|750": {
   "key": "1981|recioto della valpolicella classico superiore bertani|750",
@@ -3842,7 +3842,7 @@
   "sanity_range": "Bottle of Italy (Italian e-shop, not eligible) lists 1981 at ~$720, out of stock",
   "confidence": "none",
   "notes": "Old Bertani labels read 'Recioto della Valpolicella Amarone Classico Superiore' (i.e. dry Amarone, not sweet Recioto); no US retail listing found for 1978-1984.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "NV|veuve clicquot ponsardin brut|750": {
   "key": "NV|veuve clicquot ponsardin brut|750",
@@ -3894,7 +3894,7 @@
   "sanity_range": "",
   "confidence": "high",
   "notes": "Widely available current release; auction bottles of unknown age/disgorgement are worth less than fresh retail stock.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1989|veuve clicquot ponsardin reserve brut|750": {
   "key": "1989|veuve clicquot ponsardin reserve brut|750",
@@ -3918,7 +3918,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No active US listing for 1989 Vintage Reserve found; nearest seen is 1993 at Benchmark $179 (pre-arrival). Not La Grande Dame or Cave Privee.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1990|puligny montrachet premier cru clos de la pucelle domaine jean chartron|750": {
   "key": "1990|puligny montrachet premier cru clos de la pucelle domaine jean chartron|750",
@@ -3942,7 +3942,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listing for 1990 or nearby vintages; 35-year-old white Burgundy carries high premox/oxidation risk.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1987|montrachet grand cru marc colin|750": {
   "key": "1987|montrachet grand cru marc colin|750",
@@ -3956,7 +3956,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listing found for 1987 or nearby vintages; Benchmark carries only village/1er wines. Weak vintage, very old white Burgundy.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1988|chassagne montrachet premier cru les vergers michel colin deleger|750": {
   "key": "1988|chassagne montrachet premier cru les vergers michel colin deleger|750",
@@ -3970,7 +3970,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Domaine split in 2004 (Philippe/Bruno Colin); no US retail listing for this cuvee/vintage. Very old white Burgundy, high oxidation risk.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1993|nuits st georges premier cru les saint georges faiveley|750": {
   "key": "1993|nuits st georges premier cru les saint georges faiveley|750",
@@ -3984,7 +3984,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listing for 1990-1996 found; Benchmark shows only Les Chaignots/village NSG in recent vintages. Do not confuse with Les Porets-Saint-Georges.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1989|meursault genevrieres domaines du chateau de beaune bouchard pere and fils|750": {
   "key": "1989|meursault genevrieres domaines du chateau de beaune bouchard pere and fils|750",
@@ -4008,7 +4008,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No 1989 (or 1986-1992) retail listing found at K&L, Benchmark or wine.com; only recent vintages (2014-2022) at K&L. Do not confuse with Hospices de Beaune Cuvee Philippe le Bon bottlings.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1989|pouilly fuisse chateau fuisse|750": {
   "key": "1989|pouilly fuisse chateau fuisse|750",
@@ -4022,7 +4022,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listing for 1989 or neighbours; Benchmark only has 2017/2019 single-vineyard cases. Catalog cuvee ambiguous (likely Tete de Cru).",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1991|pouilly fuisse vieilles vignes chateau fuisse|750": {
   "key": "1991|pouilly fuisse vieilles vignes chateau fuisse|750",
@@ -4036,7 +4036,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listing for 1991 or 1988-1994; wine.com only shows long-gone 2003/2004 pages. 30+ year old Maconnais white carries high condition risk.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1989|chassagne montrachet les caillerets louis jadot|750": {
   "key": "1989|chassagne montrachet les caillerets louis jadot|750",
@@ -4050,7 +4050,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Not on Benchmark's Jadot page (only Morgeot etc.) and no K&L/wine.com back-vintage listing found.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1996|clos de la roche grand cru louis jadot|750": {
   "key": "1996|clos de la roche grand cru louis jadot|750",
@@ -4101,7 +4101,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Benchmark carried 1996 but it is sold out with no price shown; K&L 1997 page is the best proxy lead to cross-check. Reference: K&L 1996 Jadot Clos Vougeot sold out at $239.99.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1990|echezeaux grand cru louis jadot|750": {
   "key": "1990|echezeaux grand cru louis jadot|750",
@@ -4115,7 +4115,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "Benchmark's Jadot page has Echezeaux only from 1996/1997 onward (out of stock); K&L lists other 1990 Jadot grands crus but no 1990 Echezeaux found.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1992|meursalt clos des bouches cheres domaine rene manuel|750": {
   "key": "1992|meursalt clos des bouches cheres domaine rene manuel|750",
@@ -4129,7 +4129,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No US retail listings found for this old, obscure Meursault; 30+ year-old white Burgundy carries premox/condition risk.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "2005|puligny montrachet domaine patrick miolane|750": {
   "key": "2005|puligny montrachet domaine patrick miolane|750",
@@ -4153,7 +4153,7 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "No 2005 listing found at US retailers; small Saint-Aubin grower, rarely seen in back vintages. Premox risk for 2005 white Burgundy.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1993|chateau gazin pomerol|750": {
   "key": "1993|chateau gazin pomerol|750",
@@ -4186,7 +4186,7 @@
   "sanity_range": "Current-release Gazin ~$78-$120 at Saratoga (in stock)",
   "confidence": "none",
   "notes": "No 1993 US retail listing found; 1993 is a weak Bordeaux vintage, likely worth less than current releases.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1989|chateau la fleur de gay pomerol|750": {
   "key": "1989|chateau la fleur de gay pomerol|750",
@@ -4232,7 +4232,7 @@
   "sanity_range": "",
   "confidence": "low",
   "notes": "Only a sold-out K&L price ($249.99); no active exact or +/-3 proxy found (Benchmark oldest is 2005).",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  },
  "1991|chateau lafleur pensees pomerol|750": {
   "key": "1991|chateau lafleur pensees pomerol|750",
@@ -4265,6 +4265,6 @@
   "sanity_range": "",
   "confidence": "none",
   "notes": "1991 is a very poor (frost) Pomerol vintage; little Pensees made. Not the grand vin Lafleur.",
-  "checked_at": "2026-12-02T14:50:43.215447+00:00"
+  "checked_at": "2026-12-02T14:58:50.459484+00:00"
  }
 }

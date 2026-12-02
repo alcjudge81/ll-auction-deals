@@ -119,6 +119,21 @@ def cmd_add_price(a):
     print("updated", a.key, "->", (r.get("best") or {}).get("retailer"), (r.get("best") or {}).get("price"))
 
 
+def cmd_export_new(a):
+    """Write the price records checked in the last N hours to one compact file (for Drive hand-off)."""
+    cache = load_cache()
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=a.hours)
+    new = []
+    for k, r in cache.items():
+        if datetime.fromisoformat(r["checked_at"]) >= cutoff:
+            r = dict(r)
+            r["others"] = (r.get("others") or [])[:3]   # keep the file small
+            new.append(r)
+    out = Path(a.out)
+    out.write_text(json.dumps(new, separators=(",", ":")))
+    print(f"{len(new)} price records checked in the last {a.hours}h -> {out} ({out.stat().st_size} bytes)")
+
+
 def cmd_merge(a):
     cache = load_cache()
     now = datetime.now(timezone.utc).isoformat()
@@ -131,8 +146,14 @@ def cmd_merge(a):
             continue
         for r in recs:
             r.setdefault("checked_at", now)
+            old = cache.get(r["key"])
+            if old and old.get("checked_at", "") > r["checked_at"]:
+                continue  # never replace a newer price with an older one
             cache[r["key"]] = r
             n += 1
+        done = DATA / "prices" / "merged"
+        done.mkdir(exist_ok=True)
+        Path(f).rename(done / Path(f).name)
     CACHE.write_text(json.dumps(cache, indent=1))
     print(f"merged {n} price records; cache now {len(cache)} wines")
     tri = load_triage()
@@ -253,6 +274,8 @@ if __name__ == "__main__":
     x.add_argument("--batch", type=int, default=10); x.add_argument("--max-per-btl", type=float, default=None)
     x.add_argument("--factor", type=float, default=1.30)
     s.add_parser("merge")
+    x = s.add_parser("export-new"); x.add_argument("--hours", type=float, default=18)
+    x.add_argument("--out", default=str(DATA / "new_prices.json"))
     x = s.add_parser("add-price"); x.add_argument("key"); x.add_argument("retailer"); x.add_argument("price", type=float)
     x.add_argument("--stock", choices=["yes", "no", "unknown"], default="unknown"); x.add_argument("--url", default="")
     x.add_argument("--vintage", default="")
@@ -272,4 +295,5 @@ if __name__ == "__main__":
     a = p.parse_args()
     {"ingest": cmd_ingest, "queue": cmd_queue, "merge": cmd_merge, "score": cmd_score,
      "candidates": cmd_candidates, "export": cmd_export, "harvest": cmd_harvest,
-     "triage-queue": cmd_triage_queue, "add-price": cmd_add_price}[a.cmd](a)
+     "triage-queue": cmd_triage_queue, "add-price": cmd_add_price,
+     "export-new": cmd_export_new}[a.cmd](a)
