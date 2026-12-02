@@ -1353,17 +1353,69 @@
  },
  "1998|chambertin clos de beze domaine pierre damoy|750": {
   "key": "1998|chambertin clos de beze domaine pierre damoy|750",
-  "identified_as": "Domaine Pierre Damoy, Chambertin-Clos de B\u00e8ze Grand Cru, 1998, 750ml",
+  "identified_as": "Domaine Pierre Damoy, Chambertin-Clos de Beze Grand Cru, 1998, 750ml",
+  "current_release": {
+   "retailer": "Total Wine",
+   "price": 489.99,
+   "discount_price": 440.99,
+   "discount_note": "mix 6",
+   "url": "https://www.totalwine.com/wine/red-wine/pinot-noir/pierre-damoy-chambertin-clos-de-beze/p/195100750",
+   "vintage": "2014",
+   "size_ml": 750,
+   "in_stock": null,
+   "evidence": "page",
+   "flags": [
+    "stock_unconfirmed",
+    "price_varies_by_store"
+   ]
+  },
   "best": null,
   "exact_vintage": false,
   "sold_out_exact": null,
   "winery_release": null,
   "size_proxy": false,
-  "others": [],
+  "others": [
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": 873.3,
+    "vintage": "2018",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.saratogawine.com/product/domaine-pierre-damoy-chambertin-clos-de-beze-grand-cru-2018-750ml/",
+    "note": "pre-arrival, case of 3 only; not benchmark"
+   },
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": 504.24,
+    "vintage": "2014",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.saratogawine.com/product/domaine-pierre-damoy-chambertin-clos-de-beze-grand-cru-2014-750ml/",
+    "note": "pre-arrival, case of 6 only; not benchmark"
+   },
+   {
+    "retailer": "Benchmark Wine Group",
+    "price": 889.67,
+    "vintage": "2017",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.benchmarkwine.com/products/145287-damoy-chambertin-clos-de-beze-2017-3-pack",
+    "note": "pre-arrival 3-pack $2,669 (per bottle shown); 2018 3-pack $3,952 = $1,317/btl"
+   },
+   {
+    "retailer": "K&L Wine Merchants",
+    "price": 349.99,
+    "vintage": "2000",
+    "size_ml": 750,
+    "in_stock": true,
+    "url": "https://shop.klwines.com/products/details/2024491",
+    "note": "torn label, 1 bottle; nearest mature vintage"
+   }
+  ],
   "sanity_range": "",
-  "confidence": "none",
-  "notes": "Not priced: the shared web-search budget ran out before this wine could be searched. Saratoga's Damoy page lists only 2008+ vintages (long-term pre-arrival). Needs a re-run.",
-  "checked_at": "2026-12-02T14:58:50.459484+00:00"
+  "confidence": "low",
+  "notes": "No recent (2020+) vintage found in stock at a US retailer; benchmark is Total Wine's 2014 (stock unconfirmed). Recent vintages run ~$870-1,300 pre-arrival; 2000 torn-label at K&L $349.99 is the best mature-vintage comp.",
+  "checked_at": "2026-12-02T15:38:06.793535+00:00"
  },
  "1989|chambertin clos de beze grand cru louis jadot|750": {
   "key": "1989|chambertin clos de beze grand cru louis jadot|750",
@@ -2150,9 +2202,23 @@
  },
  "1988|chateau raymond lafon sauternes|750": {
   "key": "1988|chateau raymond lafon sauternes|750",
-  "identified_as": "Ch\u00e2teau Raymond-Lafon, Sauternes, 1988, 750ml",
+  "identified_as": "Chateau Raymond-Lafon, Sauternes (grand vin), 1988, 750ml",
+  "current_release": {
+   "retailer": "Saratoga Wine Exchange",
+   "price": 33.9,
+   "discount_price": 33.22,
+   "discount_note": "6 bottles",
+   "url": "https://www.saratogawine.com/product/chateau-raymond-lafon-sauternes-2019-750ml/",
+   "vintage": "2019",
+   "size_ml": 750,
+   "in_stock": true,
+   "evidence": "page",
+   "flags": [
+    "supplier_transfer_4-6_days"
+   ]
+  },
   "best": {
-   "retailer": "Flatiron Wines (San Francisco)",
+   "retailer": "Flatiron Wines",
    "price": 159.99,
    "discount_price": null,
    "discount_note": "",
@@ -2164,88 +2230,85 @@
    "flags": []
   },
   "exact_vintage": true,
+  "sold_out_exact": null,
+  "winery_release": null,
+  "size_proxy": false,
+  "others": [
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": 86.95,
+    "vintage": "2001",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.saratogawine.com/product/chateau-raymond-lafon-sauternes-2001-750ml/",
+    "note": "pre-arrival, case of 12 only, 4-8 month lead; not benchmark"
+   }
+  ],
+  "sanity_range": "",
+  "confidence": "medium",
+  "notes": "Current-release price from a single retailer (2019 held at supplier, ships after 4-6 day transfer; low-looking, could not cross-check a second store). 1988 in stock at Flatiron $159.99 (4 left).",
+  "checked_at": "2026-12-02T15:38:06.793535+00:00"
+ },
+ "1998|chateau smith haut lafitte blanc pessac leognan|750": {
+  "key": "1998|chateau smith haut lafitte blanc pessac leognan|750",
+  "identified_as": "Chateau Smith Haut Lafitte Blanc (grand vin white), Pessac-Leognan, 1998, 750ml",
+  "current_release": {
+   "retailer": "Wine Library",
+   "price": 168.99,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://winelibrary.com/wines/sauvignon-blanc/2022-chateau-smith-haut-lafitte-blanc-145926",
+   "vintage": "2022",
+   "size_ml": 750,
+   "in_stock": null,
+   "evidence": "page",
+   "flags": [
+    "stock_unconfirmed"
+   ]
+  },
+  "best": null,
+  "exact_vintage": false,
   "sold_out_exact": {
-   "retailer": "Bassins MacArthur Beverages (Washington, DC)",
-   "price": 95.0,
-   "url": "https://bassins.com/products/1988-chateau-raymond-lafon-sauternes-750ml",
+   "retailer": "wine.com",
+   "price": 94.99,
+   "url": "https://www.wine.com/product/chateau-smith-haut-lafitte-blanc-1998/25724",
    "note": "sold out; listing still up"
   },
   "winery_release": null,
   "size_proxy": false,
   "others": [
    {
-    "retailer": "Bassins MacArthur Beverages",
-    "price": 95.0,
-    "vintage": "1988",
+    "retailer": "Total Wine",
+    "price": 194.97,
+    "vintage": "2022",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.totalwine.com/wine/white-wine/bordeaux-blend/chateau-smith-haut-lafitte-blanc-pessac/p/136922750",
+    "note": "add to cart shown; availability varies by store"
+   },
+   {
+    "retailer": "JJ Buckley",
+    "price": 145.94,
+    "vintage": "2023",
     "size_ml": 750,
     "in_stock": false,
-    "url": "https://bassins.com/products/1988-chateau-raymond-lafon-sauternes-750ml"
-   },
-   {
-    "retailer": "Wine.com",
-    "price": null,
-    "vintage": "1988",
-    "size_ml": 375,
-    "in_stock": null,
-    "url": "https://www.wine.com/product/chateau-raymond-lafon-sauternes-375ml-half-bottle-1988/737845",
-    "note": "half bottle; verify in browser"
-   }
-  ],
-  "sanity_range": "",
-  "confidence": "high",
-  "notes": "Flatiron SF shows 'In stock and ready to ship', 4 left. A sold-out $95 listing at MacArthur suggests $160 is at the high end of retail.",
-  "checked_at": "2026-12-02T14:58:50.459484+00:00"
- },
- "1998|chateau smith haut lafitte blanc pessac leognan|750": {
-  "key": "1998|chateau smith haut lafitte blanc pessac leognan|750",
-  "identified_as": "Ch\u00e2teau Smith Haut Lafitte Blanc, Pessac-L\u00e9ognan, 1998, 750ml",
-  "best": null,
-  "exact_vintage": false,
-  "sold_out_exact": null,
-  "winery_release": null,
-  "size_proxy": false,
-  "others": [
-   {
-    "retailer": "Wine.com",
-    "price": null,
-    "vintage": "1998",
-    "size_ml": 750,
-    "in_stock": null,
-    "url": "https://www.wine.com/product/chateau-smith-haut-lafitte-blanc-1998/25724",
-    "note": "verify in browser"
-   },
-   {
-    "retailer": "K&L Wine Merchants",
-    "price": null,
-    "vintage": "1998",
-    "size_ml": 750,
-    "in_stock": null,
-    "url": "https://www.klwines.com/products/details/994102?i=994102",
-    "note": "verify in browser (fetch failed)"
+    "url": "https://www.jjbuckley.com/wine/2023-smith-haut-lafitte-blanc/2023-433-750/",
+    "note": "out of stock"
    },
    {
     "retailer": "Benchmark Wine Group",
-    "price": null,
-    "vintage": "1998",
+    "price": 99.0,
+    "vintage": "2006",
     "size_ml": 750,
-    "in_stock": false,
-    "url": "https://www.benchmarkwine.com/winery/1679-smith-haut-lafitte",
-    "note": "out of stock, no price shown"
-   },
-   {
-    "retailer": "Saratoga Wine Exchange",
-    "price": 159.94,
-    "vintage": "2001",
-    "size_ml": 750,
-    "in_stock": false,
-    "url": "https://www.saratogawine.com/producer/chateau-smith-haut-lafitte/",
-    "note": "speculative back-vintage pre-arrival (4-8 months), case of 12; not benchmark-eligible"
+    "in_stock": true,
+    "url": "https://www.benchmarkwine.com/products/47284-smith-haut-lafitte-blanc-2006",
+    "note": "older vintage, in stock"
    }
   ],
   "sanity_range": "",
-  "confidence": "none",
-  "notes": "Saratoga 1998 Blanc is out of stock with no price, and Benchmark has no priced Blanc from 1995-2001; HDH carries only 2022+. Wine.com and K&L have 1998 Blanc pages that need checking by hand. Don't mix this up with the red (Rouge) 1998.",
-  "checked_at": "2026-12-02T14:58:50.459484+00:00"
+  "confidence": "medium",
+  "notes": "2022 current release $169-195 at two retailers, stock not explicitly stated. 1998 sold out at wine.com ($94.99); 2006 in stock at Benchmark $99 shows mature vintages trade well below current release.",
+  "checked_at": "2026-12-02T15:38:06.793535+00:00"
  },
  "2003|clos de la roche cuvee vieilles vignes domaine ponsot|1500": {
   "key": "2003|clos de la roche cuvee vieilles vignes domaine ponsot|1500",
@@ -2302,16 +2365,56 @@
  "1988|corton charlemagne domaine louis latour|750": {
   "key": "1988|corton charlemagne domaine louis latour|750",
   "identified_as": "Louis Latour, Corton-Charlemagne Grand Cru, 1988, 750ml",
+  "current_release": {
+   "retailer": "wine.com",
+   "price": 299.99,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://www.wine.com/product/louis-latour-corton-charlemagne-grand-cru-2023/3415144",
+   "vintage": "2023",
+   "size_ml": 750,
+   "in_stock": true,
+   "evidence": "page",
+   "flags": []
+  },
   "best": null,
   "exact_vintage": false,
   "sold_out_exact": null,
   "winery_release": null,
   "size_proxy": false,
-  "others": [],
+  "others": [
+   {
+    "retailer": "wine.com",
+    "price": 379.99,
+    "vintage": "2022",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.wine.com/product/Louis-Latour-Corton-Charlemagne-Grand-Cru-2022/2143462",
+    "note": "vintage sold out"
+   },
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": 268.28,
+    "vintage": "2022",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.saratogawine.com/product/louis-latour-corton-charlemagne-grand-cru-2022-750ml/",
+    "note": "long-term pre-arrival, case of 6 only, 4-8 month lead; speculative broker listing, not benchmark"
+   },
+   {
+    "retailer": "Benchmark Wine Group",
+    "price": 268.33,
+    "vintage": "2022",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.benchmarkwine.com/products/164991-louis-latour-corton-charlemagne-2022-6-pack",
+    "note": "pre-arrival 6-pack $1,610 (per bottle shown); 2020 6-pack $1,463 = $243.83/btl also pre-arrival"
+   }
+  ],
   "sanity_range": "",
-  "confidence": "none",
-  "notes": "No US retailer listing found. Only non-US sources turned up (Vintage Grapes GmbH, Germany; iDealwine), and Saratoga's Louis Latour list has no vintages before 1996. The web-search budget ran out before more US retailers could be checked.",
-  "checked_at": "2026-12-02T14:58:50.459484+00:00"
+  "confidence": "high",
+  "notes": "Current release 2023 in stock at wine.com $299.99; pre-arrival 6-packs imply ~$245-270/btl. No 1988 retail listing found.",
+  "checked_at": "2026-12-02T15:38:06.793535+00:00"
  },
  "1963|dow s vintage port|750": {
   "key": "1963|dow s vintage port|750",
@@ -2417,47 +2520,57 @@
  },
  "2002|echezeaux grand cru domaine des perdrix|750": {
   "key": "2002|echezeaux grand cru domaine des perdrix|750",
-  "identified_as": "Domaine des Perdrix, Echezeaux Grand Cru, 2002, 750ml",
-  "best": {
-   "retailer": "Flatiron Wines (NYC)",
-   "price": 229.0,
-   "discount_price": 206.1,
-   "discount_note": "10% off 12+ bottles of wine with code 10OFF",
-   "url": "https://nyc.flatiron-wines.com/products/domaine-des-perdrix-echezeaux-grand-cru-2002-pz052024-pvt",
-   "vintage": "2002",
+  "identified_as": "Domaine des Perdrix, Echezeaux Grand Cru (not Echezeaux du Dessus), 2002, 750ml",
+  "current_release": {
+   "retailer": "wine.com",
+   "price": 365.99,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://www.wine.com/product/domaine-des-perdrix-echezeaux-grand-cru-2020/1520394",
+   "vintage": "2020",
    "size_ml": 750,
    "in_stock": true,
    "evidence": "page",
    "flags": []
   },
-  "exact_vintage": true,
+  "best": null,
+  "exact_vintage": false,
   "sold_out_exact": null,
   "winery_release": null,
   "size_proxy": false,
   "others": [
    {
-    "retailer": "Benchmark Wine Group",
-    "price": null,
-    "vintage": "2002",
+    "retailer": "wine.com",
+    "price": 343.99,
+    "vintage": "2018",
     "size_ml": 750,
-    "in_stock": false,
-    "url": "https://www.benchmarkwine.com/winery/517-perdrix-domaine-des",
-    "note": "out of stock, no price shown"
+    "in_stock": true,
+    "url": "https://www.wine.com/product/domaine-des-perdrix-echezeaux-grand-cru-2018/1150596",
+    "note": "last bottle"
    },
    {
-    "retailer": "wine.com",
-    "price": null,
-    "vintage": "2002",
+    "retailer": "Saratoga Wine Exchange",
+    "price": 300.84,
+    "vintage": "2021",
     "size_ml": 750,
-    "in_stock": null,
-    "url": "https://www.wine.com/product/domaine-des-perdrix-echezeaux-2002/135811",
-    "note": "verify in browser"
+    "in_stock": false,
+    "url": "https://www.saratogawine.com/product/domaine-des-perdrix-echezeaux-grand-cru-2021-750ml/",
+    "note": "pre-arrival, case of 6 only; not benchmark"
+   },
+   {
+    "retailer": "Benchmark Wine Group",
+    "price": 309.67,
+    "vintage": "2021",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.benchmarkwine.com/products/146736-domaine-perdrix-echezeaux-2021-6-pack",
+    "note": "pre-arrival 6-pack $1,858 (per bottle shown)"
    }
   ],
   "sanity_range": "",
   "confidence": "high",
-  "notes": "Flatiron listing is a private-cellar ('pvt') resale bottle, in stock and ready to ship; Benchmark sold out.",
-  "checked_at": "2026-12-02T14:58:50.459484+00:00"
+  "notes": "2020 in stock at wine.com $365.99 (24 available); 2021 pre-arrival ~$300-310/btl by the case. No 2002 retail listing found.",
+  "checked_at": "2026-12-02T15:38:06.793535+00:00"
  },
  "1977|fonseca s vintage port|750": {
   "key": "1977|fonseca s vintage port|750",
