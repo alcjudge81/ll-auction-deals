@@ -46,8 +46,12 @@ needed to read it). Saving back to the repo needs push access:
 - **In a scheduled run:** you can't attach repos or push. Don't try. Hand the new prices
   off through Google Drive instead (step 8).
 
+**Drive folder:** every file this skill saves to Google Drive goes in the folder
+**Wine Auctions** (id `1aDYY9Z8I7jPpG3FvIcGEDKms3bWYLiGI`; pass it as `parentId`). If that id
+is gone, search for a folder titled "Wine Auctions" and create it in My Drive if missing.
+
 Then, before step 1, **pull in prices that earlier scheduled runs left in Drive**: search
-Drive for files titled `ll-deals-new-prices-*` (`title contains 'll-deals-new-prices'`).
+`parentId = '1aDYY9Z8I7jPpG3FvIcGEDKms3bWYLiGI' and title contains 'll-deals-new-prices'`.
 For each one, `download_file_content`, decode it, and save it as
 `data/prices/drive_<file title>.json`. `python run.py merge` (step 3) folds them into the
 cache, and it never replaces a newer price with an older one. That way a scheduled run
@@ -107,7 +111,7 @@ URL.
      files in this run, they are now in the repo, so trash those Drive files.
    - **If you can't push** (a scheduled run, or the push fails): run
      `python run.py export-new --hours 18 --out data/new_prices.json` and upload that file
-     to Google Drive with `create_file`: title
+     to the Wine Auctions folder in Google Drive with `create_file` (`parentId` above): title
      `ll-deals-new-prices-<YYYY-MM-DD>-<auction id>.json`, `contentMimeType`
      `application/json`, `disableConversionToGoogleType: true`, and `base64Content` set to
      a file reference (`sha256:<hex>:<absolute path>`; get the hex with `sha256sum`). Say
