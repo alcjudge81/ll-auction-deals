@@ -154,6 +154,26 @@ severe. Burgundy-style bottles use cm of ullage: 3cm or less is normal, over 7.5
 `sos` (seepage) and `pc` (protruding cork) suggest heat damage. Label codes (bsl, snl,
 etc.) are cosmetic. Risk is flagged on the dashboard; it is not priced in.
 
+## Robert Parker vintage chart (older wines)
+
+`data/rp_vintage_chart.json` holds the Wine Advocate vintage chart (57 regions, 1970 onward),
+parsed from RPWA's printable PDF. `score` looks up each bottle's region and vintage and shows
+the rating (e.g. "96R") in the **Vintage (RP)** column of the dashboard and in the lot detail.
+
+- It rates a region's year, not the wine, so it is context only and never changes the
+  retail benchmark or the max bid.
+- A rating ending in **C** ("caution, may be too old") raises that bottle's condition risk
+  to high, so a cheap lot of a faded vintage lands in "Risky condition" instead of "Strong".
+- Region matching is keyword-based (`REGION_RULES` in `lldeals/rp_chart.py`: appellation,
+  then famous producers). Bottles with no match show "—". When you discuss a lot, mention
+  the rating for older vintages, especially a C or a weak score in a strong-priced lot.
+- Refresh once a year: Alex downloads the PDF from robertparker.com/vintage-chart
+  ("Print") and attaches it, then run
+  `python -m lldeals.rp_chart build <pdf> data/rp_vintage_chart.json`, spot-check a few
+  known cells (Pomerol 1989 = 96R, Barolo 2010 = 98T), commit and push. The copy in the
+  repo was generated Oct 3, 2024 and covers 1970-2023. Don't try to fetch the chart from
+  robertparker.com's API.
+
 ## Known limits
 
 - wine.com, totalwine.com and K&L block automated access (robots rules, 403s or a CAPTCHA).

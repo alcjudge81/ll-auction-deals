@@ -95,7 +95,9 @@ def unit_benchmark(price_rec: dict | None) -> tuple[float | None, dict]:
 
 
 def score_lots(lots: list[dict], prices: dict[str, dict], factor: float = 1.30,
-               target_discount: float = 0.30, max_per_btl: float | None = 80) -> list[dict]:
+               target_discount: float = 0.30, max_per_btl: float | None = 80,
+               rp_chart: dict | None = None) -> list[dict]:
+    from .rp_chart import lookup as rp_lookup
     out = []
     for L in lots:
         ask = L.get("ask") or 0
@@ -117,6 +119,11 @@ def score_lots(lots: list[dict], prices: dict[str, dict], factor: float = 1.30,
                 any_proxy |= proxy
             else:
                 worst_conf = 0
+            rp = rp_lookup(b["wine"], b["vintage"], rp_chart) if rp_chart else {"region": None, "rating": None}
+            if rp["rating"] and rp["rating"].endswith("C"):
+                # RP vintage chart "C" = caution, may be too old: treat like a serious condition flag
+                b = {**b, "risk": max(b["risk"], 3),
+                     "risk_notes": b["risk_notes"] + [f"RP vintage chart {rp['rating']} (caution, may be too old)"]}
             risk = max(risk, b["risk"])
             risk_notes += [f"{b['vintage']} {b['wine'][:28]}: {n}" for n in b["risk_notes"]] if L["is_mixed"] else b["risk_notes"]
             lines.append(dict(
@@ -127,6 +134,7 @@ def score_lots(lots: list[dict], prices: dict[str, dict], factor: float = 1.30,
                 retailer=best.get("retailer") if best else None, retail_url=best.get("url") if best else None,
                 basis=best.get("basis") if best else None,
                 exact_vintage_price=_exact_context(pr),
+                rp_vintage=rp["rating"] or "", rp_region=rp["region"] or "",
                 retail_vintage=best.get("vintage") if best else None,
                 evidence=best.get("evidence") if best else None,
                 flags=(best.get("flags") if best else []) or [],

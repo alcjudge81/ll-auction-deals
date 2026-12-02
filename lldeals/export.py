@@ -39,6 +39,8 @@ def export(auctions: dict[str, str], data_dir: Path, out_dir: Path, factor: floa
                 est_low=t.get("est_low"), est_high=t.get("est_high"),
                 est_discount=round(t["est_discount"] * 100, 1) if t.get("est_discount") is not None else None,
                 verified="yes" if verified else "no",
+                rp_vintage=(first.get("rp_vintage") or "") if not r["is_mixed"] else
+                           ", ".join(f"{ln['vintage']} {ln['rp_vintage']}" for ln in r["lines"] if ln.get("rp_vintage"))[:60],
             ))
             for i, ln in enumerate(r["lines"]):
                 line_rows.append(dict(
@@ -51,6 +53,7 @@ def export(auctions: dict[str, str], data_dir: Path, out_dir: Path, factor: floa
                     confidence=ln["confidence"] or "", identified_as=ln["identified_as"] or "",
                     price_notes=ln["price_notes"] or "",
                     exact_vintage_price=ln.get("exact_vintage_price") or "",
+                    rp_vintage=ln.get("rp_vintage") or "", rp_region=ln.get("rp_region") or "",
                 ))
     meta = dict(generated_at=datetime.now(timezone.utc).isoformat(), factor=factor, target_discount=target)
     out_dir.mkdir(parents=True, exist_ok=True)

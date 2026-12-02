@@ -241,7 +241,10 @@ def cmd_candidates(a):
 
 def cmd_score(a):
     lots = json.loads((DATA / f"{a.auction}_lots.json").read_text())
-    scored = score_lots(lots, load_cache(), factor=a.factor, target_discount=a.target, max_per_btl=a.max_per_btl or None)
+    chart_path = DATA / "rp_vintage_chart.json"
+    chart = json.loads(chart_path.read_text()) if chart_path.exists() else None
+    scored = score_lots(lots, load_cache(), factor=a.factor, target_discount=a.target,
+                        max_per_btl=a.max_per_btl or None, rp_chart=chart)
     tri = load_triage()
     by_lot = {L["lot"]: L for L in lots}
     for r in scored:

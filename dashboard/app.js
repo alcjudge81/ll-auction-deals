@@ -70,16 +70,16 @@
   dash.draw('verified-rows', (tb) => {
     const d = dash.data('lots');
     const s = window.llState;
-    if (d.status !== 'ok') { tb.replaceChildren(); const tr = tb.insertRow(); const c = tr.insertCell(); c.colSpan = 11; c.className = 'empty'; c.textContent = d.status === 'error' ? 'The lot data failed to load.' : 'Loading…'; return; }
+    if (d.status !== 'ok') { tb.replaceChildren(); const tr = tb.insertRow(); const c = tr.insertCell(); c.colSpan = 12; c.className = 'empty'; c.textContent = d.status === 'error' ? 'The lot data failed to load.' : 'Loading…'; return; }
     let rows = window.llFilter(d.data).filter((r) => r.verified === 'yes');
     if (s.min != null) rows = rows.filter((r) => r.discount != null && +r.discount >= s.min);
     if (s.exactOnly) rows = rows.filter((r) => r.proxy !== 'yes');
     rows = window.llSort(rows, s.sortV[0], s.sortV[1]);
     tb.replaceChildren();
-    if (!rows.length) { const tr = tb.insertRow(); const c = tr.insertCell(); c.colSpan = 11; c.className = 'empty'; c.textContent = 'No verified lots match these filters.'; return; }
+    if (!rows.length) { const tr = tb.insertRow(); const c = tr.insertCell(); c.colSpan = 12; c.className = 'empty'; c.textContent = 'No verified lots match these filters.'; return; }
     for (const r of rows) {
       const tr = document.createElement('tr'); tr.className = 'row' + (s.sel === r.lot_id ? ' sel' : ''); tr.setAttribute('data-key', encodeURIComponent(r.lot_id));
-      tr.append(td(link(r.url, String(r.lot))), td(r.wine + (r.mixed === 'yes' ? '' : ''), 'wine'), td(String(r.bottles), 'n'), td(money(r.ask), 'n'),
+      tr.append(td(link(r.url, String(r.lot))), td(r.wine, 'wine'), td(r.rp_vintage || '—'), td(String(r.bottles), 'n'), td(money(r.ask), 'n'),
         td(money2(r.all_in_per_btl), 'n'), td(money2(r.retail_per_btl), 'n'), td(pct(r.discount), 'n'), td(money(r.max_bid), 'n'),
         td(pill(r.tier, 't-' + String(r.tier).split(' ')[0])), td(r.confidence + (r.proxy === 'yes' ? ' · fallback price' : '') + (+r.coverage < 100 ? ` · ${r.coverage}% priced` : '')),
         td(r.condition_risk === 'none' ? '—' : r.condition_risk, 'risk-' + r.condition_risk));
@@ -91,15 +91,15 @@
   dash.draw('rough-rows', (tb) => {
     const d = dash.data('lots');
     const s = window.llState;
-    if (d.status !== 'ok') { tb.replaceChildren(); const tr = tb.insertRow(); const c = tr.insertCell(); c.colSpan = 8; c.className = 'empty'; c.textContent = d.status === 'error' ? 'The lot data failed to load.' : 'Loading…'; return; }
+    if (d.status !== 'ok') { tb.replaceChildren(); const tr = tb.insertRow(); const c = tr.insertCell(); c.colSpan = 9; c.className = 'empty'; c.textContent = d.status === 'error' ? 'The lot data failed to load.' : 'Loading…'; return; }
     let rows = window.llFilter(d.data).filter((r) => r.verified !== 'yes');
     if (s.min != null) rows = rows.filter((r) => r.est_discount != null && +r.est_discount >= s.min);
     rows = window.llSort(rows, s.sortR[0], s.sortR[1]);
     tb.replaceChildren();
-    if (!rows.length) { const tr = tb.insertRow(); const c = tr.insertCell(); c.colSpan = 8; c.className = 'empty'; c.textContent = 'Every lot that matches these filters has been verified.'; return; }
+    if (!rows.length) { const tr = tb.insertRow(); const c = tr.insertCell(); c.colSpan = 9; c.className = 'empty'; c.textContent = 'Every lot that matches these filters has been verified.'; return; }
     for (const r of rows) {
       const tr = document.createElement('tr'); tr.className = 'row' + (s.sel === r.lot_id ? ' sel' : ''); tr.setAttribute('data-key', encodeURIComponent(r.lot_id));
-      tr.append(td(link(r.url, String(r.lot))), td(r.wine, 'wine'), td(String(r.bottles), 'n'), td(money(r.ask), 'n'), td(money2(r.all_in_per_btl), 'n'),
+      tr.append(td(link(r.url, String(r.lot))), td(r.wine, 'wine'), td(r.rp_vintage || '—'), td(String(r.bottles), 'n'), td(money(r.ask), 'n'), td(money2(r.all_in_per_btl), 'n'),
         td(r.est_low == null ? '—' : `${money(r.est_low)}–${money(r.est_high)}`, 'n'), td(pct(r.est_discount), 'n'),
         td(r.condition_risk === 'none' ? '—' : r.condition_risk, 'risk-' + r.condition_risk));
       tr.addEventListener('click', (e) => { if (e.target.closest('a')) return; window.llState.sel = r.lot_id; window.llRedraw(); });
@@ -119,12 +119,12 @@
     const wrap = document.createElement('div'); wrap.className = 'tw';
     const t = document.createElement('table'); t.setAttribute('data-source', 'lines'); t.setAttribute('data-row-key', 'line_id');
     const head = t.createTHead().insertRow();
-    [['vintage', 'Vintage'], ['wine', 'Wine (from Lot Details)'], ['qty', 'Qty'], ['size_ml', 'ml'], ['condition', 'Condition'], ['retail_per_750', 'Retail /750ml'], ['retailer', 'Source'], ['basis', 'Price basis'], ['exact_vintage_price', 'This vintage (context)'], ['confidence', 'Confidence'], ['price_notes', 'Notes']]
+    [['vintage', 'Vintage'], ['rp_vintage', 'Vintage (RP)'], ['wine', 'Wine (from Lot Details)'], ['qty', 'Qty'], ['size_ml', 'ml'], ['condition', 'Condition'], ['retail_per_750', 'Retail /750ml'], ['retailer', 'Source'], ['basis', 'Price basis'], ['exact_vintage_price', 'This vintage (context)'], ['confidence', 'Confidence'], ['price_notes', 'Notes']]
       .forEach(([f, l]) => { const th = document.createElement('th'); th.setAttribute('data-field', f); th.textContent = l; if (['qty', 'size_ml', 'retail_per_750'].includes(f)) th.className = 'n'; head.append(th); });
     const tb = t.createTBody();
     for (const ln of L.data.filter((x) => x.lot_id === s.sel)) {
       const tr = document.createElement('tr'); tr.setAttribute('data-key', encodeURIComponent(ln.line_id));
-      tr.append(td(ln.vintage), td(ln.wine, 'wine'), td(String(ln.qty), 'n'), td(String(ln.size_ml), 'n'), td(ln.condition || '—'),
+      tr.append(td(ln.vintage), td(ln.rp_vintage || '—'), td(ln.wine, 'wine'), td(String(ln.qty), 'n'), td(String(ln.size_ml), 'n'), td(ln.condition || '—'),
         td(money2(ln.retail_per_750), 'n'), td(ln.retailer ? link(ln.retail_url, ln.retailer) : '—'), td(ln.basis || '—'), td(ln.exact_vintage_price || '—'), td(ln.confidence || '—'), td(ln.price_notes || ''));
       tb.append(tr);
     }
