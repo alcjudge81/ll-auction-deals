@@ -31,6 +31,18 @@ def _num(v):
     return float(v) if isinstance(v, (int, float)) and v > 0 else None
 
 
+def _exact_context(pr: dict | None) -> str:
+    """Short text of what the exact auction vintage sells for (context, not the benchmark)."""
+    if not pr:
+        return ""
+    b, so = pr.get("best") or {}, pr.get("sold_out_exact") or {}
+    if pr.get("exact_vintage") and _num(b.get("price")):
+        return f"${b['price']:,.2f} at {b.get('retailer')}" + ("" if b.get("in_stock") else " (stock unclear)")
+    if _num(so.get("price")):
+        return f"${so['price']:,.2f} at {so.get('retailer')} (sold out)"
+    return ""
+
+
 def unit_benchmark(price_rec: dict | None) -> tuple[float | None, dict]:
     """Per-bottle (catalog size) retail benchmark.
 
@@ -41,6 +53,16 @@ def unit_benchmark(price_rec: dict | None) -> tuple[float | None, dict]:
     """
     if not price_rec:
         return None, {}
+    # Primary benchmark: the current release (reliable, widely listed). Exact-vintage
+    # listings are context only, used when no current release could be found.
+    cr = price_rec.get("current_release") or None
+    if cr and cr.get("in_stock") is not False:
+        p = min([v for v in (_num(cr.get("price")), _num(cr.get("discount_price"))) if v] or [None], key=lambda x: x or 9e9)
+        if p:
+            tag = "current release " + str(cr.get("vintage") or "")
+            if price_rec.get("size_proxy"):
+                tag += " (size scaled)"
+            return p, {**cr, "basis": tag.strip()}
     best = price_rec.get("best") or None
     if best is not None and best.get("in_stock") is False:
         # A 'best' the agent couldn't confirm in stock is only a listing price: demote it.
@@ -84,7 +106,9 @@ def score_lots(lots: list[dict], prices: dict[str, dict], factor: float = 1.30,
             pr = prices.get(b["key"])
             unit, best = unit_benchmark(pr)
             conf = pr.get("confidence") if pr else None
-            proxy = bool(best) and best.get("basis") != "active exact"
+            # "fallback" = neither a current-release price nor an in-stock exact-vintage listing
+            proxy = bool(best) and not (best.get("basis", "").startswith("current release")
+                                        or best.get("basis", "").startswith("active exact"))
             line_retail = unit * b["qty"] if unit else None
             if line_retail:
                 retail_total += line_retail
@@ -102,6 +126,7 @@ def score_lots(lots: list[dict], prices: dict[str, dict], factor: float = 1.30,
                 unit_retail=unit, line_retail=line_retail,
                 retailer=best.get("retailer") if best else None, retail_url=best.get("url") if best else None,
                 basis=best.get("basis") if best else None,
+                exact_vintage_price=_exact_context(pr),
                 retail_vintage=best.get("vintage") if best else None,
                 evidence=best.get("evidence") if best else None,
                 flags=(best.get("flags") if best else []) or [],

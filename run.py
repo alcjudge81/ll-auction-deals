@@ -79,7 +79,7 @@ def cmd_triage_queue(a):
     todo = {}
     for aid in a.auctions:
         for e in pricing_queue(json.loads((DATA / f"{aid}_lots.json").read_text())):
-            if e["key"] not in tri:
+            if e["key"] not in tri or not tri[e["key"]].get("cr"):   # re-estimate pre-current-release entries
                 todo.setdefault(e["key"], e)
     tdir = DATA / "triage_in"
     tdir.mkdir(exist_ok=True)
@@ -199,8 +199,8 @@ def cmd_candidates(a):
 
     def fresh(k):
         # priced wines are reused for --max-age-days; wines nobody could price are retried after 2 days
-        if k not in cache:
-            return False
+        if k not in cache or "current_release" not in cache[k]:
+            return False   # never priced, or priced before current release became the benchmark
         t = datetime.fromisoformat(cache[k]["checked_at"])
         return t >= (cutoff if cache[k].get("confidence") not in (None, "none") else retry_cutoff)
     cands = []

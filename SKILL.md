@@ -28,10 +28,13 @@ chat summary.
 
 - Identify what is in a lot **only from the Lot Details text** (the API `description`
   field), never from the lot title or images. The parser does this.
-- The retail benchmark is the **lowest price at a trustworthy, active US retailer** for the
-  exact wine, vintage and size. Wine-Searcher averages, Vivino, CellarTracker and auction
-  results are never the benchmark. Fallbacks (a neighbouring in-stock vintage, a sold-out
-  exact-vintage listing, a winery release price) are allowed but flagged.
+- The retail benchmark is the **current release** of the same wine and size: the lowest
+  price at a trustworthy, in-stock US retailer for its most recent vintage(s). Alex prefers
+  it because current-release pricing is widely listed and reliable, while old-vintage
+  listings are thin and idiosyncratic. Exact-vintage prices are recorded and shown as
+  context, not as the benchmark. Wine-Searcher averages, Vivino, CellarTracker and auction
+  results are never the benchmark. Only when no current release exists: the exact vintage
+  in stock, then flagged fallbacks (neighbouring vintage, sold-out listing, winery release).
 - Only create scheduled tasks for **auctions Alex names**. Never pick auctions on your own.
 - Never bid, register or sign in on Leland Little. This tool only reads.
 

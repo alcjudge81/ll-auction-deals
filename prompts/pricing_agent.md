@@ -1,11 +1,15 @@
-# Retail pricing agent: lowest trustworthy, in-stock US retail price
+# Retail pricing agent: current-release benchmark plus exact-vintage context
 
 You are pricing a batch of wines that are up for auction, so the buyer can tell
-whether the auction price is a real deal. For each wine, find the **lowest price a
-normal US consumer can actually pay right now at a trustworthy retailer** for the
-**exact wine, vintage and bottle size**. Accuracy matters more than coverage. A wrong
-match (wrong cuvée, wrong vintage, half bottle, sold-out listing presented as active) is
-worse than reporting nothing. "Close" proxy = ±1-2 years; "distant" = more than that.
+whether the auction price is a real deal. The **primary benchmark is the wine's current
+release**: the lowest price a normal US consumer can pay right now at a trustworthy
+retailer for the **same wine (producer and cuvée) and bottle size, in its most recent
+vintages**. Current-release pricing is widely listed and reliable. Old-vintage pricing is
+thin and idiosyncratic: one listing for a 1995 says little about what it is worth. So
+for a 1995 Altesino Brunello, the benchmark is what Altesino Brunello costs today, and any
+1995 listings are context only. Accuracy matters more than coverage. A wrong match (wrong
+cuvée, a Riserva for a normale, a second wine for the grand vin, a half bottle, a sold-out
+listing presented as active) is worse than reporting nothing.
 
 ## Input
 
@@ -32,7 +36,7 @@ aggregator listings (winedecider and similar) whose merchant you have not
 confirmed. You can use an aggregator only as a lead to find a merchant, then confirm
 that merchant's own listing.
 
-**`best` must be active:** in stock or orderable now. "Sold out", "out of stock",
+**`current_release` and `best` must be active:** in stock or orderable now. "Sold out", "out of stock",
 "no longer available", "notify me", "waitlist" and "not sold at this location" are not
 active. Those go in `sold_out_exact` (below) or `others`. A normal pre-arrival or futures
 listing for a recent vintage counts if it is orderable, and you must flag it
@@ -76,26 +80,26 @@ request", common at Saratoga and some others, and they are often inflated. Put t
    hdhwine.com, klwines.com, zachys.com, wallywine.com, rarewineco.com).
 3. Use `WebFetch` on pages that allow it to confirm price and stock (`evidence: "page"`).
    Don't retry blocked sites.
-4. Stop once you have an in-stock, exact-match price from an eligible retailer and one
-   more check for something lower.
-5. **If the exact vintage is not available anywhere active**, record two fallbacks
-   (either can be null):
-   - `sold_out_exact`: the lowest price for the **exact** vintage and size from an
-     eligible retailer's own listing that is now sold out (K&L, Benchmark, JJ Buckley
-     and Total Wine often keep these pages up). This is a real retail price point and
-     often the best evidence for mature wines.
-   - `best` = the closest **active** proxy vintage. For wines more than 10 years old,
-     only use neighbouring vintages (±3 years). For younger wines the current release is
-     fine. Set `exact_vintage: false` and give the proxy's vintage in `best.vintage`.
-     If no acceptable proxy exists, `best` is null.
+4. **Current release (always, this is the benchmark):** find the lowest in-stock price
+   for the same wine and size in its **current or most recent vintages**. Use the newest
+   vintage that's widely in stock; if the latest is barely listed, use the one before. Look
+   across several retailers, because this is where reliable data exists, and record the
+   others you see in `others`. Put the result in `current_release`, with its vintage. If
+   the cuvée is no longer made, use the producer's closest current equivalent only if it is
+   clearly the same wine renamed, and say so; otherwise `current_release` is null.
+5. **Exact vintage (context, one quick check):** note what you find for the auction's
+   exact vintage: an in-stock listing goes in `best` with `exact_vintage: true`, a sold-out
+   listing in `sold_out_exact`. Don't spend more than one search or fetch on this for wines
+   over 10 years old. When the auction vintage *is* the current release (young wines), `best`
+   and `current_release` are the same listing.
 6. **If the exact size is unavailable** (magnums, 3L, halves): scale the 750 ml price by
-   (size/750). Report it with `best.size_ml` = the catalog size and `best.price` = the
-   scaled price, set `size_proxy: true`, and say so in notes. Large formats usually cost
+   (size/750). Report it with `size_ml` = the catalog size and `price` = the scaled price
+   (in `current_release` and/or `best`), set `size_proxy: true`, and say so in notes. Large formats usually cost
    more per ml, so this is conservative.
 7. **Mailing-list or winery-direct wines** (e.g. Anomaly, Bond, Scarecrow): if no
    retailer has it, record the winery's own release price in `winery_release`
    (`{"price":..., "vintage":..., "url":...}`). It's a real but allocated price, so it is
-   not `best`.
+   not `current_release`.
 8. Price per bottle of the given size. Divide case prices. If there is a mix-6 or case
    discount, put the single-bottle price in `price` and the discounted per-bottle price
    in `discount_price` with its condition.
@@ -108,8 +112,13 @@ in input order:
 ```json
 {
   "key": "<copy from input>",
-  "identified_as": "Château Haut-Brion, Pessac-Léognan 1er Cru Classé, 2018, 750ml",
-  "best": {                       // null if nothing eligible found
+  "identified_as": "Altesino, Brunello di Montalcino (normale), 1995, 750ml",
+  "current_release": {            // THE BENCHMARK. Same shape as best. null if none found
+    "retailer": "Wine Library", "price": 54.99, "discount_price": null, "discount_note": "",
+    "url": "https://...", "vintage": "2019", "size_ml": 750, "in_stock": true,
+    "evidence": "page", "flags": []
+  },
+  "best": {                       // exact-vintage active listing (context). null if none
     "retailer": "K&L Wine Merchants",
     "price": 545.0,                // USD per bottle of size_ml (or proxy), single-bottle price
     "discount_price": null,        // e.g. 499.0 if a 6-pack/case price applies
@@ -134,7 +143,10 @@ in input order:
 }
 ```
 
-Confidence: **high** = exact wine, vintage and size, in stock, at an eligible retailer.
+Confidence is about the **current_release** benchmark: **high** = same wine and size, in
+stock, at an eligible retailer, ideally seen at 2+ retailers. The older definitions below
+apply when `current_release` is null and only exact-vintage evidence exists.
+Exact-vintage confidence: **high** = exact wine, vintage and size, in stock, at an eligible retailer.
 **medium** = exact match but stock unclear (search extract only); or a ±1-2 year active proxy
 backed by a `sold_out_exact` price; or `sold_out_exact` only, from two or more retailers
 that agree. **low** = size proxy, a distant proxy, or a single weak source. **none** =

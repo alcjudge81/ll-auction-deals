@@ -52,7 +52,7 @@
       <input type="number" id="f-min" min="0" max="100" step="5" placeholder="0">
     </label>
     <label class="check"><input type="checkbox" id="f-risk"> Hide high condition risk</label>
-    <label class="check"><input type="checkbox" id="f-proxy"> Exact-vintage prices only</label>
+    <label class="check"><input type="checkbox" id="f-proxy"> Hide fallback prices</label>
   </div>
 
   <h2 id="verified-heading">Verified against retail</h2>
@@ -101,7 +101,7 @@
     <ul>
       <li><b>All-in</b> = asking bid × 1.30: Leland Little's 20% buyer's premium, about 7.5% Orange County NC sales tax (all alcohol is picked up in Hillsborough), and a small buffer.</li>
       <li><b>Every price is per 750ml.</b> A magnum counts as two 750ml bottles and a half bottle as half of one, for the per-bottle cap, the all-in cost and the retail comparison alike.</li>
-      <li><b>Retail</b> = the lowest price a US consumer can pay now at a trustworthy retailer for the exact wine, vintage and size. Wine-Searcher averages, Vivino and auction results are never used. When the exact vintage isn't in stock anywhere, the lowest of three fallbacks is used and flagged: an in-stock neighbouring vintage, a sold-out listing for the exact vintage, or the winery's release price.</li>
+      <li><b>Retail</b> = the lowest price a US consumer can pay now at a trustworthy retailer for the <b>current release</b> of the same wine, in the same bottle size. Current-release prices are widely listed and reliable, while old-vintage listings are thin and idiosyncratic, so what the auction's own vintage sells for is shown in the lot detail as context only. Wine-Searcher averages, Vivino and auction results are never used. If no current release can be found, the exact vintage's in-stock price is used. Failing that, the lowest of a neighbouring vintage, a sold-out listing or the winery's release price is used, and flagged as a fallback.</li>
       <li><b>Verdict</b>: Strong = 40%+ below retail with medium or high price confidence and minor condition risk at most. Good = 25%+. Marginal = 10-25%. Risky condition = 25%+ below retail, but with a fill, ullage or seepage flag that makes it a gamble. Partial = not every bottle in a mixed lot could be priced, so the % below counts only the priced bottles and is a floor.</li>
       <li><b>Condition</b> comes from the Lot Details codes, using Leland Little's Alcohol Terms Index: fill levels, ullage in cm, seepage and protruding or depressed corks.</li>
       <li>Only the Lot Details text is used to identify what is in a lot, never the lot title or photos.</li>

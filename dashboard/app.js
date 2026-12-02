@@ -119,13 +119,13 @@
     const wrap = document.createElement('div'); wrap.className = 'tw';
     const t = document.createElement('table'); t.setAttribute('data-source', 'lines'); t.setAttribute('data-row-key', 'line_id');
     const head = t.createTHead().insertRow();
-    [['vintage', 'Vintage'], ['wine', 'Wine (from Lot Details)'], ['qty', 'Qty'], ['size_ml', 'ml'], ['condition', 'Condition'], ['retail_per_750', 'Retail /750ml'], ['retailer', 'Source'], ['basis', 'Price basis'], ['confidence', 'Confidence'], ['price_notes', 'Notes']]
+    [['vintage', 'Vintage'], ['wine', 'Wine (from Lot Details)'], ['qty', 'Qty'], ['size_ml', 'ml'], ['condition', 'Condition'], ['retail_per_750', 'Retail /750ml'], ['retailer', 'Source'], ['basis', 'Price basis'], ['exact_vintage_price', 'This vintage (context)'], ['confidence', 'Confidence'], ['price_notes', 'Notes']]
       .forEach(([f, l]) => { const th = document.createElement('th'); th.setAttribute('data-field', f); th.textContent = l; if (['qty', 'size_ml', 'retail_per_750'].includes(f)) th.className = 'n'; head.append(th); });
     const tb = t.createTBody();
     for (const ln of L.data.filter((x) => x.lot_id === s.sel)) {
       const tr = document.createElement('tr'); tr.setAttribute('data-key', encodeURIComponent(ln.line_id));
       tr.append(td(ln.vintage), td(ln.wine, 'wine'), td(String(ln.qty), 'n'), td(String(ln.size_ml), 'n'), td(ln.condition || '—'),
-        td(money2(ln.retail_per_750), 'n'), td(ln.retailer ? link(ln.retail_url, ln.retailer) : '—'), td(ln.basis || '—'), td(ln.confidence || '—'), td(ln.price_notes || ''));
+        td(money2(ln.retail_per_750), 'n'), td(ln.retailer ? link(ln.retail_url, ln.retailer) : '—'), td(ln.basis || '—'), td(ln.exact_vintage_price || '—'), td(ln.confidence || '—'), td(ln.price_notes || ''));
       tb.append(tr);
     }
     wrap.append(t); box.append(wrap);
