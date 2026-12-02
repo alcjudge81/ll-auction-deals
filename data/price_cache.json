@@ -4369,49 +4369,74 @@
  },
  "1989|chateau la fleur de gay pomerol|750": {
   "key": "1989|chateau la fleur de gay pomerol|750",
-  "identified_as": "Chateau La Fleur de Gay, Pomerol, 1989, 750ml",
+  "identified_as": "Chateau La Fleur de Gay, Pomerol (prestige cuvee of Chateau La Croix de Gay, not La Croix de Gay itself), 1989, 750ml",
+  "current_release": {
+   "retailer": "Millesima USA",
+   "price": 81.67,
+   "discount_price": null,
+   "discount_note": "sold as case of 6 x 750ml ($490.00)",
+   "url": "https://www.millesima-usa.com/chateau-la-fleur-de-gay-2024.html",
+   "vintage": "2024",
+   "size_ml": 750,
+   "in_stock": true,
+   "evidence": "page",
+   "flags": [
+    "pre_arrival",
+    "case_only"
+   ]
+  },
   "best": null,
   "exact_vintage": false,
   "sold_out_exact": {
-   "retailer": "K&L Wine Merchants",
-   "price": 249.99,
-   "url": "https://www.klwines.com/Products/i?i=950549",
-   "note": "sold out; waiting-list listing still up"
+   "retailer": "Flatiron Wines (NYC)",
+   "price": 189.99,
+   "url": "https://nyc.flatiron-wines.com/products/chateau-la-fleur-de-gay-pomerol-1989-ac-bravo0726-a",
+   "note": "1989, 750ml; sold out, listing still up. K&L also lists 1989 at $249.99, out of stock (waitlist)."
   },
   "winery_release": null,
   "size_proxy": false,
   "others": [
+   {
+    "retailer": "Millesima USA",
+    "price": 109.0,
+    "vintage": "2023",
+    "size_ml": 750,
+    "in_stock": true,
+    "url": "https://www.millesima-usa.com/chateau-la-fleur-de-gay-2023.html",
+    "note": "pre-arrival 2-4 months, case of 6 only; 2022 same $109, 2020 $110; 2025 futures $91.96"
+   },
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": 105.95,
+    "vintage": "2023",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.saratogawine.com/product/chateau-la-fleur-de-gay-pomerol-2023-750ml/",
+    "note": "pre-arrival 4-8 months, case of 6 only; 2022 $108.95, 2020 $109.95; not counted"
+   },
+   {
+    "retailer": "Benchmark Wine Group",
+    "price": 99.0,
+    "vintage": "2008",
+    "size_ml": 750,
+    "in_stock": true,
+    "url": "https://www.benchmarkwine.com/products/43259-la-fleur-de-gay-2008",
+    "note": "only truly in-stock bottle seen; 2020 6-pack $854 (~$142/btl) pre-arrival; all 1986-1995 listings out of stock, no price"
+   },
    {
     "retailer": "K&L Wine Merchants",
     "price": 249.99,
     "vintage": "1989",
     "size_ml": 750,
     "in_stock": false,
-    "url": "https://www.klwines.com/Products/i?i=950549"
-   },
-   {
-    "retailer": "Sokolin",
-    "price": null,
-    "vintage": "1989",
-    "size_ml": 750,
-    "in_stock": null,
-    "url": "https://www.sokolin.com/1989-la-fleur-de-gay",
-    "note": "cross-check (page blocked)"
-   },
-   {
-    "retailer": "Grand Cru Liquid Assets (CA broker)",
-    "price": 199.0,
-    "vintage": "1989",
-    "size_ml": 750,
-    "in_stock": false,
-    "url": "https://grandcruliquidassets.com/products/la-fleur-de-gay-1989-750ml",
-    "note": "broker, sold out, price on request; metadata price only"
+    "url": "https://www.klwines.com/Products/i?i=950549",
+    "note": "out of stock, waitlist"
    }
   ],
-  "sanity_range": "",
-  "confidence": "low",
-  "notes": "Only a sold-out K&L price ($249.99); no active exact or +/-3 proxy found (Benchmark oldest is 2005).",
-  "checked_at": "2026-12-02T14:58:50.459484+00:00"
+  "sanity_range": "Recent vintages (2020-2023) ~$105-110/btl pre-arrival at Millesima USA and Saratoga; 1989 last retail $190-250 (sold out)",
+  "confidence": "medium",
+  "notes": "Cuvee still made under the La Fleur de Gay name (2025 futures offered). No recent vintage is in stock for immediate shipment at US retailers seen; benchmark is a pre-arrival case-of-6 price for the lighter 2024, with 2022/2023 at ~$106-109. No in-stock 1985-1995 bottle found at any US retailer.",
+  "checked_at": "2026-12-02T15:52:35.404857+00:00"
  },
  "1991|chateau lafleur pensees pomerol|750": {
   "key": "1991|chateau lafleur pensees pomerol|750",
