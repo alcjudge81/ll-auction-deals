@@ -99,7 +99,8 @@ URL.
    `164d2a51-c631-4517-99c9-12cf83eb28e7`): upload_asset both files, then db_write `update`
    on `datasets/lots` and `datasets/lines` with the new `source.url` and
    `updated: {at, by}` (read each first for `ifVersion`). Then read
-   `data/users/<id from db_whoami>/check` and `runs` and fix anything that failed.
+   `data/users/<id from db_whoami>/check` and `runs` and fix anything that failed. If the
+   artifact tools aren't available in this session, skip this step and say so in the report.
 8. **Save the new prices.**
    - **If you can push** (a chat with the repo attached): commit `data/price_cache.json` and
      `data/triage_cache.json` (not the harvest files) and push. If you merged any Drive
