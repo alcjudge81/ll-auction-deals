@@ -1587,7 +1587,21 @@
  },
  "1989|chateau bouscaut pessac leognan|750": {
   "key": "1989|chateau bouscaut pessac leognan|750",
-  "identified_as": "Ch\u00e2teau Bouscaut Rouge, Pessac-L\u00e9ognan Grand Cru Class\u00e9 de Graves, 1989, 750ml",
+  "identified_as": "Chateau Bouscaut rouge (grand vin), Pessac-Leognan Cru Classe, 1989, 750ml",
+  "current_release": {
+   "retailer": "Saratoga Wine Exchange",
+   "price": 37.2,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://www.saratogawine.com/product/chateau-bouscaut-pessac-leognan-rouge-2020-750ml-3/",
+   "vintage": "2020",
+   "size_ml": 750,
+   "in_stock": null,
+   "evidence": "page",
+   "flags": [
+    "stock_unconfirmed"
+   ]
+  },
   "best": null,
   "exact_vintage": false,
   "sold_out_exact": null,
@@ -1595,19 +1609,46 @@
   "size_proxy": false,
   "others": [
    {
-    "retailer": "Total Wine",
-    "price": null,
-    "vintage": "unknown",
+    "retailer": "Saratoga Wine Exchange",
+    "price": 46.95,
+    "vintage": "2022",
     "size_ml": 750,
     "in_stock": null,
-    "url": "https://www.totalwine.com/wine/brand/chateau-bouscaut?viewall=true&pageSize=24&aty=1%2C1%2C1%2C1",
-    "note": "brand page surfaced for a 1989 search; verify in browser"
+    "url": "https://www.saratogawine.com/product/chateau-bouscaut-pessac-leognan-rouge-2022-750ml/",
+    "note": "pre-arrival 4-8 months, case of 12 only"
+   },
+   {
+    "retailer": "Millesima USA",
+    "price": null,
+    "vintage": "2020",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.millesima-usa.com/chateau-bouscaut-2020.html",
+    "note": "out of stock"
+   },
+   {
+    "retailer": "wine.com",
+    "price": null,
+    "vintage": "2020",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.wine.com/product/chateau-bouscaut-2020/1431994",
+    "note": "cross-check"
+   },
+   {
+    "retailer": "K&L Wine Merchants",
+    "price": null,
+    "vintage": "2020",
+    "size_ml": 750,
+    "in_stock": null,
+    "url": "https://www.klwines.com/p/2020-bouscaut-pessac-leognan/1656946",
+    "note": "cross-check; page not fetchable"
    }
   ],
   "sanity_range": "",
-  "confidence": "none",
-  "notes": "Assumed rouge (catalog does not say blanc). Saratoga, Millesima USA and HDH have no 1986-1992 Bouscaut. Search budget ran out mid-task.",
-  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+  "confidence": "medium",
+  "notes": "Rouge, not blanc (Bouscaut blanc lists ~$45-53). Current-release benchmark is a single-bottle Saratoga listing without a pre-arrival tag but stock not explicitly confirmed; 1989 exact vintage not checked (time limit).",
+  "checked_at": "2026-12-02T15:49:38.230314+00:00"
  },
  "1982|chateau calon segur st estephe|750": {
   "key": "1982|chateau calon segur st estephe|750",
@@ -1781,7 +1822,21 @@
  },
  "1989|chateau de fieuzal pessac leognan|750": {
   "key": "1989|chateau de fieuzal pessac leognan|750",
-  "identified_as": "Chateau de Fieuzal (rouge), Pessac-Leognan Cru Classe de Graves, 1989, 750ml",
+  "identified_as": "Chateau de Fieuzal rouge (grand vin), Pessac-Leognan, 1989, 750ml",
+  "current_release": {
+   "retailer": "Saratoga Wine Exchange",
+   "price": 44.89,
+   "discount_price": null,
+   "discount_note": "",
+   "url": "https://www.saratogawine.com/product/chateau-de-fieuzal-pessac-leognan-rouge-2022-750ml-2/",
+   "vintage": "2022",
+   "size_ml": 750,
+   "in_stock": null,
+   "evidence": "page",
+   "flags": [
+    "stock_unconfirmed"
+   ]
+  },
   "best": null,
   "exact_vintage": false,
   "sold_out_exact": null,
@@ -1789,46 +1844,46 @@
   "size_proxy": false,
   "others": [
    {
-    "retailer": "K&L Wine Merchants",
-    "price": null,
-    "vintage": "1989",
+    "retailer": "Saratoga Wine Exchange",
+    "price": 43.83,
+    "vintage": "2020",
     "size_ml": 750,
     "in_stock": null,
-    "url": "https://shop.klwines.com/products/details/950431",
-    "note": "verify in browser; K&L page would not fetch, so price and stock are unknown"
+    "url": "https://www.saratogawine.com/product/chateau-de-fieuzal-pessac-leognan-2020-750ml-2/",
+    "note": "single bottle, no pre-arrival tag"
+   },
+   {
+    "retailer": "Millesima USA",
+    "price": 59.99,
+    "vintage": "2018",
+    "size_ml": 750,
+    "in_stock": true,
+    "url": "https://www.millesima-usa.com/chateau-de-fieuzal-2018.html",
+    "note": "in stock (red)"
    },
    {
     "retailer": "Benchmark Wine Group",
-    "price": null,
-    "vintage": "1989",
-    "size_ml": 750,
-    "in_stock": false,
-    "url": "https://www.benchmarkwine.com/products/8274-fieuzal-1989",
-    "note": "out of stock; no price shown"
-   },
-   {
-    "retailer": "Sokolin",
-    "price": null,
-    "vintage": "1989",
+    "price": 64.5,
+    "vintage": "2020",
     "size_ml": 750,
     "in_stock": null,
-    "url": "https://www.sokolin.com/1989-de-fieuzal",
-    "note": "verify in browser"
+    "url": "https://www.benchmarkwine.com/products/156964-fieuzal-2020-6-pack",
+    "note": "6-pack $387, pre-arrival 6-8 weeks"
    },
    {
-    "retailer": "Saratoga Wine Exchange",
-    "price": null,
-    "vintage": "1989",
-    "size_ml": 1500,
+    "retailer": "K&L Wine Merchants",
+    "price": 40.0,
+    "vintage": "2020",
+    "size_ml": 750,
     "in_stock": false,
-    "url": "https://www.saratogawine.com/product/chateau-de-fieuzal-pessac-leognan-1989-1-5ltr/",
-    "note": "magnum; out of stock, pre-arrival case-only listing with no price"
+    "url": "https://shop.klwines.com/products/details/1713421",
+    "note": "out of stock; 'previously $40'"
    }
   ],
   "sanity_range": "",
-  "confidence": "none",
-  "notes": "No active or priced US listing found for the exact vintage or a 1986-1992 proxy. Saratoga has no red Fieuzal older than 2009. Search budget ran out before more could be checked; the K&L and Sokolin listings are worth checking by hand.",
-  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+  "confidence": "medium",
+  "notes": "Rouge, not blanc (Fieuzal blanc ~$69-79). Recent red vintages cluster $44-60 across Saratoga/Millesima/Benchmark; Saratoga stock not explicitly confirmed. 1989 exact vintage not checked (time limit).",
+  "checked_at": "2026-12-02T15:49:38.230314+00:00"
  },
  "1982|chateau grand puy lacoste pauillac|750": {
   "key": "1982|chateau grand puy lacoste pauillac|750",
@@ -1955,17 +2010,28 @@
  },
  "1985|chateau la croix pomerol|750": {
   "key": "1985|chateau la croix pomerol|750",
-  "identified_as": "Chateau La Croix (Joseph Janoueix), Pomerol, 1985, 750ml (not La Croix de Gay, La Croix du Casse, La Croix St-Georges or La Croix-Taillefer)",
+  "identified_as": "Chateau La Croix (Janoueix), Pomerol grand vin, 1985, 750ml",
+  "current_release": null,
   "best": null,
   "exact_vintage": false,
   "sold_out_exact": null,
   "winery_release": null,
   "size_proxy": false,
-  "others": [],
+  "others": [
+   {
+    "retailer": "Saratoga Wine Exchange",
+    "price": null,
+    "vintage": "2017",
+    "size_ml": 750,
+    "in_stock": false,
+    "url": "https://www.saratogawine.com/product/chateau-la-croix-pomerol-2017-750ml/",
+    "note": "out of stock, 'notify me'; no price shown"
+   }
+  ],
   "sanity_range": "",
   "confidence": "none",
-  "notes": "No US retail listing found for this vintage or for 1982-1988. Only EU auction and marketplace listings turned up, and wine.com's 2015 is too far off to use. Search budget ran out before more checks.",
-  "checked_at": "2026-11-28T17:50:49.306540+00:00"
+  "notes": "Thin US distribution: no active US retail listing found for any recent vintage of Chateau La Croix (only La Croix de Gay / du Casse / St-Georges / Toulifaut, which are different wines); iDealwine (France) carries it but is not eligible.",
+  "checked_at": "2026-12-02T15:49:38.230314+00:00"
  },
  "2019|chateau lafleur pomerol|3000": {
   "key": "2019|chateau lafleur pomerol|3000",
