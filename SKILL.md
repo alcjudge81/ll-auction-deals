@@ -68,7 +68,8 @@ only `requests`.
 All commands run from the repo root. `<ids>` are the numeric auction ids at the end of each
 URL.
 
-1. **Harvest and parse** (about a minute per auction):
+1. **Harvest and parse** (about a minute per auction; always harvest fresh, because the
+   cap filter in steps 2-3 uses the current asking bids):
    `python run.py harvest <url> [<url> ...]`
    This pulls every lot's Lot Details, asking bid, high bid and bid count from Leland
    Little's JSON API and parses each line (vintage, wine, quantity, size, fill/ullage,
@@ -77,8 +78,10 @@ URL.
 2. **Triage (cheap, no web):** `python run.py triage-queue <ids>`. For each batch file in
    `data/triage_in/`, launch one background general-purpose agent: "Read
    prompts/triage_agent.md and follow it exactly. Input: data/triage_in/tNN.json. Output:
-   data/triage_out/tNN.json." Wines already in `data/triage_cache.json` are skipped, so
-   repeat runs cost almost nothing here. Wait for every agent to finish.
+   data/triage_out/tNN.json." Pass `--max-per-btl` if Alex set a different cap: lots already
+   over the cap at the current asking bid are skipped (asks only rise, so they can never come
+   back under it). Wines already in `data/triage_cache.json` are skipped too, so repeat runs
+   cost almost nothing here. Wait for every agent to finish.
 3. **Pick candidates:** `python run.py merge` (folds triage into the cache), then
    `python run.py candidates <ids> --max-per-btl 80 --threshold 0.20 --max-wines 45`.
    This keeps lots under the cap whose rough estimate says they could be 20% or more below
@@ -98,6 +101,9 @@ URL.
    `"<producer> <cuvée> <vintage>"`. For an exact wine, vintage and size match, record it:
    `python run.py add-price "<key>" "wine.com" <price> --stock yes|no|unknown --url <url>`.
    A lower in-stock price becomes the benchmark, and a sold-out one is kept as a reference.
+   **Stop early:** do the first 3 searches. If none of them shows a price in its page text
+   (only titles and links, which is what scheduled runs usually get), skip the rest of this
+   step and say so in one line of the report.
    These extracts are cached copies of unknown age, and Total Wine prices vary by store.
 6. **Score and export:** for each id, `python run.py score <id> --max-per-btl 80`, then
    `python run.py export "<id>=<Short name (date)>" ... --max-per-btl 80`. This writes

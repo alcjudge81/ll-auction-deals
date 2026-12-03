@@ -77,8 +77,16 @@ def cmd_harvest(a):
 def cmd_triage_queue(a):
     tri = load_triage()
     todo = {}
+    skipped = 0
     for aid in a.auctions:
-        for e in pricing_queue(json.loads((DATA / f"{aid}_lots.json").read_text())):
+        lots = json.loads((DATA / f"{aid}_lots.json").read_text())
+        if a.max_per_btl:
+            # asking bids only go up, so a lot already over the per-750ml cap can never come back under it
+            keep = [L for L in lots if not (L.get("btl_equiv") and L.get("ask")
+                                            and L["ask"] * a.factor / L["btl_equiv"] > a.max_per_btl)]
+            skipped += len(lots) - len(keep)
+            lots = keep
+        for e in pricing_queue(lots):
             if e["key"] not in tri or not tri[e["key"]].get("cr"):   # re-estimate pre-current-release entries
                 todo.setdefault(e["key"], e)
     tdir = DATA / "triage_in"
@@ -89,7 +97,8 @@ def cmd_triage_queue(a):
     for i in range(0, len(L), a.batch):
         (tdir / f"t{i // a.batch:02d}.json").write_text(json.dumps(
             [{k: e[k] for k in ("key", "vintage", "wine", "size_ml")} for e in L[i:i + a.batch]], indent=0))
-    print(f"{len(L)} wines need a triage estimate -> {len(list(tdir.glob('*.json')))} batches in {tdir}")
+    print(f"{len(L)} wines need a triage estimate -> {len(list(tdir.glob('*.json')))} batches in {tdir}"
+          + (f" ({skipped} lots skipped: already over ${a.max_per_btl:g} per 750ml all-in)" if skipped else ""))
 
 
 def cmd_add_price(a):
@@ -284,6 +293,7 @@ if __name__ == "__main__":
     x.add_argument("--vintage", default="")
     x = s.add_parser("harvest"); x.add_argument("urls", nargs="+")
     x = s.add_parser("triage-queue"); x.add_argument("auctions", nargs="+"); x.add_argument("--batch", type=int, default=125)
+    x.add_argument("--max-per-btl", type=float, default=DEFAULT_MAX_PER_BTL); x.add_argument("--factor", type=float, default=1.30)
     x = s.add_parser("candidates"); x.add_argument("auctions", nargs="+"); x.add_argument("--threshold", type=float, default=0.20)
     x.add_argument("--max-wines", type=int, default=0); x.add_argument("--batch", type=int, default=10)
     x.add_argument("--max-per-btl", type=float, default=DEFAULT_MAX_PER_BTL, help="all-in $/750ml cap; 0 = no cap")

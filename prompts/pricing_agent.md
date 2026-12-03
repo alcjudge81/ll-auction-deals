@@ -72,6 +72,10 @@ request", common at Saratoga and some others, and they are often inflated. Put t
    for traps: second wines vs. the grand vin (e.g. Pavillon Rouge vs. Château Margaux),
    Riserva vs. normale, single-vineyard vs. estate bottlings, "Reserve" tiers, half
    bottles, magnums, and US vs. EU labels.
+   **A named cuvée is a different wine.** If the listing's name has a word the Lot Details
+   don't (e.g. "Quintessence", "Vieilles Vignes", "Cuvée Prestige", "Reserve", "Special
+   Selection", "Grand Cuvée"), it is not a match, even from the same producer and vineyard,
+   and its price must not be the benchmark. Prestige bottlings often cost 2-3× the regular one.
 2. First try direct fetches (Benchmark search, the Saratoga producer page). Then, if
    needed, run `WebSearch` with `mode: "standard"`, e.g. `"<producer> <cuvée> <vintage> price"`,
    or one search restricted with `allowed_domains` to preferred retailers, e.g.
