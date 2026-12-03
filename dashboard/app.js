@@ -81,7 +81,7 @@
       const tr = document.createElement('tr'); tr.className = 'row' + (s.sel === r.lot_id ? ' sel' : ''); tr.setAttribute('data-key', encodeURIComponent(r.lot_id));
       tr.append(td(link(r.url, String(r.lot))), td(r.wine, 'wine'), td(r.rp_vintage || '—'), td(String(r.bottles), 'n'), td(money(r.ask), 'n'),
         td(money2(r.all_in_per_btl), 'n'), td(money2(r.retail_per_btl), 'n'), td(pct(r.discount), 'n'), td(money(r.max_bid), 'n'),
-        td(pill(r.tier, 't-' + String(r.tier).split(' ')[0])), td(r.confidence + (r.proxy === 'yes' ? ' · fallback price' : '') + (+r.coverage < 100 ? ` · ${r.coverage}% priced` : '')),
+        td(pill(r.tier, 't-' + String(r.tier).split(' ')[0])), td(r.confidence + (r.proxy === 'yes' ? ' · fallback price' : '') + (+r.coverage < 100 ? ` · ${r.coverage}% priced at a retailer` : '') + (+r.estimated > 0 ? ` · ${r.estimated}% rough estimate` : '')),
         td(r.condition_risk === 'none' ? '—' : r.condition_risk, 'risk-' + r.condition_risk));
       tr.addEventListener('click', (e) => { if (e.target.closest('a')) return; window.llState.sel = r.lot_id; window.llRedraw(); });
       tb.append(tr);

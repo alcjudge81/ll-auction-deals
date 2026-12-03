@@ -253,7 +253,7 @@ def cmd_score(a):
     chart_path = DATA / "rp_vintage_chart.json"
     chart = json.loads(chart_path.read_text()) if chart_path.exists() else None
     scored = score_lots(lots, load_cache(), factor=a.factor, target_discount=a.target,
-                        max_per_btl=a.max_per_btl or None, rp_chart=chart)
+                        max_per_btl=a.max_per_btl or None, rp_chart=chart, triage=load_triage())
     tri = load_triage()
     by_lot = {L["lot"]: L for L in lots}
     for r in scored:

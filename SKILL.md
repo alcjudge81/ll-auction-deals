@@ -125,7 +125,8 @@ URL.
      `application/json`, `disableConversionToGoogleType: true`, and `base64Content` set to
      a file reference (`sha256:<hex>:<absolute path>`; get the hex with `sha256sum`). Say
      in your report that new prices are waiting in Drive.
-9. **Report in chat:** the top 5-10 lots by % below retail with Strong or Good verdicts:
+9. **Report in chat:** the top 5-10 lots by % below retail with Strong or Good verdicts, plus any
+   Partial lot that would rank among them (say which bottles are estimated):
    lot number and link, wine, all-in per 750ml, retail per 750ml, % below, max bid, and any
    condition or fallback-price caveat. End with the dashboard link card.
 
@@ -189,5 +190,8 @@ the rating (e.g. "96R") in the **Vintage (RP)** column of the dashboard and in t
   Benchmark Wine Group, Saratoga, Flatiron, JJ Buckley, Total Wine Concierge, Wine Access
   and many shops load fine. Never try to get around a CAPTCHA.
 - Rough triage estimates are leads, not prices. The dashboard shows them separately.
-- Mixed lots are priced line by line. If some lines can't be priced, the lot is "Partial"
-  and its % below is a floor.
+- Mixed lots are priced line by line. A bottle with no retailer listing is never valued at
+  zero: `score` falls back to the low end of its triage estimate (flagged "rough estimate"),
+  and the lot is "Partial". If a bottle has no estimate either, the lot's % below and max bid
+  are left blank. In reports, list Partial lots whose estimated bottles are the valuable ones
+  (e.g. a grand cru alongside village wine) and say which bottles are estimated.

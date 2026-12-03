@@ -25,7 +25,7 @@ def load_lots(path: str | Path) -> list[dict]:
         recs = data["lots"] if isinstance(data, dict) and "lots" in data else data
         for r in recs:
             lots.append(dict(lot=int(r["lot"]), id=int(r["id"]), ask=r.get("ask"), high=r.get("high"),
-                             bids=r.get("bids") or 0, desc=r["desc"], open=r.get("open"),
+                             bids=r.get("bids") or 0, desc=r["desc"], title=r.get("title") or "", open=r.get("open"),
                              sold=r.get("sold"), passed=r.get("passed")))
     for L in lots:
         p = parse_lot(L["lot"], L["desc"])

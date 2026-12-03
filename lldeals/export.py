@@ -20,17 +20,19 @@ def export(auctions: dict[str, str], data_dir: Path, out_dir: Path, factor: floa
                 skipped[name] = skipped.get(name, 0) + 1
                 continue
             t = r.get("triage") or {}
-            verified = r["retail_total"] is not None
+            # verified = at least one bottle priced at a real retailer (estimates alone don't count)
+            verified = r["retail_total"] is not None and r["coverage"] > 0
             lid = f"{aid}-{r['lot']}"
             first = r["lines"][0] if r["lines"] else {}
             lots_rows.append(dict(
                 lot_id=lid, auction=name, lot=r["lot"], url=r["url"],
-                wine=r["summary"] if r["is_mixed"] else f"{first.get('vintage','')} {first.get('wine','')}".strip(),
+                wine=r["summary"],
                 mixed="yes" if r["is_mixed"] else "no", bottles=r["btl_equiv"],
                 ask=r["ask"], bids=r["bids"] or 0, all_in=r["all_in"], all_in_per_btl=r["all_in_per_btl"],
                 retail_total=r["retail_total"], retail_per_btl=r["retail_per_btl"],
                 discount=round(r["discount"] * 100, 1) if r["discount"] is not None else None,
-                coverage=round(r["coverage"] * 100), max_bid=r["max_bid_for_target"],
+                coverage=round(r["coverage"] * 100), estimated=round((r.get("estimated_share") or 0) * 100),
+                max_bid=r["max_bid_for_target"],
                 tier=r["tier"] if verified else "Not verified",
                 confidence=r["confidence"] if verified else "",
                 proxy="yes" if r["any_proxy"] else "no",
